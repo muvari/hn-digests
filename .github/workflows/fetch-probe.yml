@@ -1,36 +1,95 @@
 name: Fetch Probe (diagnostic)
 
-# Manual-only diagnostic: does HN serve a GitHub Actions runner, or throttle it?
-# Runs no Claude — just the raw fetch, with all output captured, so a rate limit
-# shows up as an actual HTTP status instead of being inferred.
+# Manual-only diagnostic. Reproduces the digest generation EXACTLY as the daily
+# workflow does, then dumps Claude's full execution transcript — the action's
+# step log only carries init/result JSON, which is why the real reason these
+# runs bail has been invisible.
 on:
   workflow_dispatch: {}
 
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
-      - name: Runner egress IP
-        run: curl -s --max-time 20 https://api.ipify.org || echo "(ip lookup failed)"
-
-      - name: Raw HTTP status from HN (no retries, bare curl)
-        run: |
-          for path in "/front" "/front?day=2026-10-24"; do
-            echo "--- GET https://news.ycombinator.com${path}"
-            curl -s -o /tmp/body.html -D /tmp/hdr.txt -w "  http_status=%{http_code}  bytes=%{size_download}\n" \
-                 --max-time 30 -A "Mozilla/5.0 (Macintosh) hn-daily-digest/1.0" \
-                 "https://news.ycombinator.com${path}" || echo "  curl failed rc=$?"
-            echo "  retry-after: $(grep -i '^retry-after' /tmp/hdr.txt || echo none)"
-            echo "  story rows matched: $(grep -c 'athing submission' /tmp/body.html || true)"
-            echo "  first 200 bytes: $(head -c 200 /tmp/body.html | tr '\n' ' ')"
-            sleep 5
-          done
-
-      - name: Run the real fetcher (output captured)
+      - name: Fetch sanity check
         run: |
           set +e
           python3 skill/scripts/fetch_hn.py --out /tmp/hn-probe --top 3
           echo "fetcher exit code: $?"
+
+      - name: Generate digest with Claude (same prompt as daily)
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            Generate the daily Hacker News digest inside this repository checkout.
+            Follow the skill instructions in ./skill/SKILL.md exactly:
+            1. Run: python3 skill/scripts/fetch_hn.py --out /tmp/hn-data
+               (no --day argument, so it picks up the previous day's front page;
+               use the default story count of 30, the full HN front page)
+            2. Read each story JSON it produces and write the digest per the
+               skill: category badge, 2-4 sentence article summary, and 3-5
+               bullets synthesizing the top comment threads, rendered with
+               skill/assets/template.html (collapsible cards, collapsed by
+               default, {{TOP_N}} = 30). When a story's article_text is missing,
+               use WebFetch on its URL as the skill describes; if that also
+               fails, summarize from the title and the comment threads rather
+               than skipping the story. Every one of the 30 stories must get a
+               card — do not stop early.
+            3. Save it as digests/hn-digest-<YYYY-MM-DD>.html where the date is
+               the front-page day the digest covers (i.e. yesterday's date).
+               Overwrite the file if it already exists.
+            4. Rebuild the calendar landing page:
+               python3 skill/scripts/build_index.py --repo .
+            Do NOT run any git commands (no commit, no push) — a later workflow
+            step handles git. Success: the digest HTML exists in digests/ with
+            30 story cards, and index.html includes the new date.
+          claude_args: '--model claude-sonnet-5 --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebFetch,WebSearch"'
+
+      - name: Dump Claude transcript (the missing evidence)
+        if: always()
+        run: |
+          f=/home/runner/work/_temp/claude-execution-output.json
+          if [ ! -f "$f" ]; then echo "no transcript at $f"; ls -la /home/runner/work/_temp/ || true; exit 0; fi
+          echo "=== transcript size: $(wc -c < "$f") bytes ==="
+          python3 - "$f" <<'PY'
+          import json, sys
+          data = json.load(open(sys.argv[1]))
+          msgs = data if isinstance(data, list) else data.get("messages", data)
+          for m in msgs:
+              if not isinstance(m, dict): continue
+              t = m.get("type")
+              if t == "assistant":
+                  for c in m.get("message", {}).get("content", []):
+                      if c.get("type") == "text" and c.get("text", "").strip():
+                          print("[CLAUDE]", c["text"][:900])
+                      elif c.get("type") == "tool_use":
+                          i = c.get("input", {})
+                          v = i.get("command") or i.get("file_path") or i.get("url") or str(i)[:200]
+                          print("  [TOOL]", c.get("name"), "->", str(v)[:300])
+              elif t == "user":
+                  cont = m.get("message", {}).get("content")
+                  if isinstance(cont, list):
+                      for c in cont:
+                          if isinstance(c, dict) and c.get("type") == "tool_result":
+                              body = c.get("content")
+                              if isinstance(body, list):
+                                  body = " ".join(x.get("text", "") for x in body if isinstance(x, dict))
+                              tag = "ERR" if c.get("is_error") else "ok"
+                              print(f"     [RESULT {tag}]", str(body)[:700])
+              elif t == "result":
+                  print("[RESULT]", json.dumps({k: m.get(k) for k in
+                        ("subtype","is_error","num_turns","duration_ms","permission_denials_count")}))
+          PY
+
+      - name: What landed on disk
+        if: always()
+        run: |
+          echo "expected (yesterday UTC): $(date -u -d yesterday +%F)"
+          echo "--- newest digests ---"; ls -1 digests/ | tail -5
+          echo "--- git status ---"; git status --short | head -20
