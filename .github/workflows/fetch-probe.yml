@@ -1,0 +1,36 @@
+name: Fetch Probe (diagnostic)
+
+# Manual-only diagnostic: does HN serve a GitHub Actions runner, or throttle it?
+# Runs no Claude — just the raw fetch, with all output captured, so a rate limit
+# shows up as an actual HTTP status instead of being inferred.
+on:
+  workflow_dispatch: {}
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Runner egress IP
+        run: curl -s --max-time 20 https://api.ipify.org || echo "(ip lookup failed)"
+
+      - name: Raw HTTP status from HN (no retries, bare curl)
+        run: |
+          for path in "/front" "/front?day=2026-10-24"; do
+            echo "--- GET https://news.ycombinator.com${path}"
+            curl -s -o /tmp/body.html -D /tmp/hdr.txt -w "  http_status=%{http_code}  bytes=%{size_download}\n" \
+                 --max-time 30 -A "Mozilla/5.0 (Macintosh) hn-daily-digest/1.0" \
+                 "https://news.ycombinator.com${path}" || echo "  curl failed rc=$?"
+            echo "  retry-after: $(grep -i '^retry-after' /tmp/hdr.txt || echo none)"
+            echo "  story rows matched: $(grep -c 'athing submission' /tmp/body.html || true)"
+            echo "  first 200 bytes: $(head -c 200 /tmp/body.html | tr '\n' ' ')"
+            sleep 5
+          done
+
+      - name: Run the real fetcher (output captured)
+        run: |
+          set +e
+          python3 skill/scripts/fetch_hn.py --out /tmp/hn-probe --top 3
+          echo "fetcher exit code: $?"
