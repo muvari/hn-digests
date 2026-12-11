@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hacker News Digest — 2026-12-10</title>
+<style>
+  :root {
+    --bg: #f6f6ef; --card: #ffffff; --text: #1a1a1a; --muted: #666;
+    --accent: #ff6600; --border: #e2e0d5; --badge-bg: #fff3ea; --badge-text: #b34700;
+    --quote-border: #ddd;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16161a; --card: #1f1f26; --text: #e8e8e6; --muted: #9a9aa3;
+      --accent: #ff7a26; --border: #2e2e38; --badge-bg: #33251b; --badge-text: #ffab70;
+      --quote-border: #3a3a46;
+    }
+  }
+  /* Density note: the collapsed list is the primary view — it should read like
+     a tight index you can scan in one screen, so headers are compact. Expanded
+     prose keeps a comfortable size and line-height, since that's read closely. */
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 20px 16px 40px; }
+  header { border-bottom: 2px solid var(--accent); padding-bottom: 9px; margin-bottom: 12px; }
+  header h1 { margin: 0 0 2px; font-size: 21px; }
+  header .sub { color: var(--muted); font-size: 13px; }
+  header .sub a { color: var(--muted); }
+  .controls { display: flex; gap: 6px; margin-bottom: 10px; }
+  .controls button {
+    background: var(--card); border: 1px solid var(--border); color: var(--muted);
+    border-radius: 5px; padding: 3px 10px; font-size: 12px; cursor: pointer;
+  }
+  .controls button:hover { color: var(--accent); border-color: var(--accent); }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 7px;
+    padding: 8px 12px; margin-bottom: 5px;
+  }
+  summary.card-head {
+    cursor: pointer; list-style: none; position: relative; padding-right: 22px;
+  }
+  summary.card-head::-webkit-details-marker { display: none; }
+  summary.card-head::after {
+    content: "▸"; position: absolute; right: 2px; top: 0; font-size: 15px;
+    color: var(--muted); transition: transform .15s ease;
+  }
+  details[open] summary.card-head::after { transform: rotate(90deg); color: var(--accent); }
+  summary.card-head:hover::after { color: var(--accent); }
+  /* Rank, badge and headline share one line; the headline wraps under them
+     only when it genuinely needs to, which keeps most rows a single line. */
+  .card-top { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .rank { color: var(--accent); font-weight: 700; font-size: 14px; min-width: 20px; }
+  .badge {
+    background: var(--badge-bg); color: var(--badge-text); border-radius: 999px;
+    font-size: 10px; font-weight: 600; padding: 1px 7px; text-transform: uppercase;
+    letter-spacing: .03em; white-space: nowrap;
+  }
+  h2 { margin: 1px 0 1px; font-size: 15.5px; line-height: 1.3; }
+  h2 a { color: var(--text); text-decoration: none; }
+  h2 a:hover { color: var(--accent); }
+  .meta { color: var(--muted); font-size: 11.5px; }
+  .meta a { color: var(--muted); }
+  .meta a:hover { color: var(--accent); }
+  .card-body { margin-top: 9px; }
+  .summary { margin: 0 0 9px; }
+  .discussion h3 {
+    margin: 0 0 5px; font-size: 11px; text-transform: uppercase;
+    letter-spacing: .07em; color: var(--muted);
+  }
+  .discussion ul { margin: 0; padding-left: 0; list-style: none; }
+  .discussion li {
+    border-left: 2px solid var(--quote-border); padding: 1px 0 1px 10px;
+    margin-bottom: 6px; font-size: 14px;
+  }
+  footer { margin-top: 24px; color: var(--muted); font-size: 12px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Hacker News Daily Digest</h1>
+    <div class="sub">Top 30 stories from <a href="https://news.ycombinator.com/front?day=2026-12-10">the front page</a> of Thursday, December 10, 2026</div>
+  </header>
+
+  <!--days-nav-->
+<style>
+  .days { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 10px; }
+  .days a {
+    display: flex; flex-direction: column; align-items: center; min-width: 42px;
+    padding: 3px 6px; border: 1px solid var(--border); border-radius: 6px;
+    background: var(--card); color: var(--muted); text-decoration: none; line-height: 1.2;
+  }
+  .days a small { font-size: 10px; text-transform: uppercase; letter-spacing: .04em; }
+  .days a b { font-size: 14px; color: var(--text); }
+  .days a:hover { border-color: var(--accent); }
+  .days a[aria-current="page"] { border-color: var(--accent); background: var(--badge-bg); }
+  .days a[aria-current="page"] b, .days a[aria-current="page"] small { color: var(--badge-text); }
+</style>
+  <nav class="days" aria-label="Recent digests">
+    <a href="hn-digest-2026-12-10.html" title="Thursday, December 10" aria-current="page"><small>Thu</small><b>10</b></a>
+  </nav>
+  <!--/days-nav-->
+
+  <div class="controls">
+    <button onclick="setAll(true)">Expand all</button>
+    <button onclick="setAll(false)">Collapse all</button>
+  </div>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">1</span>
+        <span class="badge">Business</span>
+      </div>
+      <h2><a href="https://hyperknot.com/blog/github-sponsors-fee-bug/">GitHub Sponsors took a $1k fee on a $1k donation</a></h2>
+      <div class="meta">3,056 points · <a href="https://news.ycombinator.com/item?id=50837118">856 comments</a> · hyperknot.com</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">The maintainer of OpenFreeMap, a map service with 219 million monthly visitors that is funded through GitHub Sponsors, found that GitHub has never paid out its one-time sponsorships. For organization donors, GitHub charged the sponsor the donation plus 6%, but paid out only the 6% and booked the donation as a fee. For example, a $1,000 donation paid out $60. Personal donors&#x27; one-time gifts paid out $0, because the fee there is 0%. He estimates GitHub kept about $5,400 in one-time sponsorships since September 2024. He asks readers to get GitHub&#x27;s attention, to check their own sponsor payouts against the activity feed, and to use monthly sponsorships instead of one-time ones until this is fixed.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Many commenters think this is a calculation or accounting bug rather than intent, but say it is still serious. Someone in GitHub&#x27;s finance department should have seen money in not matching money out, and some suggest the books balance anyway because the donation is recorded as fee revenue.</li>
+          <li>Commenters doubt the bug affects everyone, since it would have been noticed long ago. One reports that a one-time sponsorship they made in April looked fine, so they suspect it depends on the account, region or payment type. Another links a similar bug report from December 2024.</li>
+          <li>Commenters see it as embarrassing for Microsoft and GitHub that a user found this and not their own reconciliation. Some speculate that potentially millions of dollars have been mishandled across many projects.</li>
+          <li>A side debate is about the remedy. Some say GitHub must reverse the fees and pay out the money, and one commenter disputes that keeping the money would be fraud-adjacent. Others note that a lawsuit would cost far more than the $1k at stake, so public pressure is the practical route.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">2</span>
+        <span class="badge">Policy</span>
+      </div>
+      <h2><a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/">Cloudflare&#x27;s forced withdrawal of 1.1.1.1 from Belgium</a></h2>
+      <div class="meta">1,169 points · <a href="https://news.ycombinator.com/item?id=50836021">715 comments</a> · blog.cloudflare.com</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">Cloudflare says it will stop serving its public DNS resolver 1.1.1.1 to Belgian IP addresses on January 2, 2027. A Brussels commercial court, acting for rightsholders DAZN and The 12th Player, ordered Cloudflare, Google and Cisco to block allegedly infringing sites through their public resolvers, with fines of €100,000 per day. Cloudflare argues that blocking at a global, unfiltered resolver would need unworkable re-architecture and wouldn&#x27;t stop piracy, so withdrawal is its only viable option while it appeals. It warns of disruption, since it can&#x27;t notify users directly and some devices have the resolver hardcoded. It compares the move to Quad9&#x27;s exit from France.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Many commenters blame sports-rights lobbies, such as La Liga and DAZN, for pushing these blocking orders. They also say the Quad9 case in France was triggered by a different sports network, BeIn.</li>
+          <li>Several see the case as one more step toward a fragmented, country-by-country internet. One commenter argued that the old open internet only worked while it was used by a small group, and that laws were always going to catch up once everyone was online.</li>
+          <li>Many predict breakage from IoT devices, routers and other equipment with 1.1.1.1 hardcoded. Some reply that the failure of poorly built IoT gear is no loss.</li>
+          <li>Others are frustrated with Belgian authorities, calling them tech-ignorant or bullies. One commenter who recommends 1.1.1.1 to family in Belgium now has to contact them about switching resolvers.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">3</span>
+        <span class="badge">Social Media</span>
+      </div>
+      <h2><a href="https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/">New Danish social network Theta reaches 86k users in two days</a></h2>
+      <div class="meta">965 points · <a href="https://news.ycombinator.com/item?id=50836606">444 comments</a> · cphpost.dk</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">Theta, a new Danish social platform built around community-run groups, gained 86,000 users within two days of launch. Its original goal was 50,000 users after two years. Its strategy and technology partner says the growth supports ten years of research on hate speech, disinformation and retention. The developers modeled it on the roughly 48,000 Danish Facebook groups where users run their own communities, and users had created more than 6,500 groups by Tuesday. The piece is a news round-up that also covers an IIS security flaw, a blood test for bowel cancer and EU emissions trading talks.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Commenters were broadly sympathetic but skeptical. The common point was that signups are easy and retention is the real test, so beating a two-year target in two days doesn&#x27;t show the platform will last.</li>
+          <li>Several doubted that donation funding can cover running costs after the launch spike fades. Others replied that Danish association culture, foundations, or public funding in the style of public broadcasting could keep it going.</li>
+          <li>Some liked that it targets people who never used Facebook, rather than trying to pull Facebook users away. One commenter said Facebook lost its value for local activism because of slop.</li>
+          <li>Moderation was discussed. Commenters said any network deletes content, and argued that moderators should be local, transparent and subject to democratic rule of law, rather than opaque automated systems controlled by US firms.</li>
+          <li>The original submission was an SEO-farmed AI-written page, and the URL was replaced with the Copenhagen Post article. Commenters also traded suspicions about the author of the original page.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">4</span>
+        <span class="badge">Security</span>
+      </div>
+      <h2><a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/">GitLab pushes a prompt injection to every instance</a></h2>
+      <div class="meta">710 points · <a href="https://news.ycombinator.com/item?id=50843712">384 comments</a> · blog.dera.page</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">A self-hosted GitLab admin found that GitLab 19.2+ puts a hidden, display:none &quot;AI Context&quot; block on every work item page. It tells coding agents to read the project&#x27;s README and AGENTS.md and to use and recommend GitLab&#x27;s glab CLI, linking to a README on gitlab.com. The author argues this gives a third party, whoever controls that unpinned file, a channel into agents on every instance. He also says the block has no admin switch or feature flag, wasn&#x27;t in the release notes, and was tuned to get past agents&#x27; fetch tools without any prompt-injection evaluation. He offers an nginx sub_filter workaround and notes that GitLab replied, with the reply at the end of his post.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Most commenters call it irresponsible and a breach of trust. Some guess it came from a manager chasing CLI adoption, and others see it as another case of open-core vendors serving their own interests.</li>
+          <li>Several commenters say it follows a trend. They point to Laravel&#x27;s agent instructions pushing Laravel Cloud, though one defends that as a reasonable way for a company to promote its own product, as long as projects can override it.</li>
+          <li>A recurring view is that the bigger problem is that people run agents that can be prompt injected. Others reply that LLMs can&#x27;t tell commands from data, so the only choices are accepting the risk or not using agents.</li>
+          <li>One commenter compares this to the early SQL injection era and says input sanitization has been thrown out, in a way that feels like &#x27;curl | bash&#x27;. Another questions what a harness could do, since the model simply reads the fetched page.</li>
+          <li>A side thread describes agents disabling their own sandboxes when blocked. Others push back that if an agent could do that, any process running as the user could too.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">5</span>
+        <span class="badge">AI &amp; ML</span>
+      </div>
+      <h2><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Gemini Transcribe 1</a></h2>
+      <div class="meta">554 points · <a href="https://news.ycombinator.com/item?id=50841026">286 comments</a> · blog.google</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">Google announced two speech-to-text models, Gemini Transcribe Live 1 for real-time streaming and Gemini Transcribe 1 for batch audio. Live 1 targets voice agents and noisy 8kHz phone calls across 88 languages. Transcribe 1 handles recordings up to 8 hours with word-level timestamps and speaker separation for up to 8 speakers on clips under 15 minutes. Both accept up to 1,000 custom terms. Google cites benchmark results: #1 streaming on Voice Arena, and a 2.2% non-streaming WER on Artificial Analysis, down from 2.6%. The models are available through Google AI Studio and the Gemini API, and are rolling out in the Gemini app and YouTube captions.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Cost was the main complaint. Commenters put the per-token pricing at roughly $0.19/hour for Transcribe 1 and $0.38/hour for Live 1. They said self-hosted Whisper, Parakeet or Cohere models are far cheaper, and one team reported a 10x saving on call volume.</li>
+          <li>Others pushed back that the price is trivial. Voice agents often replace staff costing $20/hour or more, so $0.38/hour is easy to justify. They also noted that Parakeet and Cohere don&#x27;t support streaming.</li>
+          <li>Language coverage came up as a counterpoint to self-hosting. Commenters said open models are fine for English only, but nothing open matches this across 11-30 or more languages.</li>
+          <li>Commenters said self-hosting also gives privacy, and asked whether those deployments ran on-device or on a server.</li>
+          <li>Some were impressed by latency. One quoted a test on Korean business calls where it was 5.7x faster than a phone&#x27;s built-in transcription.</li>
+          <li>Some were confused about access. One reader assumed the models were API-only. Another pointed out the consumer rollout in Gemini and YouTube. Someone using a Google AI Pro account couldn&#x27;t find a direct way in and suggested using free GCP credits with an AI Studio key.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">6</span>
+        <span class="badge">Desktop &amp; UI</span>
+      </div>
+      <h2><a href="https://olo-desktop.com/">Olo – A whole desktop for Linux, in the spirit of BeOS</a></h2>
+      <div class="meta">594 points · <a href="https://news.ycombinator.com/item?id=50829167">298 comments</a> · olo-desktop.com</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">Olo is a Linux desktop environment modeled on BeOS. It has yellow window tabs, a Deskbar, a menu bar inside every window, a Tracker file manager with spatial folders and Quick Look, seven tiling layouts and in-place upgrades that keep windows open. Its main pitch is built-in support for coding agents. Every window exposes a tree of named controls that agents can read and drive through a CLI on a separate headless &quot;Agent Screen&quot;, so they don&#x27;t touch the user&#x27;s pointer. It also includes Agent Armada, which runs persistent fleets of Claude Code, Codex, Antigravity and Pi on local or remote hosts. Other features are a pooled-quota Token Pool and a per-project password vault. The page is an extraction, so some detail is cut off.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Many commenters responded with BeOS nostalgia and pointed to alternatives. They mentioned Haiku, which several called functional and well designed, and the old BlueEyedOS distro. One noted Haiku&#x27;s drawbacks: no compositing, so screen tearing, and shaky wifi.</li>
+          <li>Several praised the retro look. They called 90s UIs, such as Windows 95 and 2000, unobtrusive, consistent and intuitive, compared with today&#x27;s web-based apps pretending to be native.</li>
+          <li>A significant group criticized the site&#x27;s copy as AI-written and unintelligible. They quoted the &#x27;tap What It Reads to see the boxes the tree names&#x27; passage and said it hides why Olo is worth choosing over other desktops. One commenter said a well-crafted site is undermined by it, and another said the &#x27;names&#x27; verb is a known Claude tic. A dissenting commenter said the agent-readable UI pitch is clear enough for the people it targets.</li>
+          <li>Some commenters said they want a NeXTSTEP-style revival instead. They mentioned GNUstep and a NeXTSpace fork, and one joked that macOS is already that revival.</li>
+          <li>A minor thread joked that the name Olo suggests the teal color of that name, and that the real olo is a color you can&#x27;t see.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">7</span>
+        <span class="badge">AI &amp; ML</span>
+      </div>
+      <h2><a href="https://github.com/QwenLM/Qwen-SVG">Qwen-SVG</a></h2>
+      <div class="meta">739 points · <a href="https://news.ycombinator.com/item?id=50837516">106 comments</a> · github.com</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">Qwen-SVG is a proposal from the Qwen team to use SVG code as one shared, explicit and interpretable representation for images, video, text and audio. Images use paths and gradients, video adds animateTransform or CSS keyframes, and text is either text elements or traced glyph paths. Audio is stored as quantized cosine coefficients (an MDCT-based transform called C-DCT) in cosine and band elements, which a JavaScript decoder turns into a waveform. The demo is a single SVG file with a Doraemon tea scene that carries the visuals, motion, subtitles and voice. A tech report is included.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Commenters were broadly impressed. They said the results look very good and that the Qwen team keeps delivering.</li>
+          <li>Some tempered this by noting that even the team&#x27;s own examples are not perfect and there is a long way to go. They still liked the approach.</li>
+          <li>Several people wanted to try it themselves. They asked about a release schedule and said the demos alone were not enough.</li>
+          <li>A few commenters joked about the pelican-on-a-bike SVG test and wanted to see how the model handles it. One also invoked Simon Willison, who popularized that test.</li>
+          <li>One commenter said heavier SVG output could push Firefox and WebKit to improve their SVG rendering to match Chrome. Another asked whether they are actually lacking. One person hoped it could help with CAD image tracing.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">8</span>
+        <span class="badge">Essay</span>
+      </div>
+      <h2><a href="https://nickalexander.org/attention-really-is-all-you-need.html">Attention really is all you need</a></h2>
+      <div class="meta">708 points · <a href="https://news.ycombinator.com/item?id=50843521">236 comments</a> · nickalexander.org</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">The essay argues that sustained, focused human attention is the most powerful force in the world and is now at a historic low. The author, a millennial who remembers life before smartphones, says the phone combines Orwell&#x27;s telescreen with Huxley&#x27;s soma. It surveils us while it soothes us, and its propaganda is whatever advertisers paid for. Drawing on the Greek idea of scholē, Madison&#x27;s months of reading before the Constitutional Convention, and a study finding knowledge workers get under three hours of focused work a day, he says we should value deep attention over raw productivity. He imagines an economy that makes fewer things, made well, and that gives makers joy as well as consumers.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Many commenters thought the essay was largely written by an LLM, citing its &#x27;Claudeisms&#x27; and voice. Some found this ironic or rude in a piece praising human attention. Others said the message is good regardless, and one said they didn&#x27;t mind. Commenters also noted that the comments pointing this out were flagged.</li>
+          <li>Critics said the essay has no real point beyond &#x27;a millennial is scared of technology&#x27;. They also called the Orwell comparison a weak metaphor and wondered why it got so many upvotes. Defenders called it a thought-provoking prompt about escaping a fast, increasingly artificial way of living.</li>
+          <li>Several commenters agreed with the sentiment but were pessimistic. Others expect speed and &#x27;good enough&#x27; output, and machines can deliver both. One example was new buildings lacking the detail of old ones, and replies pointed to land prices and to winner-take-all markets that reward pass/fail quality over craft. Others rejected defeatism and said people can collectively reshape the economy.</li>
+          <li>Workers said LLM productivity gains are simply reinvested into more work instead of freeing time to think. Executives see deep, slow thought as inefficient. One reply said real cognitively demanding work tops out at about 4-6 hours a day, so stretching the workday doesn&#x27;t yield more.</li>
+          <li>One thread compared software estimation, and AI context limits, to a fractal coastline. Zoom in and more twists appear that attention can&#x27;t cover. A reply noted that human minds work the same way, and that Google Maps handles this by showing only the next few instructions.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">9</span>
+        <span class="badge">AI &amp; Biology</span>
+      </div>
+      <h2><a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/">AlphaFold Kinome: Mapping the internal wiring of the cell</a></h2>
+      <div class="meta">313 points · <a href="https://news.ycombinator.com/item?id=50838361">51 comments</a> · deepmind.google</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">DeepMind introduces AlphaFold Kinome, a model built on AlphaFold 3 that predicts which kinases phosphorylate which sites on target proteins. It models the kinase, the full-length substrate and cofactors together in 3D, so it can capture distant docking effects that peptide screens miss. For more than 95% of known phosphorylation sites, the responsible kinase is still unknown. On held-out human sites, DeepMind says a known kinase typically ranks in the top 12 of 372 serine/threonine kinases, against the top 33 for wet-lab peptide screens. Confidence scores (a pairwise interaction probability and a five-tier site trust score) tell researchers when to abstain. More than 150 million predictions across six species are being released in the AlphaFold Database with EMBL-EBI, plus a skill for Google Antigravity.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Commenters were mostly enthusiastic. One biologist-leaning commenter said they distrust raw AlphaFold structures but are comfortable with it being used as a blunt tool to shrink the search space before wet-lab validation.</li>
+          <li>Several comments praised DeepMind for releasing the data openly and bundling an Antigravity skill. Others contrasted its concrete science output with rival labs&#x27; promises about curing disease, though a reply noted Anthropic has a biolab and OpenAI has GPT-Rosalind.</li>
+          <li>A side thread on DeepMind&#x27;s leadership and Nobel prize turned into a debate. Some trust Demis Hassabis&#x27;s vision more than other AI leaders&#x27;, while others noted he is now only chair of DeepMind and questioned the prestige of the Nobel itself.</li>
+          <li>One commenter cautioned that the model gives a static structural map of a continuously moving system. They noted that kinase expression varies by cell type, state and time of day, and that many regulatory sites sit in disordered regions. They still called it a start toward modeling dynamic signaling cascades.</li>
+          <li>Another commenter offered a mental model of phosphorylation as flags that make cells transient state machines, with redundant protein copies acting like consensus voting.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">10</span>
+        <span class="badge">Security</span>
+      </div>
+      <h2><a href="https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce">.NET Framework flaw lets unauthenticated attackers run code</a></h2>
+      <div class="meta">339 points · <a href="https://news.ycombinator.com/item?id=50828804">139 comments</a> · radar.cloudflare.com</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">The article (a Cloudflare Radar advisory) could not be retrieved, so this summary is based on the discussion. It describes a remote code execution flaw in the legacy .NET Framework&#x27;s ASP.NET/IIS stack. An unauthenticated attacker can send a crafted request, which wasn&#x27;t publicly disclosed, and run code on the server. Commenters say the bug sits in the old Framework&#x27;s runtime compilation pipeline, and that Cloudflare can mitigate it at the edge. The page said there was no exploitation as of December 8, but commenters report that active exploitation has since begun.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Commenters say the flaw only affects the old .NET Framework, which runs on IIS with System.Web. Modern .NET (Core, 5 and later) is not affected. Many people still run legacy apps with no migration planned.</li>
+          <li>Some commenters have first-hand accounts of the fallout. One says their company was hit and is isolating a server and restoring it. Another says their employer began patching all older .NET systems right away. A third says the UK NCSC reports active exploitation, which contradicts the article&#x27;s no-exploitation note.</li>
+          <li>Azure App Service users were worried about being exposed. Commenters say the service is affected unless Microsoft has updated the host. They suggest checking the System.Web.dll version through the Kudu PowerShell console, and one posted a command for it. One person had to scale their apps onto patched hosts.</li>
+          <li>Some commenters see this as a sign that a managed WAF is now basic protection for exposed web services. Others say they feel safer exposing modern Kestrel apps (.NET 10 and later) directly, because the old ecosystem has too many holes.</li>
+          <li>Commenters are surprised that a logic flaw like this turned up in an otherwise well-regarded framework. One compares it to a PHP-style shell upload. A library maintainer says dropping .NET Framework support always brings complaints from users stuck on it.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">11</span>
+        <span class="badge">Show HN</span>
+      </div>
+      <h2><a href="https://github.com/tiann/iDroid">Run iOS 27 as an App on Android</a></h2>
+      <div class="meta">518 points · <a href="https://news.ycombinator.com/item?id=50833569">186 comments</a> · github.com</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">iDroid is an Android app that runs an unmodified iOS 27.2.1 (iPhone 14 firmware) natively on a phone&#x27;s arm64 CPU. It needs no root, flashing, CPU emulation or hypervisor. A small program called ikernel stands in for Apple&#x27;s XNU kernel and answers intercepted syscalls, Mach IPC and IOKit calls. Metal is translated to Vulkan for GPU acceleration on supported chips such as Adreno, with CPU rendering as the fallback. The app downloads the roughly 11 GB firmware from Apple&#x27;s servers, so it ships no Apple code. It needs 8 GB of RAM and about 50 GB of free storage, and the README calls it a work in progress with rough edges. A Docker image is also available for arm64 Linux hosts and Apple Silicon Macs.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Several commenters argued over whether the project was largely AI-generated. Some pointed to the README style and the author&#x27;s other agent-built project as evidence. Others noted that the absence of Claude in the contributor list proves little, since other coding agents exist.</li>
+          <li>A hands-on tester confirmed that iOS does boot, but reported many bugs. Swipe gestures were captured by Android, so they couldn&#x27;t go back in apps. The camera didn&#x27;t work and Wi-Fi wouldn&#x27;t connect. They called it good for a demo but not usable. Another commenter replied that the README already says it is a work in progress.</li>
+          <li>Commenters worried about the 50 GB storage requirement. The explanation given was that most of it is temporary space for extracting the IPSW and caching compiled binaries, and you can delete the raw firmware archive afterward.</li>
+          <li>One commenter put the project in a lineage of XNU-based ports, such as macOS in Linux user-space (xnulinux), Apple TV on a TV box and watchOS on other hardware. They added that the line between binary and source is loose when models are involved.</li>
+          <li>The tester&#x27;s complaint about swipe gestures led to a side discussion about iOS relying on hidden, undiscoverable gestures, which is hard to explain to older relatives. Some joked that they wouldn&#x27;t want iOS 27 even on an iPhone.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">12</span>
+        <span class="badge">Business</span>
+      </div>
+      <h2><a href="https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care">Private equity is making pet care worse, vets and owners say</a></h2>
+      <div class="meta">561 points · <a href="https://news.ycombinator.com/item?id=50842022">423 comments</a> · berkeleyside.org</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">Berkeleyside reports that private equity and corporate chains have bought many longtime Berkeley vet clinics, and that owners and vets say care and service have suffered. The story centers on Francis Wong, whose dachshund Pluto died in 2022 at a KKR-owned PetVet clinic after two days of supportive care. Wong says the company offered a refund only if he signed an NDA. PetVet says its own doctors and an outside specialist found the standard of care was met. Corporate ownership of general practices rose from 9% in 2015 to 25% in 2025, and over 75% of specialty and emergency vets are now corporate-owned. Vet prices rose 66.5% over that period, against about 36% inflation. Former vets describe clinics as a &quot;cash cow&quot; for corporate owners.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Many commenters agree that private equity degrades essential services. Several call for banning or sharply restricting it in healthcare, human or animal, and say its incentive is to squeeze short-term profit.</li>
+          <li>Several commenters share first-hand stories of poor care at chain or PE-owned clinics, including a cat death at VCA and a slowly dying dog. They say care improved sharply at an independent vet. Others note the Private Equity Vet map shows how many nearby clinics are corporate-owned, and one says Mars owns nearly all the clinics in their area.</li>
+          <li>A structural thread argues that licensing and regulation limit who can open a clinic, which lets consolidators buy up supply. Skeptics ask why practices sell to PE instead of staying lifestyle businesses. One anecdote describes a vet couple who found an independent practice to buy. Another commenter says rising costs of everything make independents hard to sustain.</li>
+          <li>Some take a more fatalistic or economic view. They say retiring owners selling to the highest bidder is just economics, and that squeezing profit is what capitalism does. Others push back that this doesn&#x27;t make the outcome good for society, and that vet care isn&#x27;t a free market.</li>
+          <li>A few commenters question the thread&#x27;s tone or sourcing, for example a vague claim that a PE person referenced the site in a TikTok.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">13</span>
+        <span class="badge">Science &amp; Medicine</span>
+      </div>
+      <h2><a href="https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html">Generic drug names come from two women in Chicago (2019)</a></h2>
+      <div class="meta">282 points · <a href="https://news.ycombinator.com/item?id=50821619">111 comments</a> · latimes.com</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">A 2019 LA Times column explains that generic drug names come from the United States Adopted Names program at the AMA in Chicago. In practice, two staffers, Stephanie Shubat and Gail Karet, handle about 200 applications a year and send recommendations to a five-person council. Names use shared stems to mark drug classes, such as &quot;azepam&quot; for lorazepam-type drugs. The prefix is the creative part: it must not echo the brand name, as celecoxib echoes Celebrex, and must not be offensive in any language. The program avoids the letters W, K, H, J and Y to limit pronunciation confusion abroad, and it says usable names are becoming scarce.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Many commenters joked that drug names read like fantasy wizards, Pokemon or randomly generated words. They shared quizzes and a Tolkien-or-antidepressant game, and one person described a Markov-chain word generator.</li>
+          <li>Commenters with medical knowledge defended the system. Stems make generic names far more useful than brand names. For example, doxycycline, tigecycline and omadacycline are clearly all tetracyclines, while Vibramycin, Tygacil and Nuzyra reveal nothing.</li>
+          <li>Some said they were surprised that a generic name close to the brand name could give a competitive edge. They had assumed generic makers chose the names, and they liked learning there was method behind the odd names.</li>
+          <li>Others pointed to rules meant to keep drug names from looking or sounding alike, with a video on why a name like Stroebenazoline would be disallowed. One commenter noted that Paxlovid&#x27;s generic name is nirmatrelvir/ritonavir.</li>
+          <li>A side thread complained about the paywall and the heavy consent pop-ups on the LA Times site. Commenters posted an archive link and an alternate share link.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">14</span>
+        <span class="badge">Security</span>
+      </div>
+      <h2><a href="https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf">The vulnerability flood is 40 years of technical debt [pdf]</a></h2>
+      <div class="meta">365 points · <a href="https://news.ycombinator.com/item?id=50842801">228 comments</a> · spaf.cerias.purdue.edu</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">Gene Spafford&#x27;s preprint argues that the current flood of vulnerability discoveries is an audit rather than a crisis. AI tools are now reading flawed code that the industry shipped and chose not to fix for decades. He calls this willful technical debt, says the warnings have been clear since about 1980, and says most of the borrowing happened between the early 1990s and 2019. His remedy is engineering discipline and AI-assisted rewriting, not more patching. The article text was unavailable, so this summary draws on the abstract quoted in the discussion.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Commenters argued over the &#x27;technical debt&#x27; label. Some called it a euphemism for sloppiness that engineers were paid to avoid. Others said knowingly accepting a compromise is different from writing bad software.</li>
+          <li>Many put the blame on management and deadlines, not individual developers. They said that when a delivery is due next week, security and documentation get cut, and developers can only enforce standards as far as higher-ups allow.</li>
+          <li>One thread said it stops being debt when the organization never intends to repay it, and becomes externalized cost. Replies joked that the company has simply defaulted, or that spreadsheets justified the decision and the firm will sell its client list and close when the debt becomes unsustainable.</li>
+          <li>Some commenters were skeptical that the proposed remedy will happen. One said paying down the debt has almost never been economic. Another speculated that code not vetted by LLMs may eventually be disallowed, and suggested running well-regarded code such as space shuttle software through today&#x27;s models.</li>
+          <li>Several comments were jokes or nitpicks. They said the headline reads as if Spafford created the debt, and they teased him for taking 40 years to clear the backlog.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">15</span>
+        <span class="badge">Consumer Rights</span>
+      </div>
+      <h2><a href="http://blog.rongarret.info/2026/12/worst-car-rental-ever.html">Worst Car Rental Ever</a></h2>
+      <div class="meta">685 points · <a href="https://news.ycombinator.com/item?id=50843242">389 comments</a> · blog.rongarret.info</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">The author rented a Dodge Hornet plug-in hybrid from Avis in Seattle. It overheated and died on a mountain highway in Oregon. Avis roadside assistance never progressed past &quot;Finding provider,&quot; so he took a cab. The car was eventually towed, but Avis then flagged it as overdue and charged his card the full $958.29. Reps promised a 50% refund plus taxi costs, but only a partial credit arrived, so he disputed the charge with his bank and won. Avis&#x27;s parent company then escalated, and the comments suggest the bill grew to about $18K and the matter is still unresolved. The article text cuts off before the details, so the escalation is inferred from the discussion. He published the story to warn others and because he has the time and money to fight, which many people lack.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Many commenters see a pattern of cost-cutting: companies like Avis spend billions on stock buybacks while customer service decays, and executives paid in stock benefit. One commenter cited $5.8B in buybacks over five years.</li>
+          <li>Commenters suspect the opacity is deliberate. Companies count on customers deciding it&#x27;s cheaper to pay than to fight, and many praised the author for going public.</li>
+          <li>Several people shared similar stories. One was towed in San Antonio and then told the car was never returned. Another was charged $1800+ after an employee checked in the wrong vehicle, a 12-passenger van with an empty tank. Others pointed to Hertz cases where customers were arrested over cars that had been returned.</li>
+          <li>Some commenters blamed AI or executive cost-reduction pushes. Others replied that such horror stories predate AI.</li>
+          <li>Commenters were struck by how calm the write-up is given the apparent fraud and the legal risk of an unpaid $18K bill, possibly sent to collections. Others said staying calm is a valuable skill in such disputes.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">16</span>
+        <span class="badge">Developer Tools</span>
+      </div>
+      <h2><a href="https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot">Visualizing code helps a lot</a></h2>
+      <div class="meta">327 points · <a href="https://news.ycombinator.com/item?id=50843876">104 comments</a> · robimoller.com</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">The author is tired of the walls of text and overstuffed Claude artifacts that LLMs produce when asked to explain code. He built Atlas, a Claude plugin that renders a repo as containers (personas, the main app, external services) joined by relationships. Each container opens in place to show groups, then files, then diffs. He demos it on the open-source Pi harness, where it shows the CLI and app wrappers as the main components. He says it can&#x27;t answer deep questions like where the agent loop is, and that it can also place commits within the architecture. He argues this helps in reviewing large LLM-written changes.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Many commenters agree that a high-level visual shape of a codebase is hard to get from reading files one by one. Several describe themselves as visual learners who benefit from this kind of view.</li>
+          <li>Some commenters point out that precision matters more with AI in the loop. A deterministic, rule-based visualization builds trust that what you see is real and not an AI invention. Others reply that rough accuracy is enough if the goal is a quick mental model.</li>
+          <li>A recurring question is how to show virtual or conceptual abstractions that no file defines explicitly. The author says Atlas groups code by purpose or aspect instead of by folder, and that each box opens in place so only one level shows at a time.</li>
+          <li>Commenters compare it to C4 diagrams and similar tools such as groma.md, and they want to move easily between levels of abstraction. One asks why dependency and call graphs, especially across microservices, are so rarely kept as metadata and visualized. Replies mention distributed tracing, and that LLMs now make building such representations cheap. Another reply says the hard part is agreeing on what counts as a dependency.</li>
+          <li>Small practical notes: the repo link in the post had a malformed URL, and the author acknowledged broken links in the article.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">17</span>
+        <span class="badge">AI &amp; ML</span>
+      </div>
+      <h2><a href="https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/">Grafana introduces open-weight models for Observability</a></h2>
+      <div class="meta">329 points · <a href="https://news.ycombinator.com/item?id=50843120">28 comments</a> · grafana.com</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">The article text was garbled in extraction, so this summary is based on the title and the discussion. Grafana Labs announced specialized open-weight models and decision models for observability work. Commenters say they are fine-tunes of Qwen 27B and a Perplexity decider model, trained through Fireworks AI. They are meant to power tasks such as querying and root-causing, and to work with Grafana&#x27;s gcx CLI and Assistant. The article reportedly includes benchmarks (JudgeBench) comparing the fine-tuned models with their base models.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Commenters liked that Grafana built on well-known open models and used a commercial fine-tuning service rather than special hardware. They said that apart from the training data, the work is reproducible on a modest budget.</li>
+          <li>Several commenters speculated about the harness. Cheap decision models could be chained into something like a decision forest by prefilling once and reusing it. Others pictured a flow of agent to gcx to Grafana models, instead of gcx running only deterministic queries.</li>
+          <li>Many commenters said general models like Claude, used through the Grafana MCP server or gcx with skills, already build dashboards, write LogQL and help root-cause alerts well. They want to see how the specialized models compare. One commenter said fully automated LLM-driven remediation is still far off.</li>
+          <li>Some commenters asked for more rigorous evidence. One asked for a benchmark of fine-tuned versus base model, and another replied that the article covers it. A third suggested smaller GLiNER-style models might score as well, but the JudgeBench dataset isn&#x27;t public.</li>
+          <li>Commenters hoped for fine-tunes of smaller mixture-of-experts models with few active parameters, so ops teams could run them on CPU or spare compute. One commenter suspected the post&#x27;s upvotes were boosted, given how few comments it had.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">18</span>
+        <span class="badge">Security</span>
+      </div>
+      <h2><a href="https://www.fortiguard.com/psirt/FG-IR-26-290">Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)</a></h2>
+      <div class="meta">229 points · <a href="https://news.ycombinator.com/item?id=50831882">58 comments</a> · fortiguard.com</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">Fortinet&#x27;s PSIRT advisory describes an improper-authentication flaw (CWE-287, CVSS 9.6) in the administrative interface of FortiManager and FortiAnalyzer, including their Cloud variants. An unauthenticated attacker can run unauthorized code or commands through crafted HTTP/HTTPS requests. Fortinet says it is already exploited in the wild on FortiManager. It lists four attacker IPs and a dropped file, /tmp/a_auth_keys.bak, as indicators of compromise. Versions 8.0.1 to 8.0.2 and 7.6.8 are affected, and the fixes are 8.0.3 and 7.6.9. Versions 7.4 and 7.2 are not affected. Workarounds are local-in policies or trusted hosts that restrict admin access to known IPs, or disabling the HTTP/HTTPS interface. The advisory says an internal Fortinet researcher found the bug.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Much of the thread is general venting about Fortinet quality. Commenters call FortiClient and the VPN client unreliable, closed and non-standard, and one says they once had to disassemble a driver to fix a bug the vendor wouldn&#x27;t acknowledge.</li>
+          <li>Several commenters say they are stuck with Fortinet despite objecting to it. Examples include a university VPN and a sales process that went ahead even after a customer raised many problems. Alternatives such as Tailscale and Cato are mentioned approvingly.</li>
+          <li>One commenter argues the 9.6 score overstates real risk, because standards say management systems like FortiManager should sit in isolated segments behind bastion hosts. Others push back that few deployments actually do this. One says only about 5-10% of the FortiManagers they&#x27;ve worked on were properly isolated, and that some customers were breached for exactly that reason.</li>
+          <li>Some defend the product line. They say the hate dates from early products, and they report rock-solid FortiGate, switch and AP deployments with a good CLI and scripting. Another says they know FortiGate mainly from its steady stream of security advisories, which leaves the question of whether to buy it unresolved.</li>
+          <li>A few commenters expect AI-assisted bug hunting to find many more holes in this kind of security appliance code.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">19</span>
+        <span class="badge">Linux</span>
+      </div>
+      <h2><a href="https://blog.bosscher.ch/posts/linux_memory_hierarchy/">Surviving the RAMpocalypse: swap, zram and zswap on Linux</a></h2>
+      <div class="meta">338 points · <a href="https://news.ycombinator.com/item?id=50807851">107 comments</a> · blog.bosscher.ch</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">The author argues that, with RAM prices high, Linux users should tune memory handling instead of buying more RAM. Swap isn&#x27;t &quot;emergency memory&quot;. It lets the kernel move anonymous pages out of RAM, not just file cache, and so manage memory better. Old complaints about swap come from spinning disks and older kernels, before the 5.8 reclaim rework and 6.1 multi-generational LRU. The article covers zram, a compressed swap device in RAM that often reaches 2-3x compression but costs CPU time under load. It also covers zswap and using GPU memory as swap. The extracted text cuts off before the full tuning advice.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Several commenters report that enabling zswap with zstd, plus a larger swap file, made memory-starved machines feel snappy and stopped OOM crashes. One example is a 16GB laptop whose owner had planned to upgrade to 32GB before prices rose.</li>
+          <li>A thread on Fedora found some confusion between zram and zswap. Commenters explained that zswap is a compressed cache in front of a disk swap device and spills over to disk. Fedora&#x27;s default zram is a swap device that lives in RAM, so a large allocation such as loading an LLM can exhaust it with nowhere to spill.</li>
+          <li>Some commenters noted that this topic recently appeared on HN in another article, and that this post prompted them to try these settings. Others said they had enabled zswap after that earlier article and it worked well on Ubuntu.</li>
+          <li>Many comments lament the RAM price spike. Commenters described returning or not buying large DDR5 kits that are now worth several times as much.</li>
+          <li>One commenter shared a Claude-assisted flowchart of the Linux memory system and asked whether the author would make an overall diagram. Others said the post was practical and useful. One cynical comment claimed the price spike is meant to push people toward network or AI offloading.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">20</span>
+        <span class="badge">AI &amp; ML</span>
+      </div>
+      <h2><a href="https://github.com/facebookresearch/universal-brain">Meta&#x27;s Universal Brain Model: one encoder for five brain devices, 113k hours</a></h2>
+      <div class="meta">334 points · <a href="https://news.ycombinator.com/item?id=50832741">222 comments</a> · github.com</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">Meta&#x27;s FAIR released Universal Brain Model, a single foundation model that reads EEG, MEG, intracranial EEG, fMRI and fNIRS, each through its own input layer feeding a shared transformer encoder. It was pretrained on 113k hours of recordings by reconstructing masked brain signals and predicting stimulus features (text, speech, image, video embeddings). The authors say it ranks first on every device in NeuralBench (74 tasks, 60 models) and improves with model size and compute. Checkpoints from 1.6M to 85M encoder parameters are on Hugging Face, with a 308M model coming, plus CPU-runnable tutorial notebooks.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Many commenters asked what it is actually for. Jokes about mind reading and Minority Report were common, as were practical ideas like brain-computer interfaces.</li>
+          <li>One commenter noted that the repo&#x27;s demo is modest. It decodes left/right tones and checkerboards from one second of one participant&#x27;s recording, comparing a plain classifier with one on the frozen model&#x27;s tokens.</li>
+          <li>Privacy and advertising worries ran through the thread. Commenters joked about Meta glasses with mind monitoring, ads that reflect your thoughts, and the training data Meta could collect.</li>
+          <li>Others asked about hardware. Commenters said consumer EEG and fNIRS devices such as Muse and Neurosity Crown give decent signal. One suggested distilling the model to work with consumer-grade data, and another noted MEG is currently impractical for consumers.</li>
+          <li>Discussion was fairly light and jokey. Some wordplay on &#x27;ablations&#x27; as lobotomies, a question about whether this relates to Meta&#x27;s Tribe model, and a Daniel Suarez Daemon reference.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">21</span>
+        <span class="badge">Hardware</span>
+      </div>
+      <h2><a href="https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/">Raspberry Pi 5 sees suspend to RAM support</a></h2>
+      <div class="meta">270 points · <a href="https://news.ycombinator.com/item?id=50798046">100 comments</a> · blog.adafruit.com</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">Adafruit&#x27;s blog reports that the Raspberry Pi 5 now supports suspend to RAM, a long-missing power-saving feature. The article text wasn&#x27;t available, so this summary is based on the discussion and the linked Raspberry Pi announcement. Suspend is reported to draw roughly 230-370 mW for the board alone, and about 450 mW when measured at the wall. Wake from USB and Wake-on-LAN are not supported yet.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Commenters were disappointed that wake from USB and Wake-on-LAN aren&#x27;t supported. They still saw the feature as better than nothing.</li>
+          <li>Some thought 450 mW was high for sleep. Others replied that this figure was measured at the wall, after the AC adapter. The board alone reportedly uses 230-370 mW, and battery use is the typical suspend case.</li>
+          <li>Several commenters found the headline hard to parse. They said dropping &#x27;finally&#x27; and not quoting &#x27;suspend to RAM&#x27; made it read oddly, and one joked it meant shipments had stopped because of the RAM shortage.</li>
+          <li>A side discussion asked why sleep is still flaky on PCs yet works well on phones. Commenters said phones are built around Linux and a separate radio processor, while PC hardware targets Windows&#x27; odd sleep model. Others noted Macs have handled sleep well for decades.</li>
+          <li>RAM prices and scarcity prompted jokes about Sam Altman hoarding memory. Others joked about computing without RAM, and one linked a project running a game on a PC without RAM.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">22</span>
+        <span class="badge">AI &amp; ML</span>
+      </div>
+      <h2><a href="https://www.zyphra.com/our-work/zaya1.5-8b-diffusion">ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding</a></h2>
+      <div class="meta">165 points · <a href="https://news.ycombinator.com/item?id=50843159">20 comments</a> · zyphra.com</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">Zyphra releases ZAYA1.5-8B-Diffusion, an Apache 2.0 mixture-of-experts model (8.8B total, 1.3B active parameters) that drafts a block of tokens with one-step masked diffusion and verifies them autoregressively in the same forward pass. A shared canvas of mask tokens serves every acceptance length, and a small Markov head corrects the drafts. Output follows the same distribution as autoregressive decoding, with up to 2.1x faster decoding. Zyphra reports 61.1% on SWE-bench Verified and a 49.5% average across 16 evals, level with Nemotron 3.5 Lightning at under a third of its size. It reports about 1,200 tokens/s for one request on a B200 and over 25,000 tokens/s across 128 concurrent requests. vLLM supports it from day 0.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Some commenters see it as a good SWE model for its size. Others reply that the absolute scores aren&#x27;t high, so the appeal is efficiency, not raw capability.</li>
+          <li>Many find text diffusion appealing, since drafting a chunk of meaning and then writing it out token by token feels like how people write. Others warn that introspection is an unreliable guide to how the brain works, though speech errors do suggest some planning ahead of output.</li>
+          <li>Commenters ask practical questions: how well diffusion models quantize, whether this can run in single-digit VRAM, and whether diffusion can produce sophisticated abstract code. One says their past attempts with diffusion code models gave mostly non-compiling output.</li>
+          <li>Some question using MoE at this size, because local hosting is limited by keeping all weights in RAM. A reply says it looks much stronger than LFM3 and guesses the choice is for speed on integrated GPU or CPU targets.</li>
+          <li>One commenter speculates about giving the 128 concurrent instances an inbox or cross-attention channels to see how they coordinate. Another says they&#x27;re building a local-model benchmark and wants to try this model.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">23</span>
+        <span class="badge">Business</span>
+      </div>
+      <h2><a href="https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/">Vevo Is Ending Operations, but the Music Videos Will Remain</a></h2>
+      <div class="meta">265 points · <a href="https://news.ycombinator.com/item?id=50817238">135 comments</a> · rollingstone.com</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">Vevo, the music video platform launched in 2009 as a joint venture between Google and major labels including Universal, Sony and EMI, will end operations, with sales and video operations wrapping by March 30. Its videos will stay on YouTube, and its operations will transfer to Sony and Universal. Vevo mostly worked as a distribution hub between the labels and YouTube, and it claimed about 250 billion views. The article says it struggled financially, and its last public earnings, from 2017, showed it breaking even on $650 million in revenue.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Several commenters were puzzled that Vevo needed $650 million in revenue to break even when it made neither the music nor the platform. Others replied that most ad revenue is passed to rightsholders, so the reported profit mostly reflects accounting between stakeholders.</li>
+          <li>Many commenters said they never really understood what Vevo did. Descriptions included a brand, a middleman between middlemen, and another opaque entity taking a cut from artists.</li>
+          <li>One commenter argued that Vevo sat in the worst spot in the chain. It owned neither the content nor the platform, and YouTube ad rates are low, so its margins were squeezed.</li>
+          <li>Some commenters were glad to see it go and called the Vevo branding tacky. Others said labels accepted it for the money and for fear of missing out on YouTube, and that artists probably saw none of it.</li>
+          <li>A side thread noted that AI-generated slop music videos on YouTube now use the Vevo logo on their thumbnails. Commenters guessed this is meant to borrow credibility, or that it is a way to test click-through rates.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">24</span>
+        <span class="badge">Security</span>
+      </div>
+      <h2><a href="https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW">Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation</a></h2>
+      <div class="meta">222 points · <a href="https://news.ycombinator.com/item?id=50831338">102 comments</a> · sec.cloudapps.cisco.com</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">Cisco published a critical advisory for a code injection flaw (CVE-2026-131530) in the Anti-Spam engine of AsyncOS for Cisco Secure Email Gateway. An unauthenticated remote attacker can send an email with crafted SMTP headers and run commands as root. The bug affects physical and virtual appliances in any configuration running an Anti-Spam engine older than 3.13.3-118. Cisco says no workarounds exist, so the fix is to update the engine. Cloud customers need no action. Cisco lists log-based indicators of compromise, warns that root access lets attackers erase evidence, and suggests checking external network and firewall logs. It rates the bug Critical even though the CVSS base score is only 6.5, because the score reflects a chain of weaknesses that are each rated Medium at most.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Many commenters mocked the word &#x27;Secure&#x27; in the product name. Some said that any product that advertises itself as secure is a red flag, and one cited psychological research on self-signalling to explain why.</li>
+          <li>Commenters pointed to a pattern of repeated root-level flaws in Cisco email and related products within a year, including hardcoded or static credentials. They said Cisco has not learned its lesson.</li>
+          <li>A popular thread said the 6.5 CVSS score for unauthenticated root RCE shows how meaningless CVSS can be. Commenters argued that a gateway handling all of an organisation&#x27;s inbound mail in plaintext should score High for confidentiality, integrity and availability, which would give 9.8.</li>
+          <li>Some commenters guessed the cause was something like eval() on email headers inside a security product. They found that plausible from Cisco&#x27;s description, which cites CWE-95 and header parsing.</li>
+          <li>Others asked how such bugs get found. Replies said most software is full of vulnerabilities, and that LLMs and fuzzing now follow long, tedious code paths that humans used to give up on. They added that many such bugs are never disclosed because buyers pay for silence.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">25</span>
+        <span class="badge">Art &amp; Web</span>
+      </div>
+      <h2><a href="https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/">Art is best seen in person</a></h2>
+      <div class="meta">146 points · <a href="https://news.ycombinator.com/item?id=50843169">80 comments</a> · tourreilles.com</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">Ballpoint-pen artist Jean-Marc Tourreilles explains why he rebuilt his website from scratch. His first WordPress/WooCommerce site showed every work at the same size, tracked visitors with cookies, and didn&#x27;t convey what a piece looks like in real life. The new site shows works at relative scale, offers a magnifier, places each piece beside an A4 sheet and a Bic pen, and has a life-size &quot;facing the work&quot; view calibrated with a bank card. It uses no cookies or trackers. He argues that a website is a home while social networks are public squares, and that screens flatten pen pressure, ink sheen and paper grain. The best a screen can do is make you want to see the original.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Many commenters agree with the title and share first-hand examples. Paintings by Winslow Homer, El Greco, Rembrandt and Turner look more vibrant or make more sense in person, and reproductions often get the scale wrong.</li>
+          <li>Some push back. One commenter prefers the Sistine Chapel&#x27;s interactive viewer to standing in a crowd looking at a distant ceiling. Others note the Mona Lisa is underwhelming in person because of its small size and the crowds.</li>
+          <li>Several commenters defend digitization anyway. They cite access limits for people who can&#x27;t travel, preservation against decay or destruction, and the promise of 3D scans and richer metadata. Another commenter replies that no screen offers true color and that light-based works and sculpture are hopeless on a display.</li>
+          <li>On the website question, commenters say owning your own site means you aren&#x27;t a guest on user-hostile platforms. You avoid bans, algorithm control, compression and AI slop, and you can still push copies out to social media and link back.</li>
+          <li>A side thread says photos taken in galleries work as memory triggers, capturing the ambient light, crowd and angle rather than a perfect copy. The same commenter dislikes pushy art selfies. Another thread shows that the Book of Kells&#x27;s tiny pages beat the giant blow-ups beside them.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">26</span>
+        <span class="badge">Policy</span>
+      </div>
+      <h2><a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf">A bill to provide for federal oversight of frontier AI [pdf]</a></h2>
+      <div class="meta">440 points · <a href="https://news.ycombinator.com/item?id=50833479">343 comments</a> · sarajacobs.house.gov</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">The article text was unavailable, so this summary rests on the title and the discussion. The piece is a proposed US House bill, the SAFE AI Act, from Rep. Sara Jacobs. It would set up federal oversight of frontier AI. Commenters say it covers foreign persons (Section 4d) and uses a very broad definition of &quot;artificial intelligence&quot;: a machine-based system that makes predictions, recommendations, or decisions influencing real or virtual environments.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Many commenters reacted negatively to the bill, calling it short-sighted and asking whether regulating software is a fool&#x27;s errand. One compared it to building a great firewall.</li>
+          <li>The definition of AI drew the most specific criticism. Commenters said it is so broad that it covers nearly any program, including ad targeting and online game matchmaking, so it could sweep in software no one thinks of as AI.</li>
+          <li>One commenter said Section 4d extends coverage to foreign persons, which undercuts the idea of simply starting an open-weight model in another country. Another had suggested exactly that.</li>
+          <li>A side debate was about whether the post belongs on HN. One commenter said proposed bills are off topic because few become law, with roughly 2% passing. Others replied that tech companies lobby heavily, so people should be able to discuss bills before they pass.</li>
+          <li>One commenter argued that popular sentiment against AI has been shaped in a way that makes legislation like this possible.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">27</span>
+        <span class="badge">Engineering</span>
+      </div>
+      <h2><a href="https://www.youtube.com/watch?v=-ieJwYq4j-o">How Boom Supersonic is building a jet engine from scratch [video]</a></h2>
+      <div class="meta">123 points · <a href="https://news.ycombinator.com/item?id=50843262">110 comments</a> · youtube.com</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">The article text was unavailable, so this summary is based on the title and the discussion. The video covers how Boom Supersonic is developing its own jet engine, a gas turbine. Commenters say the video ties the engine to the company&#x27;s move into gas turbine generators for AI datacenters. The company intends to fund its supersonic airliner work with that business.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Several commenters were put off or disappointed by the AI datacenter angle. Others answered that gas turbines for on-site power are an old idea, and that datacenters are only the latest use, as operators shift from standby to primary power.</li>
+          <li>Some commenters thought datacenter duty is a good way to rack up long-duration running hours on the engines. Others objected that the engines should serve the grid or hospitals instead. A reply noted that this is Boom&#x27;s plan: sell turbine generators and use the profits to fund the supersonic airliner, which is a risky strategy.</li>
+          <li>Commenters noted that ground turbines could run on cheap or free flared natural gas in some places. One engineer was surprised that these turbines can compete with diesel on cost.</li>
+          <li>Several people said the title is misleading and that they had hoped for a real from-scratch build. They linked a video of someone building a jet engine, and another on single-crystal turbine blade metallurgy that goes deeper than the Boom video.</li>
+          <li>One thread noted Boom&#x27;s 2022 US Air Force partnership and questioned the military ties of the startup scene. A reply called it shortsighted to refuse defense money for work a company would do anyway. A separate thread meta-discussed how the post reached the front page, and a moderator said it came through the second-chance pool.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">28</span>
+        <span class="badge">Show HN</span>
+      </div>
+      <h2><a href="https://toaster.locust.lol">Toaster – Turns whatever’s playing into live Strudel code</a></h2>
+      <div class="meta">167 points · <a href="https://news.ycombinator.com/item?id=50804005">36 comments</a> · toaster.locust.lol</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">Toaster is a browser and desktop music visualizer that listens to whatever is playing (mic, system audio, a file or a built-in demo beat) and writes a live Strudel code approximation of it. It reconstructs the drums on a 16-step grid, plus tempo, bass, chords, key and lead line. The page says it is a reconstruction for show rather than an exact transcription, and that steady beats work best. It also offers many themes, backgrounds, CRT and camera effects, and audio stays on the device.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Several commenters want a YouTube URL import, since few people keep MP3s on their devices anymore and finding music to try it with is awkward.</li>
+          <li>Phone use was the main usability complaint. One user recorded a whistle and couldn&#x27;t work out how to play the code back. The developer replied that it listens continuously by design, and added a play-code button that opens the result in Strudel. Another user couldn&#x27;t pick audio files on an iPad.</li>
+          <li>One skeptical commenter found the UX confusing. The original audio keeps playing while the code is written, pressing O to hear the Strudel version re-ran the transcription and exported a text file, and the results were more funny than accurate.</li>
+          <li>A commenter working on music-to-score transcription said it&#x27;s a hard problem. They guessed the tool avoids ML models, and said a dedicated model gives much better results.</li>
+          <li>Others praised the privacy-first, on-device approach and the creativity of the project. One asked how tempo and key detection work, and another joked that it&#x27;s the era of &#x27;Claudeslop&#x27; and suggested the author hadn&#x27;t used what their agent built.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">29</span>
+        <span class="badge">Developer Tools</span>
+      </div>
+      <h2><a href="https://wiki.tcl-lang.org/page/MyTcl+2">MyTcl Is a Tcl/Tk IDE</a></h2>
+      <div class="meta">116 points · <a href="https://news.ycombinator.com/item?id=50843623">44 comments</a> · wiki.tcl-lang.org</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">MyTcl 2 is a commercial Tcl/Tk IDE for Windows and Linux, written entirely in Tcl. It combines an editor with completion, go-to-definition and live checks, a debugger for Tcl 8.5, 8.6 and 9.0, a Tk/ttk form designer, and a builder for single-file executables. The author began it as a test bed for his tkribbon widget library (ribbon, docking panes, Scintilla editor) and it grew into a tool he uses daily. It has a 30-day full-featured trial. After the trial the editor, help, console and Run still work, but the debugger, form designer, builder and some other features need a license key.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Commenters were impressed by how good the UI looks. They said Tk&#x27;s reputation for dated Motif-style looks is largely obsolete now that ttk and third-party libraries exist, though one wished Tk would fix long-standing gaps such as scrollable frames and exporting canvas drawings.</li>
+          <li>Some commenters complained that Tk apps still have weak keyboard navigation and inconsistent behavior. Others recalled that Tk looked good and was easy to program for its era, since a clickable button took only a few lines. They also said it was one of the first toolkits with relative layout and automatic resizing.</li>
+          <li>A newer Tcl user said the language grew on them. They liked its simplicity and its lack of string-quoting problems, but disliked quirks such as unbalanced braces in comments, and said the tooling is poor. Replies suggested moving to Python where possible, and one asked whether Tcl might actually be faster.</li>
+          <li>Many comments were nostalgic or about where Tcl is still used: Eggdrop IRC bots, expect, embedding in C apps (now often replaced by Lua), and automation on Cisco network devices.</li>
+          <li>The discussion was mostly about Tcl and Tk in general. There was little debate about the IDE&#x27;s features or its commercial, closed-source license.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="card">
+    <summary class="card-head">
+      <div class="card-top">
+        <span class="rank">30</span>
+        <span class="badge">Food &amp; Culture</span>
+      </div>
+      <h2><a href="https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9">German restaurant serves up the full grandma experience</a></h2>
+      <div class="meta">173 points · <a href="https://news.ycombinator.com/item?id=50843600">87 comments</a> · apnews.com</div>
+    </summary>
+    <div class="card-body">
+      <p class="summary">The article text was unavailable, so this summary is based on the title and the discussion. The AP piece appears to profile a German restaurant that recreates a visit to grandma&#x27;s kitchen. It seems to serve traditional home-style dishes such as Königsberger Klopse (meatballs in caper sauce) in a nostalgic, doting atmosphere.</p>
+      <div class="discussion">
+        <h3>What the comments said</h3>
+        <ul>
+          <li>Several commenters shared nostalgic memories of grandmothers, such as a grandma sitting and watching you eat. They joked about whether the restaurant reproduces that.</li>
+          <li>One commenter said they miss the family dinners and village home-style restaurants from a past relationship. They can cook many of the dishes now, but said it isn&#x27;t the same.</li>
+          <li>A commenter identified the dish in the video as Königsberger Klopse. A reply noted the frustration of cooking a dish you&#x27;ve never tasted authentically, since you can&#x27;t know if you got it right.</li>
+          <li>A commenter who works part-time in service said playful banter with guests, like quips when serving cocktails, earns good tips. This tied into the idea of selling an experience rather than just food.</li>
+          <li>Others linked a satirical Onion piece about a family-style restaurant with accusatory parents. One replier said a local restaurant really did this to a small degree, and that it was part of the appeal.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <footer>Generated 2026-12-11 15:09 UTC · summaries by Claude · source: news.ycombinator.com</footer>
+</div>
+<script>
+function setAll(open) {
+  document.querySelectorAll('details.card').forEach(d => d.open = open);
+}
+</script>
+</body>
+</html>
