@@ -20,6 +20,8 @@ python3 <skill-dir>/scripts/fetch_hn.py --out <scratch>/hn-data [--day YYYY-MM-D
 - The stdout summary flags stories with `NO ARTICLE TEXT` or `NO COMMENTS` — note these for Step 2.
 - If it errors with "no stories parsed", HN's markup changed: fetch the front page yourself (WebFetch or curl) and build equivalent per-story JSON before continuing.
 
+**Scripted alternative to Steps 2–3:** `python3 <skill-dir>/scripts/build_digest.py --data <scratch>/hn-data --out <file>` makes one `claude -p` call per story (schema-checked JSON, per-story retries) and renders the page itself. It needs the `claude` CLI signed in; the daily GitHub run uses it. When working interactively, follow Steps 2–3 yourself.
+
 ## Step 2: Read and understand each story
 
 Read the story files one at a time (they're sized to be context-friendly). For each story produce:
@@ -41,13 +43,13 @@ Use `<skill-dir>/assets/template.html`: copy it, replace the `{{...}}` placehold
 
 ## Archive index (when saving into an archive repo)
 
-If the digest is being saved into an archive directory that keeps digests under `<repo>/digests/` (like the daily routine does), rebuild the clickable calendar landing page afterwards:
+If the digest is being saved into an archive directory that keeps digests under `<repo>/digests/` (like the daily run does), rebuild the site afterwards:
 
 ```bash
-python3 <skill-dir>/scripts/build_index.py --repo <repo>
+python3 <skill-dir>/scripts/build_index.py --repo <repo> [--keep-days 7]
 ```
 
-It scans `digests/` and rewrites `<repo>/index.html` — one month grid per month, digest days linked.
+It deletes digests older than the 7-day window ending at the newest one, writes a strip of links to the remaining days into every page, and makes `<repo>/index.html` mirror the latest digest.
 
 ## Step 4: Deliver
 

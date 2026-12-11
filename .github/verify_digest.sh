@@ -4,14 +4,13 @@
 # This exists because the "Commit and push" step treats "no changes to commit"
 # as exit 0, so a run where Claude generated nothing would still be reported as
 # a green success. This script makes that case fail LOUDLY instead: the daily
-# job calls it as a hard gate before committing (and as a soft check to decide
-# whether to retry generation).
+# job calls it as a hard gate before committing.
 #
 # Contract: a digest file for yesterday (UTC) must exist, be the newest digest
 # present, and contain a plausible number of story cards. Run from the repo root.
 set -euo pipefail
 
-EXPECTED=$(date -u -d 'yesterday' +%F)   # the front-page day this run covers
+EXPECTED="${1:-$(date -u -d 'yesterday' +%F)}"   # the front-page day this run covers
 FILE="digests/hn-digest-${EXPECTED}.html"
 NEWEST=$(ls digests/hn-digest-*.html 2>/dev/null \
            | sed -E 's:.*/hn-digest-(.*)\.html:\1:' | sort | tail -1)

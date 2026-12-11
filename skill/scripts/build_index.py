@@ -1,25 +1,45 @@
 #!/usr/bin/env python3
-"""Build index.html for an HN digest archive repo.
+"""Maintain the digest site: keep the newest digests, link them together, and
+make index.html mirror the latest one.
 
-The landing page mirrors the LATEST digest (its styles and story cards are
-extracted straight from the newest file in <repo>/digests/, so the index never
-drifts from the digest design), plus an "Archive" button in the toolbar that
-unfolds a clickable calendar of every archived day.
-
-Scans <repo>/digests/ for files named hn-digest-YYYY-MM-DD.html and writes
-<repo>/index.html. Stdlib only.
+Every page - the index and each digest - carries the same strip of day links,
+so any day is one click from any other. Only about a week of digests is kept,
+so the strip is simply rewritten into each of them on every run: it stays
+current without any JavaScript.
 
 Usage:
-    python3 build_index.py --repo /path/to/archive-repo
+    python3 build_index.py --repo /path/to/archive-repo [--keep-days 7]
+
+Scans <repo>/digests/ for hn-digest-YYYY-MM-DD.html and deletes those dated
+outside the --keep-days window that ends at the newest digest (0 keeps
+everything; the newest is never deleted, so the site can't go empty after a run
+of failed days). Then rewrites the day strip in the rest and writes
+<repo>/index.html. Stdlib only.
 """
 
 import argparse
-import calendar
 import datetime
 import re
 from pathlib import Path
 
-PAGE = """<!DOCTYPE html>
+# The strip carries its own styles (built on the digest's colour variables), so
+# it drops into a digest written from any version of the template.
+NAV_START, NAV_END = "<!--days-nav-->", "<!--/days-nav-->"
+NAV_STYLE = """<style>
+  .days { display: flex; flex-wrap: wrap; gap: 5px; margin: 0 0 10px; }
+  .days a {
+    display: flex; flex-direction: column; align-items: center; min-width: 42px;
+    padding: 3px 6px; border: 1px solid var(--border); border-radius: 6px;
+    background: var(--card); color: var(--muted); text-decoration: none; line-height: 1.2;
+  }
+  .days a small { font-size: 10px; text-transform: uppercase; letter-spacing: .04em; }
+  .days a b { font-size: 14px; color: var(--text); }
+  .days a:hover { border-color: var(--accent); }
+  .days a[aria-current="page"] { border-color: var(--accent); background: var(--badge-bg); }
+  .days a[aria-current="page"] b, .days a[aria-current="page"] small { color: var(--badge-text); }
+</style>"""
+
+INDEX_PAGE = """<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -27,50 +47,18 @@ PAGE = """<!DOCTYPE html>
 <title>Hacker News Daily Digest</title>
 <style>
 {{DIGEST_STYLE}}
-  /* --- archive calendar (index-only) --- */
-  #archive-panel { margin: 0 0 20px; }
-  .archive-note { color: var(--muted); font-size: 13px; margin: 0 0 10px; }
-  .months { display: flex; flex-wrap: wrap; gap: 18px; }
-  .month {
-    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
-    padding: 16px 18px; width: 296px; flex-grow: 0;
-  }
-  .month h2 { margin: 0 0 12px; font-size: 16px; }
-  .grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
-  .dow {
-    text-align: center; font-size: 11px; font-weight: 600; color: var(--muted);
-    text-transform: uppercase; padding-bottom: 2px;
-  }
-  .day {
-    aspect-ratio: 1; display: flex; align-items: center; justify-content: center;
-    border-radius: 8px; font-size: 14px; color: var(--muted);
-  }
-  a.day {
-    background: var(--badge-bg); color: var(--badge-text); font-weight: 700;
-    text-decoration: none; border: 1px solid transparent;
-  }
-  a.day:hover { background: var(--accent); color: #fff; }
-  .day.today { border: 1px solid var(--accent); }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
     <h1>Hacker News Daily Digest</h1>
-    <div class="sub">{{SUB}} · <a href="digests/hn-digest-{{LATEST}}.html">permalink</a></div>
+    <div class="sub">{{SUB}}</div>
   </header>
 
   <div class="controls">
     <button onclick="setAll(true)">Expand all</button>
     <button onclick="setAll(false)">Collapse all</button>
-    <button onclick="toggleArchive()" id="archive-btn">&#128197; Archive</button>
-  </div>
-
-  <div id="archive-panel" hidden>
-    <p class="archive-note">{{COUNT}} archived {{DIGEST_WORD}} · highlighted days are clickable</p>
-    <div class="months">
-{{MONTHS}}
-    </div>
   </div>
 
 {{CARDS}}
@@ -81,38 +69,46 @@ PAGE = """<!DOCTYPE html>
 function setAll(open) {
   document.querySelectorAll('details.card').forEach(d => d.open = open);
 }
-function toggleArchive() {
-  const p = document.getElementById('archive-panel');
-  p.hidden = !p.hidden;
-}
 </script>
 </body>
 </html>
 """
 
 
-def month_section(year, month, dates, today):
-    cal = calendar.Calendar(firstweekday=6)  # Sunday-first
-    cells = [f'<div class="dow">{d}</div>' for d in ("S", "M", "T", "W", "T", "F", "S")]
-    for week in cal.monthdayscalendar(year, month):
-        for day in week:
-            if day == 0:
-                cells.append('<div class="day"></div>')
-                continue
-            date = datetime.date(year, month, day)
-            today_cls = " today" if date == today else ""
-            if date in dates:
-                cells.append(
-                    f'<a class="day{today_cls}" href="digests/hn-digest-{date.isoformat()}.html" '
-                    f'title="Digest for {date.isoformat()}">{day}</a>'
-                )
-            else:
-                cells.append(f'<div class="day{today_cls}">{day}</div>')
-    name = f"{calendar.month_name[month]} {year}"
-    return (
-        f'      <section class="month">\n        <h2>{name}</h2>\n'
-        f'        <div class="grid">{"".join(cells)}</div>\n      </section>'
-    )
+def digests(repo):
+    """(date, path) for every digest, newest first."""
+    found = []
+    for f in (repo / "digests").glob("hn-digest-*.html"):
+        m = re.fullmatch(r"hn-digest-(\d{4}-\d{2}-\d{2})\.html", f.name)
+        if m:
+            found.append((datetime.date.fromisoformat(m.group(1)), f))
+    return sorted(found, reverse=True)
+
+
+def nav_block(days, current, href_prefix):
+    links = []
+    for d in days:
+        attrs = ' aria-current="page"' if d == current else ""
+        title = f"{d:%A, %B} {d.day}"
+        links.append(f'    <a href="{href_prefix}hn-digest-{d.isoformat()}.html" '
+                     f'title="{title}"{attrs}><small>{d:%a}</small><b>{d.day}</b></a>')
+    return "\n".join([
+        f"  {NAV_START}",
+        NAV_STYLE,
+        '  <nav class="days" aria-label="Recent digests">',
+        *links,
+        "  </nav>",
+        f"  {NAV_END}",
+    ])
+
+
+def set_nav(page, block, where):
+    """Put the strip right after the header, replacing any earlier copy."""
+    page = re.sub(rf"\n?[ \t]*{re.escape(NAV_START)}.*?{re.escape(NAV_END)}", "",
+                  page, flags=re.DOTALL)
+    if "</header>" not in page:
+        raise SystemExit(f"no </header> in {where} - markup drifted from the template")
+    return page.replace("</header>", "</header>\n\n" + block, 1)
 
 
 def extract(pattern, text, what, path):
@@ -126,44 +122,43 @@ def extract(pattern, text, what, path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", required=True, help="archive repo root (contains digests/)")
+    ap.add_argument("--keep-days", type=int, default=7,
+                    help="days of digests to keep, ending at the newest; 0 keeps all")
     args = ap.parse_args()
     repo = Path(args.repo)
 
-    dates = set()
-    for f in (repo / "digests").glob("hn-digest-*.html"):
-        m = re.fullmatch(r"hn-digest-(\d{4}-\d{2}-\d{2})\.html", f.name)
-        if m:
-            dates.add(datetime.date.fromisoformat(m.group(1)))
-    if not dates:
+    found = digests(repo)
+    if not found:
         raise SystemExit(f"no digest files found in {repo / 'digests'}")
+    pruned = 0
+    if args.keep_days > 0:
+        newest = found[0][0]
+        kept = [(d, p) for d, p in found if (newest - d).days < args.keep_days]
+        for _, path in found[len(kept):]:
+            path.unlink()
+        pruned, found = len(found) - len(kept), kept
+    days = [d for d, _ in found]
 
-    latest = max(dates)
-    latest_path = repo / "digests" / f"hn-digest-{latest.isoformat()}.html"
-    digest = latest_path.read_text()
-    # strip HTML comments first so a leftover template comment (which contains
-    # example card markup) can't pollute the extraction
-    digest = re.sub(r"<!--.*?-->", "", digest, flags=re.DOTALL)
+    for d, path in found:
+        page = set_nav(path.read_text(), nav_block(days, d, ""), path)
+        path.write_text(page)
 
+    latest, latest_path = found[0]
+    # Comments are stripped first so a leftover template comment (which holds
+    # example card markup) can't leak into the extraction.
+    digest = re.sub(r"<!--.*?-->", "", latest_path.read_text(), flags=re.DOTALL)
+    digest = re.sub(r"<nav class=\"days\".*?</nav>", "", digest, flags=re.DOTALL)
     style = extract(r"<style>(.*?)</style>", digest, "stylesheet", latest_path)
     sub = extract(r'<div class="sub">(.*?)</div>', digest, "subtitle", latest_path)
     cards = extract(r'(<details class="card">.*</details>)', digest, "story cards", latest_path)
 
-    today = datetime.date.today()
-    months = sorted({(d.year, d.month) for d in dates}, reverse=True)
-    sections = "\n".join(month_section(y, m, dates, today) for y, m in months)
-
-    out = (
-        PAGE.replace("{{DIGEST_STYLE}}", style)
-        .replace("{{SUB}}", sub)
-        .replace("{{LATEST}}", latest.isoformat())
-        .replace("{{MONTHS}}", sections)
-        .replace("{{COUNT}}", str(len(dates)))
-        .replace("{{DIGEST_WORD}}", "digest" if len(dates) == 1 else "digests")
-        .replace("{{CARDS}}", cards)
-    )
-    (repo / "index.html").write_text(out)
+    index = (INDEX_PAGE.replace("{{DIGEST_STYLE}}", style)
+             .replace("{{SUB}}", sub)
+             .replace("{{CARDS}}", "  " + cards))
+    index = set_nav(index, nav_block(days, latest, "digests/"), "index.html")
+    (repo / "index.html").write_text(index)
     print(f"wrote {repo / 'index.html'}: mirrors {latest.isoformat()}, "
-          f"{len(dates)} digests across {len(months)} month(s)")
+          f"{len(found)} digests linked, {pruned} pruned")
 
 
 if __name__ == "__main__":
