@@ -1,12 +1,18 @@
 name: Daily HN Digest
 
 on:
+  # The main trigger is an outside dispatch at 6am Eastern (trigger/dispatch.sh
+  # on a Raspberry Pi): dispatched runs start within seconds, while GitHub's own
+  # schedule often starts hours late. The schedule below is a backup for
+  # mornings the Pi misses; a run for a day already published does nothing.
   schedule:
-    # 7:43 UTC. Cron is UTC and best-effort: GitHub queues scheduled runs and
-    # can start them hours late, so this is set early and off the :00/:30 herd.
-    # The run always builds yesterday's (UTC) front page, whenever it starts.
-    - cron: "43 7 * * *"
-  workflow_dispatch: {}
+    - cron: "17 13 * * *"   # 13:17 UTC, after the Pi's usual run
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Rebuild even if this day's digest is already published"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -25,21 +31,35 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Install Claude Code CLI
-        run: npm install -g @anthropic-ai/claude-code
-
+      # Yesterday in Pacific time is the most recent day that has fully ended
+      # everywhere in the US, so it's a finished front page whenever a (possibly
+      # hours-late) run starts.
       - name: Pick the day
         id: day
-        run: echo "day=$(date -u -d yesterday +%F)" >> "$GITHUB_OUTPUT"
+        env:
+          FORCE: ${{ inputs.force }}
+        run: |
+          day=$(TZ=America/Los_Angeles date -d yesterday +%F)
+          echo "day=$day" >> "$GITHUB_OUTPUT"
+          if [ -f "digests/hn-digest-$day.html" ] && [ "$FORCE" != "true" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "Digest for $day is already published; nothing to do."
+          fi
+
+      - name: Install Claude Code CLI
+        if: steps.day.outputs.skip != 'true'
+        run: npm install -g @anthropic-ai/claude-code
 
       # Plain code drives the run; Claude is called once per story for a
       # schema-checked summary (skill/scripts/build_digest.py), with per-story
       # retries. Every step's output lands in this log, so a failure says what
       # went wrong instead of ending in a silent no-op.
       - name: Build digest
+        if: steps.day.outputs.skip != 'true'
         run: bash .github/build_site.sh "${{ steps.day.outputs.day }}"
 
       - name: Commit and push
+        if: steps.day.outputs.skip != 'true'
         env:
           DAY: ${{ steps.day.outputs.day }}
         run: |

@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       day:
-        description: "Front-page day (YYYY-MM-DD); blank = yesterday, UTC"
+        description: "Front-page day (YYYY-MM-DD); blank = yesterday, Pacific"
         required: false
         default: ""
 

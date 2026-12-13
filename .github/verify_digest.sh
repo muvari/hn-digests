@@ -6,11 +6,11 @@
 # a green success. This script makes that case fail LOUDLY instead: the daily
 # job calls it as a hard gate before committing.
 #
-# Contract: a digest file for yesterday (UTC) must exist, be the newest digest
+# Contract: a digest file for the given day (default: yesterday, Pacific) must exist, be the newest digest
 # present, and contain a plausible number of story cards. Run from the repo root.
 set -euo pipefail
 
-EXPECTED="${1:-$(date -u -d 'yesterday' +%F)}"   # the front-page day this run covers
+EXPECTED="${1:-$(TZ=America/Los_Angeles date -d yesterday +%F)}"   # the front-page day this run covers
 FILE="digests/hn-digest-${EXPECTED}.html"
 NEWEST=$(ls digests/hn-digest-*.html 2>/dev/null \
            | sed -E 's:.*/hn-digest-(.*)\.html:\1:' | sort | tail -1)

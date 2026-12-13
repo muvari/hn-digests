@@ -3,10 +3,10 @@
 # digests older than $KEEP_DAYS days, re-link every page, verify. Shared by the daily
 # workflow and the manual dry run so the two can't drift. Never touches git.
 #
-# Usage: bash .github/build_site.sh [YYYY-MM-DD]   (default: yesterday, UTC)
+# Usage: bash .github/build_site.sh [YYYY-MM-DD]   (default: yesterday, Pacific)
 set -euo pipefail
 
-DAY="${1:-$(date -u -d yesterday +%F)}"
+DAY="${1:-$(TZ=America/Los_Angeles date -d yesterday +%F)}"
 KEEP_DAYS="${KEEP_DAYS:-7}"
 DATA="$(mktemp -d)"
 

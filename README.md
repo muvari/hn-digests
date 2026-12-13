@@ -12,9 +12,12 @@ Only the last 7 days are kept; older digests are deleted on each run.
 
 ## How the daily run works
 
-`.github/workflows/daily-digest.yml` runs once a day (cron 7:43 UTC; GitHub
-often starts scheduled runs hours late) and builds the digest for yesterday,
-UTC, via `.github/build_site.sh`:
+`.github/workflows/daily-digest.yml` builds the digest for yesterday (Pacific
+time, the latest-ending US day, so it's finished whenever a run starts) via
+`.github/build_site.sh`. It's started each morning by a Raspberry Pi (below);
+GitHub's own schedule (13:17 UTC) is a backup, since it often starts hours
+late. A run for a day that's already published does nothing, so both can fire
+safely. The steps:
 
 1. `skill/scripts/fetch_hn.py --day <day>` fetches the front page, each
    article's text and the top comment threads.
@@ -45,7 +48,40 @@ gh workflow run dry-run.yml -f day=2026-12-10
 ```
 
 **Turning the daily run on or off:** `gh workflow enable daily-digest.yml` /
-`gh workflow disable daily-digest.yml`.
+`gh workflow disable daily-digest.yml`. To rebuild a day that's already
+published: `gh workflow run daily-digest.yml -f force=true`.
+
+## Morning trigger (Raspberry Pi)
+
+`trigger/dispatch.sh` starts the workflow through GitHub's API; a dispatched
+run starts within seconds. It needs only `curl` and a token that can do nothing
+but start workflows in this repo.
+
+1. **Token:** GitHub → Settings → Developer settings → Fine-grained tokens →
+   Generate. Repository access: *Only select repositories* →
+   `muvari/hn-digests`. Permissions: *Actions* → *Read and write*. Nothing else.
+2. **On the Pi:**
+
+   ```bash
+   sudo timedatectl set-timezone America/New_York
+   mkdir -p ~/.config/hn-digest && chmod 700 ~/.config/hn-digest
+   curl -fsSL https://raw.githubusercontent.com/muvari/hn-digests/main/trigger/dispatch.sh -o ~/hn-dispatch.sh
+   chmod +x ~/hn-dispatch.sh
+   read -rs t && printf '%s\n' "$t" > ~/.config/hn-digest/token && chmod 600 ~/.config/hn-digest/token
+   ```
+
+   (`read -rs` takes the token without echoing it or saving it in shell
+   history: paste it, press Enter.)
+3. **Test:** `~/hn-dispatch.sh` should print `dispatched daily-digest.yml`, and
+   a run should appear in the Actions tab.
+4. **Schedule** with `crontab -e`:
+
+   ```
+   0 6 * * * $HOME/hn-dispatch.sh >> $HOME/.config/hn-digest/dispatch.log 2>&1
+   ```
+
+When the token expires, the log shows `HTTP 401`; generate a new one and
+overwrite the token file.
 
 ## What's in this repo
 
@@ -62,6 +98,7 @@ skill/                     the Claude skill (canonical copy)
 ├── build_site.sh            the build, shared by both workflows
 ├── verify_digest.sh         the "did we actually produce a digest" gate
 └── workflows/               daily run + manual dry run
+trigger/dispatch.sh          morning trigger, run from cron on the Pi
 ```
 
 ## Using the skill interactively
