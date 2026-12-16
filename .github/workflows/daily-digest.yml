@@ -2,11 +2,12 @@ name: Daily HN Digest
 
 on:
   # The main trigger is an outside dispatch at 6am Eastern (trigger/dispatch.sh
-  # on a Raspberry Pi): dispatched runs start within seconds, while GitHub's own
-  # schedule often starts hours late. The schedule below is a backup for
-  # mornings the Pi misses; a run for a day already published does nothing.
+  # on a Raspberry Pi): dispatched runs start within seconds. GitHub's own
+  # schedule is only a backup: it has started runs 17-22 hours late, so it
+  # fires every 2 hours and the first run to land after the day is over builds
+  # it. A run for a day already published exits in seconds.
   schedule:
-    - cron: "17 13 * * *"   # 13:17 UTC, after the Pi's usual run
+    - cron: "17 */2 * * *"   # :17 past every even hour, UTC
   workflow_dispatch:
     inputs:
       force:

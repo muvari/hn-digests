@@ -15,9 +15,10 @@ Only the last 7 days are kept; older digests are deleted on each run.
 `.github/workflows/daily-digest.yml` builds the digest for yesterday (Pacific
 time, the latest-ending US day, so it's finished whenever a run starts) via
 `.github/build_site.sh`. It's started each morning by a Raspberry Pi (below);
-GitHub's own schedule (13:17 UTC) is a backup, since it often starts hours
-late. A run for a day that's already published does nothing, so both can fire
-safely. The steps:
+GitHub's own schedule is a backup: it has started runs 17-22 hours late, so
+it fires every 2 hours and whichever run lands first after the day is over
+builds it. A run for a day that's already published exits in seconds, so all
+of these can fire safely. The steps:
 
 1. `skill/scripts/fetch_hn.py --day <day>` fetches the front page, each
    article's text and the top comment threads.
