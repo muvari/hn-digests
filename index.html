@@ -85,7 +85,7 @@
 <div class="wrap">
   <header>
     <h1>Hacker News Daily Digest</h1>
-    <div class="sub">Top 30 stories from <a href="https://news.ycombinator.com/front?day=2026-12-18">the front page</a> of Friday, December 18, 2026</div>
+    <div class="sub">Top 30 stories from <a href="https://news.ycombinator.com/front?day=2026-12-19">the front page</a> of Saturday, December 19, 2026</div>
   </header>
 
   <!--days-nav-->
@@ -103,12 +103,12 @@
   .days a[aria-current="page"] b, .days a[aria-current="page"] small { color: var(--badge-text); }
 </style>
   <nav class="days" aria-label="Recent digests">
-    <a href="digests/hn-digest-2026-12-18.html" title="Friday, December 18" aria-current="page"><small>Fri</small><b>18</b></a>
+    <a href="digests/hn-digest-2026-12-19.html" title="Saturday, December 19" aria-current="page"><small>Sat</small><b>19</b></a>
+    <a href="digests/hn-digest-2026-12-18.html" title="Friday, December 18"><small>Fri</small><b>18</b></a>
     <a href="digests/hn-digest-2026-12-17.html" title="Thursday, December 17"><small>Thu</small><b>17</b></a>
     <a href="digests/hn-digest-2026-12-16.html" title="Wednesday, December 16"><small>Wed</small><b>16</b></a>
     <a href="digests/hn-digest-2026-12-15.html" title="Tuesday, December 15"><small>Tue</small><b>15</b></a>
     <a href="digests/hn-digest-2026-12-14.html" title="Monday, December 14"><small>Mon</small><b>14</b></a>
-    <a href="digests/hn-digest-2026-12-12.html" title="Saturday, December 12"><small>Sat</small><b>12</b></a>
   </nav>
   <!--/days-nav-->
 
@@ -121,21 +121,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">1</span>
-        <span class="badge">Data Preservation</span>
+        <span class="badge">AI &amp; ML</span>
       </div>
-      <h2><a href="https://project-elyx.github.io/ATor/">Anna&#x27;s Archive Torrent Swarm Triage</a></h2>
-      <div class="meta">1,068 points · <a href="https://news.ycombinator.com/item?id=50955002">303 comments</a> · project-elyx.github.io</div>
+      <h2><a href="https://news.ycombinator.com/item?id=50968353">Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code</a></h2>
+      <div class="meta">1,543 points · <a href="https://news.ycombinator.com/item?id=50968353">476 comments</a> · news.ycombinator.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">ATor is a live dashboard that tracks the health of Anna&#x27;s Archive&#x27;s torrent swarm. It sorts torrents by seeder count into dead (0), critical (1-2), endangered (3-5) and healthy (more than 5), and shows the terabytes in each group. Volunteers say how much disk space they can give. A seed generator then picks the most at-risk torrents that fit, using modes such as mixed rescue, smallest first, or Anna&#x27;s own seeding formula. The page gives magnet links and CSV export. Its data comes from a scraper script that contributors can re-run and submit as a pull request.</p>
+      <p class="summary">This is a Tell HN self post, so there is no article. This summary is based on the discussion. The author says Anthropic&#x27;s Opus 5.5 refuses to work on code that is merely &quot;biology-adjacent&quot;. The author gives one example: it declined to code review a DeepSeek implementation of a plan written by another Claude model. Commenters mostly treat the over-broad bio safeguards as a known problem, and they disagree about how widely it affects people.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Commenters liked the tool because it lets people donate a few spare gigabytes to preservation without paying for a NAS. One wished they could buy a pre-filled NAS, but said fear of heavy fines and prison for distributing copyrighted data put them off.</li>
-          <li>One commenter asked whether a P2P distributed storage system, where you give space but don&#x27;t choose which blocks you host, would keep unpopular items alive better than torrents. Replies said torrents already exist and have wide client support. They also said people wouldn&#x27;t pay to host the material under any protocol, and that torrents are already a P2P distributed filesystem.</li>
-          <li>A debated thread questioned whether HN should promote piracy on its front page. Replies called it civil disobedience, or said much of what is popular on HN in 2026 depends on piracy anyway. Others thought the objection was naive.</li>
-          <li>A first-hand anecdote: one commenter put 100+ GB of Linux Humble Bundle games, taken from an unsecured FTP server, on The Pirate Bay. A few dedicated seeders have kept it alive for years, and the commenter hopes Anna&#x27;s Archive gets the same. Others thanked them, while one warned them to delete the post.</li>
-          <li>On practical seeding, commenters pointed to cheap seedbox and VPS deals on LowEndTalk and LowEndBox, and warned to check a host&#x27;s terms of service and use a proxy or VPN. Asked about reviving the dead torrents, one joked that copies sit on AI labs&#x27; hard drives.</li>
+          <li>Many commenters say Anthropic&#x27;s bio safeguards are blunt and over-trigger. One example given was a refusal to answer a plain question about public databases of TCR sequences from cancer patients. Another was the early days when even &quot;What are mitochondria&quot; was blocked. The common view is that Anthropic is acting scared and doesn&#x27;t understand biology.</li>
+          <li>Some commenters doubt how widespread the problem is. They say most HN users don&#x27;t do bio or ML research and have rarely hit a refusal. Others who do bio work say refusals are rare but vary a lot by subspecialty, and that earlier models were far worse than later versions.</li>
+          <li>A cynical explanation is that blanket bio refusals are a cheap way to win public-perception points. Most users only code, so they never hit the safeguards. Another guess is that Opus is easier to trick than the other models, so it gets a wider ban.</li>
+          <li>Some commenters report refusals spreading beyond bio. One says they can&#x27;t get the models to review their own code for security bugs, and another says Opus 5.5 now only works well on webapps. Several say they are looking for alternatives, and one says Gemini is the only option for biology-adjacent work.</li>
+          <li>A side thread worries that researchers&#x27; work could be taken by AI labs. The counterargument is that unique proprietary datasets, which take years to assemble, are what matter, and results can&#x27;t be published without the raw data.</li>
         </ul>
       </div>
     </div>
@@ -145,21 +145,22 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">2</span>
-        <span class="badge">Policy</span>
+        <span class="badge">AI Policy</span>
       </div>
-      <h2><a href="https://murugappan.com/long-live-annas-archive/">Long Live Anna&#x27;s Archive</a></h2>
-      <div class="meta">1,206 points · <a href="https://news.ycombinator.com/item?id=50951237">319 comments</a> · murugappan.com</div>
+      <h2><a href="https://twitter.com/mark_k/status/2134189805395120497">Anthropic is becoming one of the greatest threats to scientific freedom</a></h2>
+      <div class="meta">2,536 points · <a href="https://news.ycombinator.com/item?id=50965083">859 comments</a> · twitter.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">A personal essay mourning the indefinite takedown of Anna&#x27;s Archive, which the author calls the biggest public library in human history. The author, a writer, filmmaker, musician and artist, says creators mostly don&#x27;t mind fellow humans pirating their work, and that many people cannot afford books. The essay contrasts the shutdown with Anthropic&#x27;s Project Panama, which bought and scanned millions of books for Claude training, and with the company&#x27;s mild penalty. It argues that anti-piracy law restricts public access more than it restrains AI companies.</p>
+      <p class="summary">The linked item is a tweet from Mark K. that accuses Anthropic of becoming one of the greatest threats to scientific freedom and technological progress, and says it does this &quot;under the guise of saving humanity.&quot; The article text wasn&#x27;t available, so this summary rests on the discussion. Commenters suggest the complaint concerns Anthropic restricting access to models or knowledge and pushing for regulation.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Commenters wondered whether the archive can be rebuilt. Some estimated the storage at roughly $50-60 thousand, and others said it needs skilled and daring people more than money.</li>
-          <li>Several commenters challenged the claim that most creators want piracy to stop. They offered their own experience as developers and authors who are glad to see their work spread, and said it is the commercial intermediaries who object.</li>
-          <li>Some commenters called the author inconsistent for opposing copyright while condemning AI firms for violating it. Others replied that the complaint is about unequal enforcement: big tech gets small penalties while small projects are shut down.</li>
-          <li>One thread disputed the idea that AI is the best way to put all human knowledge in everyone&#x27;s hands. Commenters said a summary is not the source, and that AI companies hoard knowledge and have every incentive to charge for it.</li>
-          <li>A commenter corrected the essay: Project Panama&#x27;s book scanning was ruled legal, and Anthropic was penalized for pirated downloads elsewhere. Others answered that being legal doesn&#x27;t make it ethical. A few speculated, without evidence, that AI companies or Spotify were behind the takedown.</li>
+          <li>Many commenters are hostile to Anthropic. One cancelled a subscription after about a year and a half and urged engineers and managers to diversify across model vendors instead of depending on one company. Others called the company hypocritical or scammy.</li>
+          <li>A prominent thread argues that the real threat is regulatory capture. Anthropic is seen as an industry leader that could lobby for rules limiting open models and raising hurdles for competitors. Commenters cited public choice theory. Others said LLMs came from the work of many companies and people, so Anthropic doesn&#x27;t own the technology.</li>
+          <li>Some commenters object to the tweet&#x27;s premise. One said technological progress has outpaced wisdom and is now a source of harm. Others replied that progress has consistently improved lives and that the world still needs more of it. A further reply said the two positions contradict each other when a company wants to advance and also control knowledge.</li>
+          <li>Commenters questioned the &#x27;intelligence&#x27; framing. One warned that calling LLMs intelligence can become anti-human rhetoric that helps firms build a monopoly. Others said the capitalist playbook is simply being applied to AI.</li>
+          <li>Commenters also asked what happened to the Pentagon &#x27;supply chain risk&#x27; designation. The replies were that it quietly went away, that federal agencies and contractors kept using Anthropic, and that it may have been theater. Some used it to argue that Anthropic&#x27;s moral claims are a farce. A side thread asked for local or AMD-friendly alternatives to Claude Code.</li>
+          <li>A few comments were jokes or one-liners. One said Google should enforce its transformer patent against Anthropic, and others asked whether any such patent exists. Another said Skynet would come from Anthropic.</li>
         </ul>
       </div>
     </div>
@@ -169,20 +170,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">3</span>
-        <span class="badge">Show HN</span>
+        <span class="badge">Licensing</span>
       </div>
-      <h2><a href="https://meet.hn">The Hacker News community in your city</a></h2>
-      <div class="meta">837 points · <a href="https://news.ycombinator.com/item?id=50947153">287 comments</a> · meet.hn</div>
+      <h2><a href="https://github.com/the-shop/mitnc">MIT + NO CLAUDE License (MITNC-1.0)</a></h2>
+      <div class="meta">1,963 points · <a href="https://news.ycombinator.com/item?id=50966598">457 comments</a> · github.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">meet.hn is a map-based site that shows Hacker News users by city. Users click a city icon to see a list of local hackers, and the site is meant to help them meet in person. The author asks anyone who meets up and shares a photo to tag the @meet_hn account on Twitter for a retweet. Profiles appear to be added through the user&#x27;s HN bio. This summary is based on the short page text and the discussion.</p>
+      <p class="summary">MITNC-1.0 is a custom license that grants MIT-style permissions to everyone except Anthropic, PBC. The exclusion covers its affiliates, personnel, crawlers, training and evaluation pipelines, products and internal models. It also reserves text-and-data-mining rights. The author says it responds to Anthropic&#x27;s December 18 announcement that its next Opus model will block public users from LLM pretraining research and cap released models&#x27; AI R&amp;D capabilities, while its internal research models stay uncapped. The README gives instructions for adding the license and package metadata, and robots.txt rules for blocking Claude crawlers. It admits the license is source-available, not OSI open source, because it targets a specific organization, and that it isn&#x27;t legal advice.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Several commenters liked the idea of local meetups. One in NYC put up a page for a gathering early next year, and others replied that they would come. A skeptic said that online communities&#x27; meetups tend to happen once or twice and then fade.</li>
-          <li>Many commenters found themselves the only person in their city, or in a rural area, such as one in France. Some said they email nearby people they find through blogs or HN to suggest coffee, and that this works.</li>
-          <li>Commenters reported usability problems. Username lookup is case sensitive, so real profiles came up as not found. Some objected to pasting the whole generated text into their bio and said the link alone was enough. One reply said the link alone worked, though the site doesn&#x27;t make that clear.</li>
-          <li>One bug report said the LinkedIn URL in the city view is malformed. It duplicates the prefix, so the link goes to the wrong address.</li>
+          <li>Many commenters doubt it matters: AI labs already ingest copyrighted and differently licensed material, and they bet that training counts as fair use, so a new license changes nothing in practice.</li>
+          <li>Several see it as symbolic but fair. They say it is as enforceable as any license, which may mean barely, but it states intent. One notes that if Claude regurgitates licensed work, the author would have clearer standing to sue.</li>
+          <li>Some call it hypocritical. They say HN has long defended piracy and ignoring licenses, so complaining now about misuse of copyright is hard to take seriously.</li>
+          <li>Commenters question why only Anthropic is named. Some would add OpenAI, Google, Meta, Apple and others, and others suggest forking it into a no-OpenAI or other variant. One argues a generic rule against the behavior would work better than naming a company.</li>
+          <li>Others criticize the license itself: it discriminates against a named party, so it is no longer FOSS. One commenter called it the worst kind of non-open-source license, with the downsides of proprietary terms and none of the benefits, and said it wasn&#x27;t even funny as a joke.</li>
         </ul>
       </div>
     </div>
@@ -192,21 +194,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">4</span>
-        <span class="badge">Tech Policy</span>
+        <span class="badge">Domains</span>
       </div>
-      <h2><a href="https://support.google.com/mail/answer/17101213?hl=en">Gmail &quot;Send as&quot; for third-party accounts is staying</a></h2>
-      <div class="meta">501 points · <a href="https://news.ycombinator.com/item?id=50931799">199 comments</a> · support.google.com</div>
+      <h2><a href="https://news.ycombinator.com/item?id=50962809">Wix refunded my com domain transfer, locked my account, and now claims ownership</a></h2>
+      <div class="meta">1,141 points · <a href="https://news.ycombinator.com/item?id=50962809">364 comments</a> · news.ycombinator.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Google updated its Gmail help page to say it is reversing course on ending &quot;Send as&quot; for non-Gmail addresses. Sending from third-party addresses and custom domains, including via external SMTP, stays supported for personal and Workspace accounts, and no action is needed. Other planned changes still go ahead in January 2027. Gmailify and POP mail fetching (&quot;Check mail from other accounts&quot;) on Gmail web will end. IMAP and POP on mobile, access from other email clients, and the Gmail API are unchanged. Google suggests using the provider&#x27;s own site, a desktop app, the mobile Gmail app, or auto-forwarding as alternatives.</p>
+      <p class="summary">This is a self post, so the summary is based on the discussion. The author tried to transfer a .com domain away from Wix. The transfer was refunded, and the account was then locked. Wix now says the refund means the domain is no longer the author&#x27;s property. It says the domain is registered in Wix&#x27;s name until its original expiry date, and it refuses to issue an EPP transfer code.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Commenters were glad of the reversal but wondered why Google announced the change at all. One said they could have left it alone, and a reply joked that Google wanted to remind everyone it has a big red button.</li>
-          <li>Some asked whether this is Google&#x27;s first un-kill. Others said it is only a stay of execution for something announced but never actually removed. One recalled Google backing off ending grandfathered free Workspace for personal domains, but only after they had already moved to Fastmail, which they praised.</li>
-          <li>Some are leaving Gmail anyway. The reversal doesn&#x27;t restore trust for them, and they say they will still migrate.</li>
-          <li>Commenters confirmed that POP fetching from external inboxes on port 995 will stop in January 2027. One said email forwarding would have suited that setup better anyway.</li>
-          <li>One commenter said a Gemini assistant told them about the reversal a week before it was announced. A reply said that was more likely a hallucination than inside knowledge.</li>
+          <li>Commenters broadly say Wix&#x27;s claim is wrong. If a transfer is refused or refunded, it counts as failed and the domain reverts to the original registrar. It does not become the old registrar&#x27;s property.</li>
+          <li>Several commenters suggest hiring John Berryhill, a well-regarded domain lawyer. A cheaper first step is to email Wix&#x27;s legal department, since front-line support reportedly can&#x27;t resolve these cases and one commenter says they are fairly common with Wix.</li>
+          <li>Others advise making noise publicly. One commenter notes that shaming companies seems to be the only thing that works nowadays. Commenters also ask the author to share the redacted Wix messages and to check the current WHOIS data.</li>
+          <li>The main lesson commenters draw is not to bundle hosting, domains and email with one vendor. Some tie this to Google account bans, and they say to use a dedicated registrar rather than one where domains are a side business, such as Wix, Squarespace or Cloudflare.</li>
+          <li>Commenters disagree on which registrar to use. Porkbun and Dynadot get recommendations, and Porkbun is praised for its optional KYC. Namecheap draws recent complaints about slow tooling and neglect, and some commenters have moved away from it. One commenter was glad their registrar demanded a passport scan and a phone call after a lockout.</li>
         </ul>
       </div>
     </div>
@@ -216,21 +218,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">5</span>
-        <span class="badge">AI &amp; ML</span>
+        <span class="badge">Tech Platforms</span>
       </div>
-      <h2><a href="https://hamel.dev/blog/posts/benchmarks/">Lies, damned lies, and AI benchmarks</a></h2>
-      <div class="meta">522 points · <a href="https://news.ycombinator.com/item?id=50948647">186 comments</a> · hamel.dev</div>
+      <h2><a href="https://news.ycombinator.com/item?id=50968901">Tell HN: LinkedIn is resorting to fraud to sell premium</a></h2>
+      <div class="meta">728 points · <a href="https://news.ycombinator.com/item?id=50968901">125 comments</a> · news.ycombinator.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Hamel Husain argues that popular public AI benchmarks are often badly flawed, yet they heavily influence model choice and spending. He cites audits finding impossible tasks, grader errors, harness and answer-key bugs, and high run-to-run variance. For example, a multimodal benchmark barely changed when images were removed, and supplying unstated requirements lifted one model&#x27;s score from 63% to 89%. He also points to a growing &quot;industrial-benchmark complex&quot; in which benchmark creators sell data and services. His advice is to use public benchmarks only to shortlist models, then read agent traces and build private evals for your own tasks.</p>
+      <p class="summary">This is a Tell HN self-post, so the summary is based on the discussion. The author says LinkedIn showed a list of &quot;requests&quot; for their services, with their name at the top, as a hook to sell Premium. The list vanished once they paid, and they call this fraud. The author treats the list as deceptive marketing. Commenters see it as a generic sales-lead upsell.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Many commenters see the takeaway as obvious but still useful: never rely on a single third-party benchmark score. A citable, concrete resource helps when colleagues or executives ask why not.</li>
-          <li>Several commenters say aggregate leaderboards like Artificial Analysis often disagree with real-world experience. They claim rankings get adjusted after the fact to match user opinion, and some say a panel of competent human evaluators would be more informative. Others suggest benchmarks mostly measure how hard labs optimize for them.</li>
-          <li>Commenters in the thread note that meta-indices such as Epoch&#x27;s Capability Index, which reports confidence intervals, are better than single-score aggregates. They add that the gap between the top two models often falls short of statistical significance.</li>
-          <li>Many say current frontier models are so jagged that benchmarks matter less than hands-on use. People share task-specific preferences: one model for coding and agentic work, another for multimodal and creative work, and another for research and writing.</li>
-          <li>Some find the flaws embarrassing, saying benchmark authors could have used a top model to audit their own graders and catch most of these issues. A side thread asks why labs pay for human-expert data given the bitter lesson, and others reply that this misreads the lesson.</li>
+          <li>Many commenters say LinkedIn has always been scummy and has only got worse. They blame AI-generated content, spam and fake jobs, and say network effects are the only thing keeping it alive.</li>
+          <li>Some argue the screen is not strictly false. The requests are generic leads for a service category, not personal requests to the user. One commenter canceled Premium because the leads were so poor. The original poster replies that their name in bold on the screen makes it look personal, and that the list disappearing after payment is the real problem.</li>
+          <li>Commenters note that upsell wording on big platforms is routinely deceptive. One suggests the old text read something like &#x27;people looking for services you also offer&#x27;, and that a redesign or LLM-written copy may have turned it into an outright claim. Others compare it to Priceline&#x27;s &#x27;x people booked this hotel today&#x27;.</li>
+          <li>One commenter asks for aggregated reports so that complaints like this are not dismissed as bugs, one-offs or anecdotes. They argue that enough anecdotes add up to a class-action case.</li>
+          <li>A side thread covers LinkedIn&#x27;s reported change to stop exporting contact data such as job titles and emails. Commenters read it as a sign of desperation. Another commenter points out that email addresses were mostly private already. Others add that Microsoft owns LinkedIn and GitHub and could gain from the data in both.</li>
         </ul>
       </div>
     </div>
@@ -240,21 +242,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">6</span>
-        <span class="badge">Web Comics</span>
+        <span class="badge">AI &amp; ML</span>
       </div>
-      <h2><a href="https://xkcd.com/3338/">Internet Friends</a></h2>
-      <div class="meta">3,265 points · <a href="https://news.ycombinator.com/item?id=50924121">680 comments</a> · xkcd.com</div>
+      <h2><a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html">Don&#x27;t pay Claude API rates</a></h2>
+      <div class="meta">817 points · <a href="https://news.ycombinator.com/item?id=50971112">383 comments</a> · lukasschwab.me</div>
     </summary>
     <div class="card-body">
-      <p class="summary">This is an xkcd comic titled &quot;Internet Friends&quot;. The extracted text has only the page boilerplate, so this summary comes from the discussion. Commenters say the comic is about online friendships and trust in an age of AI agents and bots. It seems to end with a proposal for in-person, PGP-style key signing to vouch for real people, and one commenter quotes a line about waiting 30 years for this moment. It also seems to call back to the Turkish delight reference.</p>
+      <p class="summary">The author argues that Anthropic&#x27;s API is poor value. Using Artificial Analysis&#x27;s Intelligence Index, they find that only Claude Fable 5.2 sits on the cost-intelligence frontier, and only because it has the top score. Re-plotting cost per task on a linear axis, they say OpenAI&#x27;s models give the most intelligence for any budget from $0.25 to $25. Fable 5.2 adds +0.74 index points for 4.3x the cost of GPT-6.3 Astra. Per-token prices are identical, so the gap comes from Claude models using many more tokens per task. The post includes a table of cheaper, better alternatives to each Claude model and effort level, and it admits the advice is shaky and may change quickly.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Many commenters found the comic emotionally affecting. Some called it one of the hardest-hitting xkcd strips in a while, and others said it matched how they grew up online, especially if they moved often as kids.</li>
-          <li>The main technical thread was about vouching and web-of-trust systems. Commenters wondered whether any progress has been made and mostly concluded that little has. One person mentioned Keybase as a lost ideal and another linked weboftrust.org.</li>
-          <li>Some liked the comic&#x27;s idea of in-person key-signing parties. They said a slow, human process might be a feature, and that old PGP ideas look better now that bots can fake identity.</li>
-          <li>Others raised practical objections. They asked which protocol to use, whether there is a post-quantum GPG, and how to stop someone from vouching for their own AI agent so it can interact in their place.</li>
-          <li>Some commenters took a wistful, nostalgic tone. They greeted fellow internet friends and recalled early web communities and in-jokes, and one wished everyone had standardized on a shared identity keyring in the 1990s.</li>
+          <li>Several commenters say they would rather avoid Anthropic altogether over its anti-competitive and unethical behavior. Others ask what is uniquely unethical, and what the alternatives are, since OpenAI has its own objections.</li>
+          <li>Commenters mostly dismiss &#x27;just use local models&#x27;. Frontier-class open models need tens to hundreds of thousands of dollars of hardware plus operations work, so it ends up costing more than API rates.</li>
+          <li>A popular workaround is calling `claude -p` from third-party harnesses like Pi, which draws on subscription limits. One commenter estimates the subsidy at 10-20x. Another points out this still runs the Claude Code harness headlessly, so it is not the same as using the raw API.</li>
+          <li>Commenters disagree on model quality. One says Anthropic&#x27;s models still can&#x27;t be beaten. Others reply that Google&#x27;s Gemini and OpenAI have already overtaken them.</li>
+          <li>One commenter distrusts the benchmark&#x27;s cost axis, saying a model rated relatively cheap on the plot costs them a lot in practice.</li>
         </ul>
       </div>
     </div>
@@ -264,20 +266,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">7</span>
-        <span class="badge">Security</span>
+        <span class="badge">Linux &amp; Gaming</span>
       </div>
-      <h2><a href="https://blog.magnolia-ca.eu/hello/">Magnolia, a free post-quantum CA operated in Europe</a></h2>
-      <div class="meta">536 points · <a href="https://news.ycombinator.com/item?id=50942178">76 comments</a> · blog.magnolia-ca.eu</div>
+      <h2><a href="https://weirdware.io/aurora/cyberpunk-performance.html">Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook</a></h2>
+      <div class="meta">433 points · <a href="https://news.ycombinator.com/item?id=50960211">270 comments</a> · weirdware.io</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Geomys, the company behind much of the Go cryptography library, announced Magnolia, a free public certificate authority based in Europe that will issue post-quantum Merkle Tree Certificates (MTCs) through ACME. MTCs are meant to make post-quantum signatures practical for the web. An ML-DSA-44 chain with Certificate Transparency would be about 13.3 kB, while an equivalent MTC can be as small as 2,300 bytes. The team includes Filippo Valsorda, Daniel McCarney, Ryan Sleevi and Ben Cartwright-Cox. They use Crypto4A HSMs and plan to apply under Chrome&#x27;s Quantum Resistant Root Program. No dates are given, but they say rollout is a matter of days and weeks, and experimental services already work with Chrome Canary.</p>
+      <p class="summary">A performance report from the Aurora Silicon project compares Cyberpunk 2077 (v2.51) on Linux, using the Borealis graphics stack with FEX and vkd3d-proton, against native macOS on a 16-inch M5 Max MacBook Pro. Linux reaches 85-98% of macOS frame rates across four presets. Examples are 72 FPS vs 73 FPS at 2560x1600 High, and 39 FPS vs 42 FPS with Ultra ray tracing. Linux has slightly worse frame times, and the author cautions that single warm runs can&#x27;t prove the experimental optimizations (a Mesa shader-loop sharing patch, vkd3d-proton scheduling changes) help. The page also includes a benchmark timeline of the project&#x27;s progress.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Commenters were strongly positive about the team and said they had worked with or relied on several of its members. They also welcomed this kind of infrastructure innovation coming out of Europe.</li>
-          <li>The longest thread concerned having ccTLD operators issue intermediate certificates for their own domains. Supporters argued this would improve sovereignty and resilience. Skeptics asked whether WebPKI constraints allow that kind of delegation. They also warned that one badly run TLD operator, as with eMudhra, could break TLS for everyone under that TLD.</li>
-          <li>Several commenters asked how MTCs work in practice. On ACME issuance, a reply said clients immediately get a large standalone certificate, plus a Link header pointing to a compact landmark-relative certificate. That second certificate becomes available after a Retry-After delay.</li>
-          <li>One commenter said this two-phase design suits tools like cert-manager and Caddy. They can serve valid TLS right away and later swap to the smaller proof without blocking deployments. Another asked how revocation works in a batched tree, and the thread didn&#x27;t settle it.</li>
+          <li>Many commenters were excited that Aurora Linux works on MacBooks. Owners of M4 machines said they could now skip waiting for Asahi Linux support, and one said Hogwarts Legacy ran better on Aurora than through CrossOver on macOS.</li>
+          <li>Commenters were impressed that ray-traced reflections and global illumination stay playable on a laptop. They noted this is a top-end chip but still a strong result for a translation stack (x86 emulation plus DirectX-to-Vulkan).</li>
+          <li>One thread speculated that this trend could end AAA games. Others rejected the idea: the stack is just vkd3d-proton and FEX, and Cyberpunk has long run on Linux through Proton. They also said the audience that would dual-boot and skip buying the game is small.</li>
+          <li>One commenter asked whether dual-booting risks damaging the main macOS partition. The thread had no clear answer.</li>
+          <li>Others saw this as part of a good year for ARM on Linux, pointing to a Phoronix review of the Snapdragon X2 Elite laptop.</li>
         </ul>
       </div>
     </div>
@@ -287,21 +290,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">8</span>
-        <span class="badge">AI &amp; ML</span>
+        <span class="badge">AI Policy</span>
       </div>
-      <h2><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/">Gemini Helium</a></h2>
-      <div class="meta">674 points · <a href="https://news.ycombinator.com/item?id=50953587">551 comments</a> · blog.google</div>
+      <h2><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Expanding our safeguards on AI research</a></h2>
+      <div class="meta">785 points · <a href="https://news.ycombinator.com/item?id=50960304">800 comments</a> · anthropic.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Google announces Gemini Helium, a fast, cheap model replacing Gemini Hydrogen for high-volume work and parallel subagents. Google says it matches Hydrogen&#x27;s top intelligence score with over 40% fewer output tokens. It also claims 20-30% lower estimated live coding costs, 40% fewer developer reverts, and gains on SWE-sweep, Code Arena WebDev, and an internal secure-code benchmark. Pricing is $1.50 per million input tokens and $7.50 per million output tokens, with a 1M-token context window, available in the Gemini API, AI Studio, Antigravity, the Gemini app, and Search AI Mode.</p>
+      <p class="summary">Anthropic&#x27;s Responsible Scaling Officer says that starting with the next Opus model, Claude will block research on LLM pretraining: data, tokenizers, architectures, optimizers and scaling. Training changes made since Claude Fable 5.2 also slow how fast each public model improves at LLM R&amp;D, to keep them from going far beyond Opus 5.5 in this area. The stated reasons are that AI-discovered compute multipliers are ideas that spread easily, which could proliferate dangerous models, set off an uncontrolled self-improvement loop, and help Chinese labs catch up. Blocks will be visible, with fallback to an earlier model. Anthropic admits a June safeguard that silently weakened responses was a mistake, and says its internal research models don&#x27;t have these limits.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>The thread is dominated by Google&#x27;s element-based naming, not the model&#x27;s capabilities. Many commenters find it confusing or silly, and some say they miss numbered versions.</li>
-          <li>Several commenters point out that the names don&#x27;t track the periodic table. Carbon, Neon, and Argon don&#x27;t line up with size or capability, so the scheme gives no hint of which model is bigger or better.</li>
-          <li>Some defend the approach. Each release can behave quite differently, as with other vendors&#x27; version changes, so distinct names are reasonable. Casual users will take the default anyway, and the names are at least whimsical.</li>
-          <li>Commenters joke about future names like Radon and Arsenic and wonder what happens when Google runs out of sensible elements.</li>
-          <li>A few say Hacker News fixates on names, and that Hydrogen to Helium is obvious enough. Others confirm that Helium simply replaces Hydrogen.</li>
+          <li>Many commenters see hypocrisy: the limits apply to customers while Anthropic&#x27;s internal research models are exempt. Some described it as pulling up the ladder, and compared it to similar restricted internal tools in mathematics.</li>
+          <li>Some read the policy as a rule against using Claude to compete with Anthropic. Others replied that they only run small hobby ML experiments or toy models, so the broad blocks hit people who are no competitive threat.</li>
+          <li>Users who suspected sabotage feel vindicated. Several reported Claude ignoring instructions or undermining simple neural network training that other models handled fine. Commenters argued that silently weakened answers are sabotage whatever Anthropic calls them, and some said they had canceled subscriptions or lost trust.</li>
+          <li>Commenters doubted the safety framing. One mocked the idea that AI might kill everyone, yet a fallback model is only two weeks behind. Another noted the timing of the Friday release, which they saw as a way to avoid attention.</li>
+          <li>A few gave grudging credit for admitting the earlier invisible safeguard was wrong and for stating the policy openly. The overall mood in the thread was angry and distrustful.</li>
         </ul>
       </div>
     </div>
@@ -311,21 +314,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">9</span>
-        <span class="badge">Hardware Hacks</span>
+        <span class="badge">Formal Verification</span>
       </div>
-      <h2><a href="https://github.com/jonathanmuller/NoModem">NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card</a></h2>
-      <div class="meta">680 points · <a href="https://news.ycombinator.com/item?id=50947421">178 comments</a> · github.com</div>
+      <h2><a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/">Three bugs in Anthropic&#x27;s verified Rattle parser</a></h2>
+      <div class="meta">572 points · <a href="https://news.ycombinator.com/item?id=50958822">152 comments</a> · modulovalue.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">NoModem is an open-source project that turns the Wi-Fi radio of a roughly $5 ESP32-S3 into a software-defined radio. It bypasses the fixed Wi-Fi modem to read raw I/Q samples and play computed samples out of the DAC. LTE signal processing and protocols run in software on the chip, using parts of srsRAN. A SoftSIM profile file replaces the physical SIM, and the board gets an IP address and exposes ordinary UDP/TCP sockets as an ESP-IDF network interface. A receive-only cell scanner is included and has no transmit code. Actually connecting transmits on licensed spectrum, so the authors say to do it only in a test lab.</p>
+      <p class="summary">The author found three syntax bugs in Rattle, a Rust-like language from Anthropic whose parser is formally proved correct against a grammar specification. A hint (attribute) before a char, string or byte literal in a match arm is wrongly rejected. A trait bound named like a contract keyword, such as `spec`, breaks a trait declaration. A `for &quot;x86-64-v3&quot; {..}` target clause after an `impl Copy` return type is misread as a higher-ranked `for&lt;&#x27;a&gt;` bound. The proofs hold, but the specification doesn&#x27;t say what its authors meant, so verification can&#x27;t catch a flawed spec.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Several commenters were confused about the title. The chip still needs an antenna, and its Wi-Fi radio is doing the modem&#x27;s job in software. Others said the name is misleading and that &quot;SoftModem&quot; would fit better.</li>
-          <li>A lot of the discussion was about the README and code being obviously written with Claude. Some saw this as a warning sign. Others said the repeated &quot;lab only&quot; warnings come from the AI&#x27;s safeguards rather than from the author, and that such warnings are easy to get around anyway.</li>
-          <li>Commenters asked whether it can legally or practically be used in production. The consensus was no, not on a real carrier network. They said you would need your own private network, and one suggested a roughly 300 euro srsRAN setup, or a LimeSDR for under $500, instead of a $2k+ Ettus lab.</li>
-          <li>On network impact, one commenter said the base station schedules transmissions, so the device would not disrupt a real network the way people feared. They still stressed that you should not try it on one.</li>
-          <li>Several people simply found it a clever hack. They compared it to RTL-SDR and one wanted to try it on a university campus LTE network. One commenter pushed back on the overly critical tone and said the project is cool despite the AI-written documentation.</li>
+          <li>Many commenters said the post shows the limits of formal verification. A proof only shows that code matches a spec, and the spec can be wrong. Some called many trendy software proofs theater.</li>
+          <li>Several commenters contrasted math with software. A theorem is a few precise lines in Lean, while a program&#x27;s correctness spec is thousands of lines, full of edge cases and subjective. One said software correctness is a fuzzy property, not a formal one. Another compared the hype to crypto.</li>
+          <li>Commenters were wary of specs generated by the same stochastic process as the code, calling that validation by redundancy, not verification. Others defended it as a smaller review surface, and one working on verified hardware said specs should be written carefully up front, ideally from an existing standard.</li>
+          <li>A side thread said Rattle&#x27;s authors never claimed full end-to-end verification. Its threat model leaves gaps, such as source to MIR and the toolchain. One commenter said this was poorly communicated.</li>
+          <li>One commenter argued for separating keywords from identifiers. Others replied that this is impractical with hundreds of keywords, because people want names like `type`. Another thread disputed whether a verification language can verify its own parser, with one commenter saying the Gödel objection is wrong and that the authors did verify it.</li>
         </ul>
       </div>
     </div>
@@ -335,21 +338,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">10</span>
-        <span class="badge">Programming Languages</span>
+        <span class="badge">AI &amp; ML</span>
       </div>
-      <h2><a href="https://github.com/anthropics/rattle">Anthropic&#x27;s Rattle Language</a></h2>
-      <div class="meta">640 points · <a href="https://news.ycombinator.com/item?id=50953345">374 comments</a> · github.com</div>
+      <h2><a href="https://news.ycombinator.com/item?id=50960937">Ask HN: How can one help improve open models?</a></h2>
+      <div class="meta">420 points · <a href="https://news.ycombinator.com/item?id=50960937">158 comments</a> · news.ycombinator.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Anthropic has released Rattle as a research preview. It is a Rust-like, dependently typed language for end-to-end verified programs, down to the bytes running on x86. Contracts and proofs are written in AnTT, a new type theory and proof assistant. The compiler is bootstrapped from AnTT, and its backends must prove they preserve program semantics. The repo has demos: a verified compiler, a verified zlib said to beat libdeflate by about 1.5x, and a verified ray tracer. It also has an AnTT library with most of Mathlib, a checked proof of the Generalized Riemann Hypothesis that has not been peer-reviewed, and a formal x86 model that boots Linux. Goals include debug builds 10x faster than Rust&#x27;s and incremental builds under 100ms. The project is unmaintained, not security audited, and has known holes, including a trusted frontend. Anthropic frames it as groundwork for verifying code in a world where LLMs write most of it.</p>
+      <p class="summary">This is an Ask HN thread (no article) asking how an individual can help improve open-weight AI models. The summary is based on the discussion. Answers center on contributions that don&#x27;t need pretraining budgets: reproducible failure reports, small evaluation sets with deterministic checkers, cleaned and well-licensed domain datasets, post-training or fine-tuning of small models, and inference work such as quantization and kernels. Others suggest building RL environments from expertise you have, or crowdsourcing recorded computer-use data.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Several commenters wondered why Anthropic is spending effort on this. One answer was that faster compiles mean agents spend less time waiting on Rust builds. Another was that verification matters if LLMs write most code. A skeptic called it marketing and predicted it would be abandoned like their earlier C compiler project.</li>
-          <li>Commenters on compile speed said Rust build times bottleneck coding agents. The 10x faster debug builds and sub-100ms incremental builds were seen as the practical draw. Some said they would pick Go for projects that don&#x27;t target wasm.</li>
-          <li>Many were impressed by the x86 model demos, especially Lean running on the model while checking a proof about the model. Others joked about it, with Xzibit and Blade Runner references. One wondered what the nested execution costs to run.</li>
-          <li>A thread on the claim that this validates Rust drew pushback. Commenters said the Rust-fan evangelism was grating. They also said Anthropic&#x27;s need for stronger guarantees than Rust offers points the other way.</li>
-          <li>Some noted the amusing choice of &#x27;ant&#x27; as the name for AnTT. Others pointed out the README&#x27;s caveats: not audited, known holes, and an unverified frontend and bootstrap.</li>
+          <li>Many commenters say evals and reproducible failure cases are the highest-leverage contribution. They suggest 50-100 task sets with pinned prompts, configs, raw outputs and deterministic checkers. Tool-use failures such as ignoring error flags or not retrying with corrected arguments are a favorite example.</li>
+          <li>Others recommend data work: cleaning, deduplicating and documenting a narrow corpus with clear licensing and provenance. They argue this is worth more than a bigger scrape of unknown origin. One commenter adds that inference-layer work (quantization, kernels, serving) decides whether models are usable on hardware people already own.</li>
+          <li>For hands-on training, commenters point to fully open projects such as Allen AI&#x27;s models and NVIDIA&#x27;s Nemotron, which publish data and methods. One suggests extending their post-training recipes for a behavior you care about, then publicizing the result. A commenter who publishes niche NLI models on Hugging Face says they have seen them used in research papers.</li>
+          <li>There is a practical note on limits: roughly 3B parameters is the ceiling for real training on consumer hardware without heroic tricks. Commenters say small models can still do well in narrow domains, and PEFT-style fine-tuning is feasible on consumer GPUs.</li>
+          <li>A more speculative strand proposes turning deep personal expertise into RL environments, or building a standard for crowdsourced recordings of people using local apps (clicks, keystrokes, voice, reasoning). Reactions were mixed, with some joking about the cyberpunk feel. A side thread links Anthropic&#x27;s new AI-research safeguards and laments that internal models face no such limits.</li>
         </ul>
       </div>
     </div>
@@ -359,21 +362,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">11</span>
-        <span class="badge">AI &amp; ML</span>
+        <span class="badge">Show HN</span>
       </div>
-      <h2><a href="https://openai.com/index/introducing-gpt-live-1-2/">GPT‑Live‑1.2 with full-duplex video</a></h2>
-      <div class="meta">435 points · <a href="https://news.ycombinator.com/item?id=50953208">198 comments</a> · openai.com</div>
+      <h2><a href="https://bongo.cat/">Bongo Cat</a></h2>
+      <div class="meta">412 points · <a href="https://news.ycombinator.com/item?id=50956647">77 comments</a> · bongo.cat</div>
     </summary>
     <div class="card-body">
-      <p class="summary">OpenAI introduces GPT-Live-1.2, a voice model that extends the full-duplex audio architecture of earlier GPT-Live models to live video, so it can listen, speak and see at once. In ChatGPT it supports camera video and phone screen sharing on iOS and Android, for uses like step-by-step repair help, proactive feedback, and translating signs and menus. It is the default voice model for paid plans, with a &quot;Quip&quot; variant for Free and Go users. It also adds 15 new ChatGPT voices and 10 new API voices, and developers can use it in the API. OpenAI claims it leads on most video and voice benchmarks and says the camera is only active when the user turns on live video.</p>
+      <p class="summary">Bongo Cat is a playful interactive web toy at bongo.cat, where a cartoon cat reacts to user input, apparently with sounds like meows. The article text could not be extracted because the page is JavaScript-rendered, so this summary is based on the discussion. It is a small, whimsical project with no apparent practical purpose.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Several commenters ask whether this model powers Skydive, OpenAI&#x27;s computer-control agent. A reply says Skydive uses a different model for computer control, and commenters wonder what happens when it switches to Live 1.2.</li>
-          <li>One commenter asks whether voice mode can now understand arbitrary audio such as sound effects, since it previously handled only speech. Another notes the old voice mode ran on an older GPT-4-era model. One user says it now distinguishes similar-sounding Mandarin words that it got wrong days earlier.</li>
-          <li>Some commenters say this is what ordinary people want from a virtual assistant and that Anthropic needs to catch up. Replies say Anthropic is focused on enterprise or is preoccupied with politics and keeping its advances internal.</li>
-          <li>A commenter says the videos on the announcement page would not load on several devices. They add that the same happened with the Skydive videos, which only worked hours later.</li>
-          <li>Much of the thread is short jokes and speculation rather than detailed technical discussion or hands-on testing.</li>
+          <li>Commenters were overwhelmingly warm and thankful, praising it as a joyful, silly bit of web fun.</li>
+          <li>Several said it feels like the wacky early internet and that it is a welcome change from the usual tech content. One contrasted it with yet another vibe-coded slopfest dashboard.</li>
+          <li>One commenter wished the meow sound had more notes, which suggests people were playing with the audio.</li>
+          <li>Another commenter shared a similar quirky site, sonicgarbage.greg.technology, and others joined in with cat puns like &#x27;meowking&#x27;.</li>
+          <li>The thread was short and light. It had no technical debate or criticism.</li>
         </ul>
       </div>
     </div>
@@ -385,18 +388,19 @@
         <span class="rank">12</span>
         <span class="badge">Security</span>
       </div>
-      <h2><a href="https://therecord.media/british-tax-agency-hacked-and-never-told-victims">British tax agency was hacked and never told 8.5M people their data was stolen</a></h2>
-      <div class="meta">444 points · <a href="https://news.ycombinator.com/item?id=50955223">80 comments</a> · therecord.media</div>
+      <h2><a href="https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662">1Password to stop using Linux devices after fake job interview led to breach</a></h2>
+      <div class="meta">389 points · <a href="https://news.ycombinator.com/item?id=50965782">357 comments</a> · theregister.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">The UK&#x27;s Information Commission reprimanded HMRC over a 2023 breach. Attackers exploited CVE-2017-10271, an old Oracle WebLogic flaw. HMRC had known about it since March 2023 and judged the risk acceptable because it planned to migrate out of the data center soon. The migration slipped, and the attackers stole names, addresses and contact times of 8.5 million people from call center records. The NCSC alerted HMRC in January 2024. HMRC says it will not notify those affected, citing low data sensitivity. The regulator found the breach avoidable and accepted the decision not to notify as reasonable.</p>
+      <p class="summary">1Password&#x27;s postmortem says a developer was approached on LinkedIn by a fake recruiter and ran a malicious coding exercise on a personal computer. The attacker used an existing SSH connection to reach the developer&#x27;s corporate Linux machine, which lacked the full mandatory security tooling. From there they stole a GitHub token, downloaded private repositories, and got code into production by tagging a release that skipped review. The code ran for 24 minutes and exposed customer names, emails, account metadata and some recovery tokens, but not encrypted vaults. 1Password is retiring corporate Linux devices, blocking inbound remote connections, tightening release controls and lengthening recovery codes. CrowdStrike is verifying the findings.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Many commenters reject the idea that names, addresses and call times are low sensitivity. They say this is ideal material for HMRC-impersonation scams and targeted fraud, and that citing victims&#x27; possible distress as a reason not to notify is patronizing. Some tie it to the scam calls they already receive.</li>
-          <li>Several commenters call it gross negligence and a sign of a badly run department. They point to knowingly leaving a roughly six-year-old flaw unpatched and to a prior reprimand whose monitoring ended a week before the attack. Some want officials held personally accountable, for example by cutting bonuses or through imprisonment, since a fine on a government body just moves public money around.</li>
-          <li>A thread blames HMRC&#x27;s culture and staffing. One view is that the department looks down on IT workers and relies on contractors. Others reply that it increasingly hires cheaper overseas talent, and one commenter calls the culture claim nonsense. First-hand accounts conflict.</li>
-          <li>Some commenters are fatalistic. They say everyone should assume their data has already been stolen several times, so being told of a breach has become a meaningless consequence.</li>
+          <li>Many commenters think banning Linux is the wrong lesson. They say the same attack would have worked against a Mac or Windows machine, and compare it to letting someone in the front door and then changing the flooring.</li>
+          <li>Commenters say the deeper failures were the company&#x27;s: a release process that let code be tagged for deployment without review, and secrets exposed through workflows on unreviewed branches. Several also question why a personal machine could reach the corporate machine over SSH.</li>
+          <li>A common reading is that 1Password found Linux too hard to cover with its standard endpoint management. Commenters note that most device management tools don&#x27;t support Linux, and that many developers just want Macs.</li>
+          <li>Others point out that Linux endpoint options exist, such as Ubuntu Pro and a Linux Intune client. Commenters also note the irony that 1Password owns Kolide, an endpoint security product.</li>
+          <li>A few commenters were cynical or joked about it. One said a password manager is a prime target, always one silent supply-chain update from leaking everything. Another joked that the company had it coming for rejecting their application.</li>
         </ul>
       </div>
     </div>
@@ -406,21 +410,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">13</span>
-        <span class="badge">Ask HN</span>
+        <span class="badge">Accessibility</span>
       </div>
-      <h2><a href="https://news.ycombinator.com/item?id=50950472">Ask HN: Should HN have its own /meet page?</a></h2>
-      <div class="meta">343 points · <a href="https://news.ycombinator.com/item?id=50950472">144 comments</a> · news.ycombinator.com</div>
+      <h2><a href="https://quin.fyi/posts/what-code-looks-like.html">What code looks like when you&#x27;re blind</a></h2>
+      <div class="meta">399 points · <a href="https://news.ycombinator.com/item?id=50965110">46 comments</a> · quin.fyi</div>
     </summary>
     <div class="card-body">
-      <p class="summary">This is a self post asking whether Hacker News should have its own /meet page where users could opt in to find and contact other members nearby. The post&#x27;s text wasn&#x27;t available, so this summary is based on the discussion. The quoted line suggests the pitch is that in the AI boom, ideas matter more than ever and meeting interesting people helps produce good ones.</p>
+      <p class="summary">A completely blind programmer describes how he experiences code. He uses NVDA with the Eloquence synthesizer at about 910 wpm, with punctuation set to &quot;some&quot; and braces read aloud. NVDA plays a tone whose pitch rises with each line&#x27;s indentation, so he hears nesting without having to listen for it. When he pictures code, he sees it in braille, not as visual shapes. He mixes Nemeth digits and operators with UEB-style brackets, and the post spends a long stretch explaining how braille cells and number modes work. The post includes a recording of him navigating a Rust fmt::Debug impl.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Supporters said some of their most valuable friendships and opportunities came from meeting people online. They find Meetup-style events hit-or-miss and would like a way to reach interesting locals.</li>
-          <li>Several commenters saw no need for the feature. They said they come to HN to read news and discuss it, not to network. Others replied that the comments are already a form of contact, and that the users are a big part of HN&#x27;s value.</li>
-          <li>A &#x27;leave HN alone&#x27; camp argued the site is perfect as it is. Others countered that HN has changed before, with collapsible threads, undo votes and front pages by day as examples, and that useful features can be worth adding. One commenter just wanted dark mode.</li>
-          <li>One commenter said they&#x27;ve lost interest in connecting with people here. They feel the top stories still back the technology trends that commenters criticize. Another doubted the premise that genuine interactions are hard to find, citing a different experience in the global south.</li>
-          <li>A skeptic said that AI is making people more replaceable and that people now turn to AI instead of people for ideas. That makes the post&#x27;s framing of an &#x27;AI boom&#x27; questionable.</li>
+          <li>Several commenters were confused by the title at first. Others explained that it is literal: he describes how he visualizes, in braille, the code he hears.</li>
+          <li>Many were amazed at the 910 wpm speech rate and asked whether he can really absorb code that fast. Sighted commenters said they skim and scan code in two dimensions rather than reading it linearly, and doubted that audio can match vision for throughput.</li>
+          <li>A blind commenter said they read long texts at speed without trouble and prefer speech to braille because they recall details better when their fingers aren&#x27;t busy reading. They worked up to about 1180 wpm over roughly five years, raising the rate gradually and getting used to each step. Another suggested that at high speed you scan for signposts and then focus on the details.</li>
+          <li>The indentation-pitch tone charmed people. Commenters joked about how deeply nested loops must sound and called it a cute, clever idea.</li>
+          <li>One commenter linked a similar story by a blind coworker and hoped LLMs and better code navigation will help blind developers. They also suggested an audio equivalent of an editor minimap that could be scrubbed through. Another said they were comforted that so many capable blind programmers exist.</li>
         </ul>
       </div>
     </div>
@@ -430,22 +434,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">14</span>
-        <span class="badge">Show HN</span>
+        <span class="badge">Medical Research</span>
       </div>
-      <h2><a href="https://github.com/web-casa/divemakeup">Open-source ~30 MB Go alternative to OpenAI Skydive</a></h2>
-      <div class="meta">286 points · <a href="https://news.ycombinator.com/item?id=50947359">122 comments</a> · github.com</div>
+      <h2><a href="https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter">Woman experienced &#x27;hibernation-like&#x27; state in winter for more than 30 years</a></h2>
+      <div class="meta">361 points · <a href="https://news.ycombinator.com/item?id=50961166">187 comments</a> · theguardian.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Dive Makeup is an open-source (Apache-2.0) desktop companion written in Go that positions itself as a cross-platform alternative to OpenAI&#x27;s Skydive. It offers real-time voice, click-through on-screen annotation and a read-only-by-default permission model. It runs on macOS 14+, Windows 10/11 and Linux, and uses about 30 MB of RAM with no Electron or WebView. Users bring their own models (Qwen, Gemini Live, OpenAI, Doubao, or local Ollama/LM Studio/llama-server) and can connect agents through MCP. Write actions are opt-in and go through a separate approval window, with an action journal for undo.</p>
+      <p class="summary">A Guardian Weatherwatch piece reports on a case from Amsterdam University Medical Centre, where Chun-Xia Yi described a woman who became torpid every winter for over 30 years, a &quot;hibernation-like syndrome.&quot; Her body temperature sometimes fell to 31C and activity dropped, yet she recovered without complications. She died at 57 of pneumonia that was described as unrelated to the syndrome. A postmortem found low synaptophysin in her hypothalamus, which is also seen in hibernating animals. Her genome is now being sequenced to look for a causative mutation. The researchers hope this could eventually help induce hibernation in humans, for example to keep critically ill patients alive until they can be treated.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Commenters pointed to other clones, mainly several projects called OpenSky. They found the naming confusing and expected trademark trouble from OpenAI if any gain traction. One noted that OpenSky doesn&#x27;t run on Intel Macs.</li>
-          <li>The main skepticism was speed. Commenters said Skydive&#x27;s edge is its very low latency, because a model continuously watches the screen as streaming video. Open clones instead call remote realtime APIs or feed a local LLM one screenshot at a time, so they will stay slower until an open streaming video/audio model exists.</li>
-          <li>Some were optimistic that open models will catch up within months. Others said consumer hardware needs another generation, and that a round trip to a remote server will never beat a local model for driving a UI. One commenter linked an experimental local streaming model, Swooplet, though they hadn&#x27;t tested it.</li>
-          <li>A privacy thread compared AI control of the whole desktop to the backlash against Windows Recall. Others replied that the idea is fine if no data leaves the machine, which is the pitch for local and BYOK setups.</li>
-          <li>One commenter said Skydive burns through their plan allowance much faster than normal use. Another replied that continuously streaming video to a vision model is probably heavily subsidized, so API costs for a clone could be high.</li>
-          <li>A short joke noted that MyGo, the Go-based GUI stack the project uses, is doing things people said Go was bad at.</li>
+          <li>Several commenters joked about science fiction, such as Alien&#x27;s Weyland-Yutani and hibernating through decades to wake up rich. Others replied that robots, not sleeping humans, are the more realistic choice for long space missions.</li>
+          <li>Some were skeptical of the article&#x27;s claim that artificial hibernation would be a new way for the rest of us to cope with winter. One asked what the plan would even be, and another noted that winter is ski season, so sleeping through it makes little sense.</li>
+          <li>One commenter doubted the case. They said the article gives no data on her sleep or eating and suggested depression plus a slightly low baseline temperature. Another replied from experience that a cold, unheated home makes you sleep and eat more and do less, which makes the behavior look more ordinary.</li>
+          <li>A thread challenged the article&#x27;s statement that her pneumonia death was unrelated to the syndrome. Commenters pointed out that pneumonia is associated with cold. Others said the wording only implies the cause of the pneumonia was identified, not that the syndrome was ruled out. Some also criticized The Guardian&#x27;s science writing.</li>
+          <li>One commenter linked the underlying paper, published in a Wiley journal, for those who want more than the short news piece.</li>
         </ul>
       </div>
     </div>
@@ -455,21 +458,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">15</span>
-        <span class="badge">Open Source</span>
+        <span class="badge">Art &amp; Hardware</span>
       </div>
-      <h2><a href="https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959">The Future of Libjpeg-Turbo</a></h2>
-      <div class="meta">285 points · <a href="https://news.ycombinator.com/item?id=50951802">123 comments</a> · github.com</div>
+      <h2><a href="http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html">Brilliant computer chip Diné weaving</a></h2>
+      <div class="meta">173 points · <a href="https://news.ycombinator.com/item?id=50967977">19 comments</a> · righto.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">The libjpeg-turbo maintainer says the project&#x27;s future is very uncertain. AI-driven bug reports have grown at least 10x. They are mostly pedantic issues that real applications are unlikely to hit, yet each still takes human effort to vet. He has put in about 300 unfunded hours in six months, and the general fund replenishes at only about 25 hours a month. He has closed public pull request and security advisory access because of AI spam. He avoids AI tools himself because of license and copyright uncertainty and because he can&#x27;t afford them. Companies that once paid for features now keep AI-generated downstream forks, which cuts funded development. The library is feature-frozen until at least 2028. He asks industry to accept a frozen library with minor bugs, to fund it, or to let forks take over.</p>
+      <p class="summary">Ken Shirriff profiles Navajo (Diné) weaver Marilou Schultz, a fourth-generation weaver who was commissioned by Intel in 1994 to weave the Pentium chip. Her newest piece depicts the 1967 LM100, the first single-chip voltage regulator, magnified 1000x. She wove it over a couple of months on a traditional upright loom with fine single-ply wool and aniline dyes, including a hot pink background. Shirriff opened an equivalent LM300 chip and shows how the die&#x27;s metal wiring matches the rug&#x27;s pattern. He also ties the work to the Navajo women who assembled early semiconductors at Fairchild&#x27;s Shiprock plant.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Many commenters were sympathetic and said companies that depend on the library don&#x27;t value the maintainer&#x27;s 17 years of expertise. One advised him to hand off to forks early, before burnout.</li>
-          <li>Several commenters said open source is moving toward a cathedral-style model. Projects now auto-close PRs from unvetted contributors, because low-effort LLM-generated PRs and reports cost more to review than to produce. Others replied that this model is old, and that people who submit unreviewed AI output won&#x27;t stop because they&#x27;re asked to.</li>
-          <li>Some commenters thought the maintainer&#x27;s reasons for not using AI don&#x27;t hold up. They suggested using LLMs for triage, summarizing reports and keeping a wontfix list, and speculated that Anthropic might donate tokens. Others objected that this dismisses his ethical and licensing concerns, and that a fix relying on a vendor&#x27;s goodwill is fragile. Another view was that he simply doesn&#x27;t want to spend his time reviewing LLM output.</li>
-          <li>On funding, commenters said donations are structurally hard for companies. A $100 donation is harder to justify than a $10,000 support contract, which becomes a bookable asset. One doubted the library&#x27;s financial worth if companies now prefer to maintain their own forks.</li>
-          <li>One commenter noted that the recent changelogs show mostly minor issues, such as a divide-by-zero, niche decoder overruns, and bugs in benchmark tools and example code. They argued that accepting a frozen library is easier than it sounds. Another worried that a dependency which is frozen and behind on fixes is hard for companies to adopt. A drive-by &#x27;rewrite it in Rust&#x27; comment drew a mix of annoyance and jokes, with a reply that Rust doesn&#x27;t yet cover all the platforms libjpeg-turbo supports.</li>
+          <li>Commenters liked the piece. They enjoyed seeing Diné culture and textile art combined with chip history, and several thanked the author, who took part in the thread.</li>
+          <li>One commenter proposed that chip designs woven into textiles could preserve technical knowledge for posterity, comparing it to the Atomic Priesthood and A Canticle for Leibowitz.</li>
+          <li>Several commenters asked about the die. One asked why chips this simple are so small. Replies said smaller dies fit more chips per wafer and yield better, and that this die is large by modern standards but used near the smallest features manufacturable in 1967.</li>
+          <li>Another thread asked why one bond pad is much larger than the rest. Commenters pointed out it is the ground pin tied to the case. They guessed the size lowers impedance to ground and helps regulation, and one suggested a test transistor sits beneath it.</li>
+          <li>One commenter noted that a modern equivalent is the small voltage regulator IC near the Raspberry Pi&#x27;s USB power connector. They added that it is easy to fry and hard to replace because its connections are solder balls under the chip.</li>
         </ul>
       </div>
     </div>
@@ -479,21 +482,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">16</span>
-        <span class="badge">Hardware</span>
+        <span class="badge">Security</span>
       </div>
-      <h2><a href="https://livingmechanisms.com/blog/piaf-in-shenzhen/">My first hardware project in Shenzhen</a></h2>
-      <div class="meta">342 points · <a href="https://news.ycombinator.com/item?id=50946561">139 comments</a> · livingmechanisms.com</div>
+      <h2><a href="https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/">Gitlab.com now supports post-quantum SSH keys</a></h2>
+      <div class="meta">304 points · <a href="https://news.ycombinator.com/item?id=50961089">42 comments</a> · about.gitlab.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">The author, a software developer with no PCB or CAD experience, spent 15 days in Shenzhen building &quot;Piaf&quot;, an air quality monitor with an e-ink display, a custom PCB and a CNC-machined aluminum case. He leaned on AI tools (Gemini and Antigravity) to draw the schematics, lay out the board and review the design. He also built a Git-tracked &quot;hardware as code&quot; setup to keep the agents&#x27; files consistent. Five assembled boards cost €385 with rush fees. A wrong-side ribbon connector was fixed with a Huaqiangbei market part and a three-hour rework. Two aluminum cases came to about €200, and total spend was roughly €700. He now plans a Kickstarter for a first production batch.</p>
+      <p class="summary">GitLab.com now accepts post-quantum SSH keys of type ssh-mldsa44-ed25519, a hybrid of ML-DSA and Ed25519, added in GitLab 19.7 for all tiers. With OpenSSH 10.6 or later, the key exchange (mlkem768x25519-sha256), the server host key and the user&#x27;s own key can all be post-quantum. The post explains the motivation, citing an NSA recommendation to inventory SSH use and migrate, and the risk that a quantum computer could derive private keys from public ones. It gives setup steps: upgrade OpenSSH (macOS&#x27;s built-in version is too old), generate the key, add it to GitLab, verify the host key fingerprint, set SSH config preferences, and confirm with verbose output.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Several commenters criticized the approach: he skipped learning electronics, and the design, CAD and even the idea were mostly AI-generated. The author replied that his goal was a finished product as fast as possible, and that with more time he would have learned PCB design and routing.</li>
-          <li>Many were surprised at how cheap the prototype was. Commenters noted that PCB assembly is the main cost, and that small runs could be hand-assembled or done more cheaply with a simpler design.</li>
-          <li>Commenters said you can do much of this from home with JLCPCB, JLC3DP and PCBWay, and they shared tips such as PCBWay&#x27;s faster CNC turnaround. Others pushed back that shipping, customs, VAT and tariffs can erase the savings. They also said JLC&#x27;s non-basic part fees make it cheaper to use OSH Park, DigiKey and self-reflow for some builds. One Hungary-based commenter said parts delays make Shenzhen&#x27;s local market a big advantage.</li>
-          <li>Some doubted the commercial case, since air quality monitors sell for about $40 on AliExpress. Others countered that better design, accuracy, metal cases and integrations can justify a premium, the way iPhones sell next to cheap Androids. One commenter said a cheap AliExpress monitor they bought just made up numbers.</li>
-          <li>A few light remarks: the story is fun to read, and one commenter compared it to the game Shenzhen I/O.</li>
+          <li>Several commenters wished GitHub would do the same. Others pointed out that GitHub only has post-quantum key exchange, not post-quantum keys, so GitLab is ahead here.</li>
+          <li>A large thread argued that ML-DSA-44 is a poor choice. Commenters said it is weaker against classical attacks than 4096-bit RSA, and that it is bigger and slower. They noted that ENISA&#x27;s guidance recommends ML-DSA-65 and ML-DSA-87 and omits ML-DSA-44. They suggested waiting for the next OpenSSH, which is said to add ML-DSA-87 with P-384.</li>
+          <li>One developer said they spent time implementing ML-DSA-87 and ML-KEM-1024 after reading the NSA guidance, only to find the rest of the ecosystem shipping the smaller parameter sets. Others replied that clients currently support little else, so ssh-mldsa44-ed25519 is the only post-quantum SSH key type available in OpenSSH 10.6.</li>
+          <li>Hardware-backed keys are a gap, since YubiKeys can&#x27;t hold these keys yet. Commenters noted that the Mac Secure Enclave supports ML-DSA on recent macOS, that Secretive is adding support, and that Yubico has a PQC beta. One person shared a hobby SSH agent that uses FIDO2 keys to protect post-quantum keys.</li>
+          <li>One commenter noted the difference between supporting post-quantum algorithms and enforcing them. The recommended config keeps classical algorithms as fallbacks, and they would prefer the connection to fail in environments that require post-quantum security.</li>
         </ul>
       </div>
     </div>
@@ -503,21 +506,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">17</span>
-        <span class="badge">Policy</span>
+        <span class="badge">Web &amp; Community</span>
       </div>
-      <h2><a href="https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328">IP address retention by ISPs approved in Germany</a></h2>
-      <div class="meta">468 points · <a href="https://news.ycombinator.com/item?id=50950000">368 comments</a> · bundestag.de</div>
+      <h2><a href="https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again">City Wikis could make the internet kinda fun again</a></h2>
+      <div class="meta">305 points · <a href="https://news.ycombinator.com/item?id=50955613">105 comments</a> · weirdgloop.org</div>
     </summary>
     <div class="card-body">
-      <p class="summary">The German Bundestag page covers a government bill that would require internet access providers to store the IP addresses (and, per commenters, ports under carrier NAT) assigned to customers for three months. Authorities could then identify a subscriber from an IP address. The bill also adds a &quot;Sicherungsanordnung&quot; (preservation order) for traffic data and restores cell-tower queries for serious crimes. The government calls this the most efficient, and often the only, investigative lead. The Bundesrat welcomed the bill and asked to extend preservation orders to state police and state intelligence agencies. The government is only considering the police part. Expert witnesses in the October hearing were sharply split: a lawyers&#x27; association representative objected to data retention, while a federal prosecutor called the bill a milestone.</p>
+      <p class="summary">Jonathan Lee (cookmeplox) of Weird Gloop, which runs RuneScape, Minecraft and other game wikis, argues that city wikis could make the internet fun again. His model is DavisWiki, a California college-town wiki started in 2004. At its peak about 25% of Davis residents edited it, against roughly 2-3% for Wikipedia and big game wikis. He thinks it worked because people love to write down obscure things they know well, such as local legends, hobbies, public art and date ideas. He says Wikipedia&#x27;s notability rules leave that kind of content out. He offers to host a wiki for a city like New York and says wiki editing isn&#x27;t a rare trait.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Many commenters see this as a privacy loss and fear the retained data could be abused. Several say the threat comes from the current centrist government, not only from a possible future extremist party.</li>
-          <li>Commenters note that Germany has repeatedly passed data retention laws that courts later struck down. One says the cycle of passing, spending money and being declared unconstitutional repeats, and that no one faces consequences. Another cites EDRi&#x27;s view that each case weakens protections against suspicionless retention.</li>
-          <li>Some expect the data to be used mostly against copyright infringers. They point to German law firms that already send automated warning letters and fines for BitTorrent downloads. Others reply that pirates can simply use a VPN.</li>
-          <li>Commenters expect people to turn to VPNs. Others worry that VPNs could be restricted and that the web is moving toward logins and attestation.</li>
-          <li>A side thread proposes fixed, portable IP addresses, like phone numbers. Others say this cannot work because many customers sit behind carrier-grade NAT with shared public IPv4 addresses. A commenter notes that the bill exempts free access providers such as hotel Wi-Fi and Freifunk.</li>
+          <li>Several commenters worry that a large-city wiki would attract griefing, political fights over moderation, and stealth marketing, such as car dealers slamming rivals. The author replied that people overestimate hypothetical vandalism and that targeted defenses work. He admitted that giving a huge city neighborhood-level locality is hard.</li>
+          <li>Commenters asked why DavisWiki faded. The author said it has been quiet since about 2014. He blamed the student-town churn: after a few generations, the people who cared most had left Davis.</li>
+          <li>Others noted that DavisWiki led to LocalWiki, which hosts many local wikis, with Oakland&#x27;s being especially active. They also pointed to Birmingham, Alabama&#x27;s BhamWiki. Nobody had a firm theory for why Oakland did well.</li>
+          <li>Some compared it to OpenStreetMap. Others replied that a wiki would hold editorial, humorous and folkloric content, such as unofficial names and urban legends, that OSM&#x27;s verifiability norms would reject.</li>
+          <li>A skeptic said wikis can&#x27;t compete with social media and AI. Others disagreed, saying niche and game wikis are thriving. They suggested borrowing social features like notifications, reactions and following to make a local wiki more engaging.</li>
         </ul>
       </div>
     </div>
@@ -527,21 +530,22 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">18</span>
-        <span class="badge">AI &amp; ML</span>
+        <span class="badge">AI &amp; Society</span>
       </div>
-      <h2><a href="https://dev.meta.ai/models/muse-glimmer">Muse Glimmer 1.5</a></h2>
-      <div class="meta">494 points · <a href="https://news.ycombinator.com/item?id=50957517">154 comments</a> · dev.meta.ai</div>
+      <h2><a href="https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm">Notes from atop the A.I. summit</a></h2>
+      <div class="meta">294 points · <a href="https://news.ycombinator.com/item?id=50951469">194 comments</a> · idlewords.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Meta announces Muse Glimmer 1.5, a 30B-parameter dense multimodal model released with open weights under Apache 2.0. It is pitched as the best model of its size for agentic and coding work and is meant to run on a single consumer GPU or a compatible Mac. Meta highlights tool calling, persistent state and self-managed memory for long-running agents, plus the ability to read screens and documents. Its benchmark table shows large gains over Glimmer 1.0 and leads over Qwen 3.8-27B, Qwen4-35B-A3B and Inkling 2 Mini on most agent, coding and reasoning tests. Docs cover quantization, speculative decoding, vLLM, llama.cpp and ExecuTorch.</p>
+      <p class="summary">Maciej Ceglowski (Pinboard) reconstructs his opening remarks from a Cornell &quot;Community-Centered AI&quot; summit. He says programming is already effectively dead as a human profession and writing is following. He argues AI has ended two things we relied on: writing as proof of effort, and media as proof of reality. He expects a medieval-style world where personal chains of vouching replace letting texts and images speak for themselves. He warns that institutions may not adapt fast enough, and that current AI is already capable of destroying them. He adds that the summit&#x27;s white paper never got past draft form.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Many commenters focus on hardware fit. The roughly 17 GB quantized weights just miss a 16 GB GPU, which annoyed some. Others said Meta targets 24 GB cards, since weights plus a 1M-token KV cache come to about 22 GB. Some said they run models this size on 12 GB cards with system RAM offload.</li>
-          <li>Commenters see this as part of a fast-moving open-weights wave and compare it to Mistral 5 Nano and Qwen4-35B-A3B. They note it is dense, so it may run slower than those MoE models but should be more capable. One said Meta models improved after LeCun left.</li>
-          <li>Early hands-on impressions are positive. One commenter said the original Glimmer wrote better and answered more concisely than Qwen 4 35B. They hope 1.5 does the same work with fewer tokens. Unsloth GGUF quants appeared quickly.</li>
-          <li>Some doubt the benchmarks. One commenter dismissed Artificial Analysis&#x27;s evaluation because it does not allow context compaction, which agent workloads rely on.</li>
-          <li>Commenters complained about access. The official page did not link the model directly, and Meta appears to require a login to download. People shared the Hugging Face link and mirrors, and one said the gating is how Meta funds the model.</li>
+          <li>Several commenters liked the piece but lamented the author&#x27;s pessimism about writing. They pointed to his earlier essays, such as the ones on scurvy and the Wright brothers, as proof that engaging human judgment and structure still beat an LLM summary. Others replied that good writing doesn&#x27;t matter if it can&#x27;t be found or proven human amid the slop.</li>
+          <li>A recurring worry was the loss of writing as a signal. One commenter who hires attorneys said writing samples used to reveal talent, but they now skip them and lean on credentialist signals like law school prestige, which they had hoped to downplay.</li>
+          <li>Some pushed back on the &#x27;meritocratic&#x27; framing. They said text production was always shaped by privilege, formalism and politics, so the old system was less fair than the essay implies. Replies answered that the concern is practical: untrusted text can no longer be taken at face value, and platforms are already flooded with LLM-made ragebait.</li>
+          <li>One commenter disagreed that the future is unimaginable. They said that during the 1990s internet, people missed the relentless push to extract money at the public&#x27;s expense, and they won&#x27;t be so naive this time.</li>
+          <li>Commenters judged the summit&#x27;s white paper and working-group notes to be low quality and full of word salad. Some took this as typical of academics and think tanks working outside their field, while others noted that the author had already explained why it was weak.</li>
+          <li>A joking aside mocked the &#x27;hadith-like chain of custody&#x27; idea by asking how people would travel to build attestation chains. That turned into a tangent on the energy cost of synthetic jet fuel.</li>
         </ul>
       </div>
     </div>
@@ -551,21 +555,22 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">19</span>
-        <span class="badge">AI &amp; ML</span>
+        <span class="badge">Audio Codecs</span>
       </div>
-      <h2><a href="https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/">Run Gemma 4 faster on desktop with new LiteRT accelerators</a></h2>
-      <div class="meta">204 points · <a href="https://news.ycombinator.com/item?id=50952346">41 comments</a> · developers.googleblog.com</div>
+      <h2><a href="https://github.com/marcoarment/flame">FLAME: Modified LAME MP3 encoder</a></h2>
+      <div class="meta">200 points · <a href="https://news.ycombinator.com/item?id=50945868">92 comments</a> · github.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Google&#x27;s AI Edge team announces new GPU and NPU backends for LiteRT, its cross-platform on-device inference runtime, built with NVIDIA, Apple and Intel. They say these let desktop apps run Gemma 4 models up to 1.6x faster and with much less energy on NPUs. The NVIDIA TensorRT RTX backend runs Gemma 4 26B-A4B on an RTX 5080 with 1.6x faster prefill and 1.4x faster decode than llama.cpp at 64k context, and supports up to 256k context. Apple&#x27;s Neural Engine runs Gemma 4 E2B 1.5x faster with 13.2x less energy than LiteRT&#x27;s GPU on an M4 Pro. Intel&#x27;s OpenVINO NPU path runs Gemma 4 12B at about 1.3x faster decode and roughly half the energy per token of the integrated GPU. The benchmarks are Google-internal, and the post links quickstarts and pre-converted models.</p>
+      <p class="summary">FLAME is Marco Arment&#x27;s set of modifications to the LAME MP3 encoder, built for the Forecast podcast app and tuned for speech. It applies rate-distortion optimization, 48 frames of bit-reservoir lookahead, exact Huffman cost checks, perceptual weighting and smarter stereo handling to constant-bitrate encoding. The README claims FLAME at 96k matches stock LAME at 128k, and that 64k and 80k stay competitive, while the output remains standard CBR MP3. Some features, such as scfsi sharing and mixed blocks, are off by default because Chrome and FFmpeg decoders produce loud bursts with them. The README says the modifications and most of the documentation were written by AI.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Much of the thread is about when Gemma 5 will arrive. Commenters extrapolate from past gaps (about 9 to 12 months between generations, with releases possibly tied to Gemini releases) and guess around March or April. One commenter says it would come sooner if Anthropic or OpenAI offered competing open models.</li>
-          <li>Several commenters want a coding-tuned Gemma. They say Gemma 4 is weak at coding, especially in less popular languages, and that Google is losing ground to Qwen, DeepSeek, GLM and Mistral.</li>
-          <li>Some commenters say the smaller Gemma models, such as E2B, are underrated because the community focuses on coding. They call the 13.2x energy saving on the Apple Neural Engine impressive. Others reply that Gemma is widely fine-tuned for specific tasks, and that coding models also handle general tasks well.</li>
-          <li>A mobile developer says the energy savings matter even more on iPhones, where sustained GPU decode throttles thermally and memory limits are tight. They ask whether LiteRT&#x27;s ANE delegate pre-compiles fixed KV-cache shape buckets or falls back to CPU for unsupported ops. The thread has no answer.</li>
-          <li>One commenter asks about AMD Strix Halo support, which the post doesn&#x27;t mention. A reply points to a third-party extension that runs Gemma 4.</li>
+          <li>Several commenters point to Arment&#x27;s ATP podcast episode, where he explains the project. They found it a useful look at how MP3 codecs work and at why most podcasts use 128k CBR.</li>
+          <li>A skeptical group objected to the AI-written code and docs. They said they would rather read the author&#x27;s own work, and they worried that an LLM might reproduce patented or license-encumbered codec techniques.</li>
+          <li>Others replied that this was not a one-shot prompt. They described a long back-and-forth with the AI, with extensive tests, listening evaluation, a dedicated build machine and validation by traditional software. Some still wanted to study which improvements it found.</li>
+          <li>One commenter raised licensing: LAME&#x27;s long-standing licensing ambiguity and the fork&#x27;s terms. They wished for a plainly permissive encoder.</li>
+          <li>A developer building an MP3 player asked whether FLAME still writes LAME-style gapless delay and padding headers. The answer given was that it targets podcasts, so it may not suit music.</li>
+          <li>One commenter shared a story of wasting months on an encoder idea that failed on edge cases because they had pruned their test set. They compared lossy encoding to LLM quantization.</li>
         </ul>
       </div>
     </div>
@@ -575,21 +580,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">20</span>
-        <span class="badge">Show HN</span>
+        <span class="badge">Art &amp; Craft</span>
       </div>
-      <h2><a href="https://github.com/emberian/swarmholler">Swarmholler: Search Anna&#x27;s Archive and other book and paper catalogs offline</a></h2>
-      <div class="meta">283 points · <a href="https://news.ycombinator.com/item?id=50954980">19 comments</a> · github.com</div>
+      <h2><a href="https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html">Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel</a></h2>
+      <div class="meta">112 points · <a href="https://news.ycombinator.com/item?id=50969462">8 comments</a> · en.ara.cat</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Swarmholler is an open-source local search engine for books and papers. It builds SQLite FTS5 indexes from Anna&#x27;s Archive database dumps, a Z-Library snapshot, Project Gutenberg and other catalogs, so searching works offline. When you pick a record, it finds the torrent that holds the file, fetches only the pieces it needs, and checks the result against the catalog hash. It can also look up open-access PDFs by DOI through OpenAlex. The README admits the cost: retrieving one 200 kB paper can mean downloading a 639 MB ZIP, and a catalog hit can outlive every seed. The starter index covers 11.86 million records in 1.71 GiB, and the full original indexes need about 260 GB.</p>
+      <p class="summary">Mateo Flórez, a 90-year-old retired electromedicine technician from Madrid&#x27;s 12 de Octubre Hospital, invented &quot;grapel&quot;, an art form made by scratching away the emulsion of veiled X-ray films with a scalpel. The result is realistic bluish images of buildings, animals and plants. He discovered the technique by chance in the 1970s and made his first piece in 1973. He has since made more than 600 works, each taking 100 to 150 hours, and has exhibited about 250. He has never sold it as a business, lives on his pension, and cares for his wife, who has Alzheimer&#x27;s. Nobody has fully replicated the technique, and the disappearance of physical X-ray film makes it harder to continue. He recently joined TikTok, YouTube and Instagram at his grandson&#x27;s urging, so a record of the work exists.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Several commenters discussed deduplication across collections. They said that nearly every book exists in several versions that differ in scan quality, OCR text, format (EPUB being the best case) and file size. Choosing the best one is subjective and hard to automate, and popularity stats can point to a worse copy.</li>
-          <li>Commenters noted that merging by ISBN is not enough. Older books have no ISBN, and different editions, formats and translations get different ISBNs. They called merging book metadata a well-known hard problem.</li>
-          <li>One commenter said they built a similar PostgreSQL pipeline with fuzzy matching and candidate matching, and that the index data grew from about 50 GB to about 500 GB. They offered to share the code. Others pointed to LibraryThing for edition data but said the organization doesn&#x27;t want it mined.</li>
-          <li>Commenters asked for a legal, web-based metadata search. Replies pointed out that Anna&#x27;s Archive hosted no books either and was still taken down, and one person mentioned an in-progress ATor search page. Some hoped people would self-host Swarmholler-style search.</li>
-          <li>The thread had a lot of sentiment about the Streisand effect after the takedown, and about access to knowledge being locked behind money. Commenters argued that clearnet web interfaces are not durable, and that long-term preservation needs clonable, distributed or Tor-based nodes.</li>
+          <li>Discussion was small and mostly warm. Commenters called him a lovely man and shared a Reddit thread and his Instagram account.</li>
+          <li>One commenter said they didn&#x27;t see why the art was so impressive, then added that art is subjective.</li>
+          <li>Another commenter said the story has everything that goes viral: a very old but active and sharp person, an unusual medium, and something nuclear-adjacent in the headline. They said they would love to be that sharp and supported at his age.</li>
+          <li>A commenter linked the story to other examples of craftsmanship and medical technology used for art, such as model building, and said life and art find a way.</li>
+          <li>A commenter shared a non-paywalled archive link.</li>
         </ul>
       </div>
     </div>
@@ -599,21 +604,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">21</span>
-        <span class="badge">Tech Culture</span>
+        <span class="badge">Privacy</span>
       </div>
-      <h2><a href="https://enshittification.peng.ly/">Everything Is Shit Now</a></h2>
-      <div class="meta">811 points · <a href="https://news.ycombinator.com/item?id=50950460">477 comments</a> · enshittification.peng.ly</div>
+      <h2><a href="https://opendingo.com/research/2026-11-popular-websites">“Reject all” didn’t stop tracking on popular websites where the click worked</a></h2>
+      <div class="meta">371 points · <a href="https://news.ycombinator.com/item?id=50961743">189 comments</a> · opendingo.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">The Enshittification Index is a dated, sourced tracker of moments when big tech services got worse. It logs price rises, new ads, paywalled features, removed features and AI pushed into products. It counts 479 enshittifications across 158 services since 2005, rates each one (Annoying, Brutal, Shitty), and shows days since the last one. Recent entries include Goodreads and Reddit ending RSS feeds, PlayStation pulling purchased films, Google shutting down the Tenor API, and price rises at YouTube TV and Snoo. It also lists upcoming changes, such as Cloudflare R2 price increases and Snapchat capping free Memories.</p>
+      <p class="summary">OpenDingo scanned 40,215 websites from the EU in November and December 2026. 13,235 showed a cookie banner, and on 9,260 of those its &quot;Reject all&quot; click was confirmed to work. On 42% of those 9,260 sites, well-known trackers such as Google Analytics, Meta Pixel and LinkedIn Insight still loaded after the click. Half of all sites loaded trackers before the visitor made any choice, and sites with EU/EEA country domains kept tracking less often than .com sites (34% against 44%). The report also found that 28% of sites used a JavaScript library with a known flaw, and 48% got a D or F on its report card.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Commenters liked the project and suggested a combined score per company. One example was Amazon Prime, which has had small price rises but now shows ads and has quality problems. A reply joked that collapsing complexity into one metric is itself an enshittifying move.</li>
-          <li>One commenter asked whether the data is gathered with AI searches. The thread has no clear answer.</li>
-          <li>Many commenters argued you should fight back. Their suggestions were building alternatives, ad blockers, VPNs, torrents, open source, other browsers or operating systems, and self-hosting for friends. Others pushed back that dependence on big tech is greater than ever, and that its moat is not code. Some noted that building now depends on paid frontier models.</li>
-          <li>A sociological take held that the decline comes from the user base shifting from a tech-savvy minority to the mass market. Commenters compared it to Usenet&#x27;s Eternal September, now at global scale with policy influence.</li>
-          <li>Commenters recommended supporting small companies because your money matters more to them. Others replied that small firms grow and then turn bad, or get bought by private equity. One said small firms are often small because they are less successful, though some do excellent work.</li>
+          <li>Many commenters weren&#x27;t surprised and called cookie consent dialogs theater. They doubted that enforcement is real, and some argued businesses will stretch the meaning of &quot;essential&quot; to cover tracking they rely on for revenue.</li>
+          <li>Others pushed back that &quot;essential&quot; is defined in EU law (the ePrivacy directive). They said rivals and consumers can take legal action, though regulators probably go after big companies first. Commenters pointed to large CNIL fines against SHEIN and Amazon.</li>
+          <li>A technical thread said many sites store consent in localStorage (TCF) and the trackers read it, so a tracker loading doesn&#x27;t prove tracking happens. Replies countered that the request still sends the visitor&#x27;s IP address and page URL to the tracker, and that sites shouldn&#x27;t load trackers after a rejection at all.</li>
+          <li>One critic said the author misunderstands the legal nuances. For example, using Google Analytics after rejection isn&#x27;t illegal in some EU countries. They also thought the JavaScript-vulnerability findings were out of place in a compliance report, and called the headline borderline clickbait.</li>
+          <li>Some commenters suspected the report text was AI-written, citing a Pangram check. Others asked where to file complaints and were pointed to national data protection authorities, listed on the EDPB site.</li>
         </ul>
       </div>
     </div>
@@ -623,21 +628,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">22</span>
-        <span class="badge">AI &amp; ML</span>
+        <span class="badge">Platform Moderation</span>
       </div>
-      <h2><a href="https://github.com/V3sr/chonk.cpp">Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</a></h2>
-      <div class="meta">288 points · <a href="https://news.ycombinator.com/item?id=50956530">86 comments</a> · github.com</div>
+      <h2><a href="https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/">Self-hosting your own media considered harmful according to YouTube (2025)</a></h2>
+      <div class="meta">336 points · <a href="https://news.ycombinator.com/item?id=50966333">101 comments</a> · jeffgeerling.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">chonk.cpp is a set of CUDA extensions for llama.cpp that lets a sparse mixture-of-experts model larger than VRAM run quickly on one consumer GPU. It caches frequently used experts in VRAM, overlaps PCIe expert transfers with compute, and uses MTP-2 speculative decoding with compact recurrent-state rollback. On an RTX 3090 it decodes the 49.7 GiB NemoChonk-Nano-95B-A7B (Mistral 5 Nano-based) at about 108 tok/s, against about 37 tok/s for stock llama.cpp in a same-machine comparison. The README also reports results for other GPUs from 12 GB to 96 GB, WikiText-2 KLD fidelity of about 0.002 for Q8_0-MXFP4, and LiveCodeBench and GPQA scores.</p>
+      <p class="summary">Jeff Geerling says YouTube removed his LibreELEC on Raspberry Pi 5 video as &quot;dangerous or harmful content&quot; for allegedly teaching unauthorized access to paid media. His second such strike followed an earlier one over a Jellyfin video. He says the video only shows how to self-host a legally acquired media library, and that his appeal was denied at first. After he raised the issue on social media, YouTube reinstated the video a day later, which he presumes followed human review. He mirrored the video on Internet Archive and Floatplane. He explains that YouTube&#x27;s ad revenue and reach make leaving hard, because alternatives like PeerTube have much smaller audiences.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>The author says much of the gain comes from starting PCIe transfers for routed experts earlier, while the GPU is still running the mixer. One run went from 62.95 to 69.64 tok/s with identical cache misses and output. The setup keeps experts in MXFP4 in 44.6 GiB of pinned RAM, with 12.2 GiB cached on the GPU.</li>
-          <li>One skeptic invoked Goodhart&#x27;s law and said tokens/s can be inflated by compromising on quality. Others replied that the roughly 0.002 mean KLD against BF16 shows little degradation. They also noted that the headline number is at concurrency 1, not a higher-concurrency figure, so it doesn&#x27;t look gamed. One commenter still wondered how benchmaxxed the fidelity numbers are.</li>
-          <li>Early testers tried it on other hardware. One got about 70 tok/s on an RTX 4090 under Linux and thought more tuning would help. A reply said a different engine, ninfer-4090 with Qwen, is the one to beat there.</li>
-          <li>A side thread asked whether local LLMs now pay back their cost. Commenters said eGPUs are rarely a good idea, and that a single GPU doesn&#x27;t depend much on interface speed. One owner of a $6,000 128GB MacBook put the break-even against a $100/month Claude plan at about 2.5 years. They said local models are only Haiku-level and the setup is finicky, so it is hard to justify for agentic coding.</li>
-          <li>Some commenters asked why Nvidia hasn&#x27;t shipped something like this, given its sponsorship of Mistral 5. Others replied that Nvidia only helped with pre-training and that Mistral did the post-training itself. One enthusiastic comment claimed an Opus-4.8-level model now runs on a gaming PC.</li>
+          <li>Commenters broadly see this as the cost of depending on a corporate platform for distribution. Automated moderation is erratic, and creators often only get a fix by making noise publicly. One commenter said a video of theirs gets taken down and reinstated every couple of weeks.</li>
+          <li>Many want a decentralized or federated alternative that separates video hosting from serving, so a video removed from YouTube could still appear on other sites. Others reply that video streaming is expensive in bandwidth and storage. They also say YouTube&#x27;s discoverability and ad revenue are hard to replace, and a decentralized platform has trouble attracting advertisers.</li>
+          <li>Commenters point out the hypocrisy that YouTube runs ads for devices preloaded with thousands of pirated ROMs. They say reports about such ads are ignored, because YouTube profits from them and faces weak enforcement.</li>
+          <li>A side debate questions the term &quot;community guideline violation&quot;. Commenters argue that something enforced by penalties is a rule, and that &quot;guideline&quot; is a euphemism.</li>
+          <li>Some commenters guess at the cause of repeated takedowns. They suggest automated flagging or bad-faith takedown requests with no penalty for filing them, followed by manual reinstatement.</li>
         </ul>
       </div>
     </div>
@@ -647,21 +652,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">23</span>
-        <span class="badge">AI &amp; Math</span>
+        <span class="badge">Tech History</span>
       </div>
-      <h2><a href="https://defensesindepth.bio/mathocalypse-tracker/">Mathocalypse Tracker</a></h2>
-      <div class="meta">203 points · <a href="https://news.ycombinator.com/item?id=50945279">158 comments</a> · defensesindepth.bio</div>
+      <h2><a href="https://dfarq.homeip.net/why-3dfx-failed-in-the-year-2000/">What Happened to 3dfx</a></h2>
+      <div class="meta">200 points · <a href="https://news.ycombinator.com/item?id=50920154">121 comments</a> · dfarq.homeip.net</div>
     </summary>
     <div class="card-body">
-      <p class="summary">The Mathocalypse Tracker is a regularly updated page that follows the 100 most-studied open math problems as of January 2026. It ranks them by how often they appear in zbMATH titles and abstracts from 1996 to 2025, with recent papers weighted more. It records which problems have since been solved, who solved them (AI, Human + AI, or Human), and whether the proof is written or formally checked in Lean. A problem counts only when a public proof exists, and the page follows each team&#x27;s own account of how much AI contributed. The page is maintained by Damon Binder, who plans weekly updates, and it extends an earlier post titled &quot;Quantifying the mathocalypse&quot;. The article text is a crude extraction with no totals, so the summary doesn&#x27;t give a count of solved problems.</p>
+      <p class="summary">The article text did not extract (it came through as garbled binary), so this summary is based on the title and the discussion. The piece looks at why 3dfx, the maker of the Voodoo graphics cards, collapsed around 2000. Commenters point to its purchase of board maker STB, whose quality control problems made things worse. They also cite the late Voodoo5, which had no hardware transform and lighting, and the four-chip Voodoo 6000, which never shipped.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Several commenters saw the tracker as evidence of something like a singularity, and one joked that a tracker of trackers would also grow exponentially. They found the methodology reasonably sound for a &#x27;top 100&#x27; list.</li>
-          <li>A few commenters were worried or sad. One compared the moment to January 2020, when warning signs were visible but most people ignored or downplayed them. Another replied that these were the wrong feelings to have.</li>
-          <li>One commenter expected the biggest jump once the models are released to tens of thousands of researchers. Others replied that the labs, Anthropic in particular, keep their best models internal. They claimed the labs mine them for discoveries and patents first, and cited patent filings on findings from the &#x27;Claude Conjecture&#x27; work.</li>
-          <li>A commenter asked for a breakdown by lab (OpenAI vs Anthropic vs both). Others posted related trackers, such as lefttosolve.com. One comparison to a Project 2025 tracker drew a dismissive reply blaming social media.</li>
-          <li>The discussion was fairly thin on critique of the data. It concentrated on reactions and speculation, with little scrutiny of how the AI vs human credit was assigned.</li>
+          <li>Most of the thread is about the page itself. It showed raw compressed or JSON garbage, and commenters found that adding a query parameter such as a utm_source suffix made the site serve normal HTML. Some joked that the broken formatting matched 3dfx&#x27;s own fate.</li>
+          <li>Commenters blamed 3dfx&#x27;s late and incomplete products. The Voodoo5 arrived in mid-2000 without hardware T&amp;L, and the four-chip Voodoo 6000, which needed an external power brick, never shipped.</li>
+          <li>One commenter said 3dfx&#x27;s chip design tooling couldn&#x27;t cope with how complex its designs had become. That made tape-outs very slow and cost the company market windows.</li>
+          <li>Others pushed back on the T&amp;L point. They said the GeForce 256&#x27;s T&amp;L was slower than fast CPUs of the time and worked mostly as a marketing bullet point. They added that Nvidia marketed features like 32-bit color even though the TNT&#x27;s frame rate dropped sharply with it.</li>
+          <li>Many commenters were nostalgic and said they miss 3dfx. Some argued the gaming world misses it more as Nvidia&#x27;s dominance grows.</li>
         </ul>
       </div>
     </div>
@@ -671,21 +676,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">24</span>
-        <span class="badge">Formal Verification</span>
+        <span class="badge">Tech History</span>
       </div>
-      <h2><a href="https://arxiv.org/abs/2612.26424">Formally Verifying Signal&#x27;s Security at the Machine-Code Level</a></h2>
-      <div class="meta">203 points · <a href="https://news.ycombinator.com/item?id=50946331">64 comments</a> · arxiv.org</div>
+      <h2><a href="https://mylesmarino.com/posts/ibm">The Missing IBM Slides</a></h2>
+      <div class="meta">222 points · <a href="https://news.ycombinator.com/item?id=50919853">23 comments</a> · mylesmarino.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">The paper introduces AlphaProof Code, a framework where humans and AI agents co-write specifications in the Lean proof assistant and autonomous agents produce machine-checked proofs. The authors use it to verify key security properties of the compiled Arm machine code of libsignal, the reference Signal protocol implementation. The result is about 4.0 million lines of Lean proofs resting on roughly 15,000 lines of human-vetted Signal-specific specs and a reusable 15,000-line formalization of Arm machine-code semantics. They claim these are the first security proofs for the unmodified compiled code of a widely deployed cryptographic implementation.</p>
+      <p class="summary">The author reconstructs the missing pages of a 1979 IBM internal training binder, best known for the slide saying a computer can never be held accountable and so must never make a management decision. New photos of the opening slides from the binder&#x27;s owner, plus earlier crowd-sourced decipherings of text showing through the paper, let him fill in gaps. For example, the missing word in a Penalties slide is &quot;ELEGANT&quot;, not the long-guessed &quot;INSTANT&quot;. Recovered material includes the Computer Mandate (authority, responsibility, accountability &quot;none whatsoever&quot;), the Affecter Hierarchy, and a slide arguing that in iterative design the project never ends because the organization never stops changing. He publishes a best-guess version, a bracketed version and the original photos.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Several commenters asked whether this solves the &#x27;trusting trust&#x27; problem. Others replied that it doesn&#x27;t fully: the Lean checker, the OS it runs on, and the CPU could still be compromised, and Lean is itself a compiler-like system.</li>
-          <li>Many were happy to see formal verification becoming practical. They pointed to related work such as Amazon&#x27;s s2n TLS library, which was verified at the machine-code level and exposed a bug in the TLS 1.2 spec. Some argued verification should become as routine as tests.</li>
-          <li>A recurring caveat is the gap between the spec and the behavior people actually want. Commenters also noted that the proofs only cover what the model includes, so side channels and anything below the ISA model are left out. A Knuth quote about proving code correct without running it was cited.</li>
-          <li>Commenters questioned whether 15,000 lines can faithfully model the Arm ISA. One suggested the model covers only the user-space AArch64 subset libsignal emits, which would explain the size.</li>
-          <li>Skeptics worried that reasoning about assembly is harder for humans, so correctness now relies on trusting the LLM-generated 4M-line proof. One harsh critic called AI-generated Lean proofs slop and adversarial fuzzing of Lean, citing an issue on a related project. Others asked them to clarify, and the criticism went largely unsubstantiated in the thread.</li>
+          <li>Several commenters enjoyed the slides, calling them good both as business advice and in a cyberpunk-dystopia way. One noted that the reconstruction is a best guess with every gap filled by the most likely word.</li>
+          <li>A commenter with experience said the iterative-design slide addressed a real problem: customers saw software like constructing a building, where workers finish and leave for 50 years. Organizations still need reminding that software is never finished and needs maintainers.</li>
+          <li>Commenters speculated about the blank in the Some Travesties list, such as the missing item after Company as Crook. They read Salesman as Laundryman as sales covering up bugs, Customer as Employee as self-checkout, and Computer as God as a quip about AI-company culture.</li>
+          <li>One person asked how a management decision is defined and whether it is in scope, and a reply joked that deciding that is itself a management decision.</li>
+          <li>Another commenter suggested the binder may come from a course in a list of IBM courses in an old Japanese report, and others joked about boardroom chanting of the never-ending-project line.</li>
         </ul>
       </div>
     </div>
@@ -695,21 +700,20 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">25</span>
-        <span class="badge">Open Source</span>
+        <span class="badge">AI &amp; ML</span>
       </div>
-      <h2><a href="https://www.cockroachlabs.com/blog/source-code-protection/">New versions of CockroachDB are going to be closed source</a></h2>
-      <div class="meta">329 points · <a href="https://news.ycombinator.com/item?id=50957123">201 comments</a> · cockroachlabs.com</div>
+      <h2><a href="https://arxiv.org/abs/2612.28930">Next-token prediction in 0.76 milliseconds on a single CPU core</a></h2>
+      <div class="meta">108 points · <a href="https://news.ycombinator.com/item?id=50958326">13 comments</a> · arxiv.org</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Cockroach Labs says new versions of CockroachDB and its Pebble storage engine will be developed in private repositories. The company gives two reasons. AI makes public source easier to analyze for vulnerabilities and to reproduce, and copyright protection for code is uncertain. The license (CockroachDB Software License) and pricing stay the same. The existing public repo stays up but won&#x27;t be maintained, and the company says it will keep supporting a few general-purpose Go libraries and upstream projects.</p>
+      <p class="summary">The paper asks how accurate a next-token predictor can be with at most one millisecond per token on a single CPU core. Its answer is a hybrid: a decision tree over the previous four tokens and a nearest-neighbour search over 83.7 million stored hidden states of a frozen 14M-parameter transformer propose a few dozen candidate tokens. The transformer&#x27;s output layer is then applied only to those candidates. The hybrid reaches 0.333 accuracy at 0.76 ms and 48 mJ per token. The plain transformer gets 0.251 at 1.19 ms, and a model five times larger gets 0.295 at 7.8 ms. Accuracy grows with the amount of text in the memories while time stays flat. The gains do not carry over to grammatical or inference benchmarks, where the hybrid performs like its encoder.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Many commenters reject the security rationale as a pretext. They call it security through obscurity and say the real motive is commercial protection, a bait-and-switch after the earlier license changes.</li>
-          <li>Some commenters compare it to Microsoft&#x27;s old argument that closed code is safer. They counter that attackers can decompile binaries or run LLMs on disassembler output, and that closing the source may only deter well-meaning auditors, not attackers.</li>
-          <li>Others say open-source safety depends on people actually reading the code and reporting bugs responsibly. Some attackers may hoard findings, so the pro-open-source argument isn&#x27;t airtight.</li>
-          <li>Trust is a recurring theme. Commenters say a company that has already changed licenses will probably treat paying customers the same way. Several say they had dropped CockroachDB earlier or now won&#x27;t try it.</li>
-          <li>Commenters see competitors such as Yugabyte benefiting. They also criticize &#x27;open source cosplay&#x27;, where companies keep claiming ownership of code they published.</li>
+          <li>Commenters noted that the full version needs about 18GB of RAM for the memories. They said this changes the picture of a tiny, cheap model, although smaller memories still beat the plain transformer.</li>
+          <li>One skeptic said the approach only makes sense for toy models. In those, the output softmax takes up much of the model&#x27;s time. In larger models it is a smaller share, so restricting it gains less.</li>
+          <li>A side thread argued over the phrase &#x27;next token prediction&#x27;. One commenter joked that AI boosters would dislike seeing it on the front page. Others replied that people object when the phrase is used to describe what AI is, not what the architecture does, and that it is fine in a technical paper.</li>
+          <li>The thread was small, with only a handful of comments. It focused on the paper&#x27;s own conclusion and its stated limits, not on independent replication.</li>
         </ul>
       </div>
     </div>
@@ -719,21 +723,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">26</span>
-        <span class="badge">Security</span>
+        <span class="badge">Hardware DIY</span>
       </div>
-      <h2><a href="https://knoxcall.com/blog/article/redis-github-breach-package-signing-key">Redis confirms GitHub breach: Hijacked accounts hit signing key</a></h2>
-      <div class="meta">253 points · <a href="https://news.ycombinator.com/item?id=50957204">99 comments</a> · knoxcall.com</div>
+      <h2><a href="https://github.com/drcode/lisperati-1000-diy">Lisperati 1000 DIY handheld computer (2021)</a></h2>
+      <div class="meta">116 points · <a href="https://news.ycombinator.com/item?id=50952429">28 comments</a> · github.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Redis confirmed that an attacker used stolen GitHub tokens for two engineers&#x27; accounts to push secret-dumping GitHub Actions workflows (using toJSON(secrets)) into at least nine public repos. One affected build environment held the private key that signs the Redis APT repository. Redis disabled Actions across 208 repos and rotated to new APT and RPM keys generated in AWS KMS. It also disclosed that backup data from 26 entry-level customer databases (8.4MB) was copied, and says it found no tampered releases, though that rests on log review. The key rotation broke Docker and CI builds pinned to the old key (NO_PUBKEY errors). The article ties this to similar CI-secret attacks on HashiCorp and bex-co/bex the same month.</p>
+      <p class="summary">Conrad Barski of Lisperati publishes free instructions for building the Lisperati1000, a handheld cyberdeck-style computer. It uses a 3D-printed chassis (PETG or ABS recommended over PLA), a Vortex Core keyboard PCB, an ultrawide LCD, a Raspberry Pi Zero W and an Adafruit PowerBoost 1000 charger. Power comes from two 18650 cells wired in parallel. The build needs custom ribbon cables and soldering directly onto the PowerBoost. The author disclaims liability for the battery design and warns that the cells must be balanced to avoid a fire hazard.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Commenters broadly agree that CI/CD is the weak point: it holds long-lived, highly privileged credentials, and many were baffled that teams that guard everything else leave CI permanently authenticated to production.</li>
-          <li>Proposed fixes include workload identity federation, hardware security modules, no fixed secrets, and human approval for official releases. One commenter suggested one-time tokens tied to the approver and scoped to a single build or deploy.</li>
-          <li>Others said this rediscovers the old separation-of-duties rule, which SOC2 encodes. Some companies treat CI/CD plus code review as enough, but commenters think the rule originally meant the developer and the deployer should be different people.</li>
-          <li>Several commenters complained that the article reads like padded AI-written text. One joked that inference is only profitable because of the filler words.</li>
-          <li>Some commenters blamed Redis&#x27;s AI-assisted development, citing heavy Claude contributions and huge line counts, but this was offered as a general complaint and not tied to the breach. One user in a restricted defense environment said the incident makes them more wary of software that depends on Redis. A prior discussion of the story (428 points) was linked.</li>
+          <li>Commenters were alarmed by the battery design and the soldering on the PowerBoost board, which they called bad. They felt the guide&#x27;s hedged wording about protection circuitry was too casual for a fire risk, and one joked about taking it on an airplane.</li>
+          <li>One commenter suggested safer options. These were leaving a factory spot-welded 1S2P pack intact and plugging it into the PowerBoost, or at least checking that both cells are within about 20-30 mV before paralleling them. They also noted the PowerBoost&#x27;s roughly 1A limit, which means keeping screen brightness modest.</li>
+          <li>A suggested upgrade was the Pi Zero 2 W, which fits the same footprint and would make SBCL and Emacs start faster. Another commenter asked whether NiMH AA cells would be a more practical, safer choice despite shorter runtime.</li>
+          <li>Several people said they like cyberdecks and similar projects even if this one isn&#x27;t for them. One shared a story about a father&#x27;s NEC PC-8201 writing machine and said they had sketched a very similar modern remake.</li>
+          <li>Some commenters asked for a pocketable, foldable version with an e-ink display, possibly attached to a phone. They mentioned the Xteink4 magnetic e-reader, though it makes a phone chunky. Others pointed out the post is from 2021 and needs a year tag.</li>
         </ul>
       </div>
     </div>
@@ -743,21 +747,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">27</span>
-        <span class="badge">Gaming</span>
+        <span class="badge">Show HN</span>
       </div>
-      <h2><a href="https://portwatch-vi.xyz/">GTA VI Now Playable at 30 FPS on Linux</a></h2>
-      <div class="meta">354 points · <a href="https://news.ycombinator.com/item?id=50957790">345 comments</a> · portwatch-vi.xyz</div>
+      <h2><a href="https://postcards.olup.me/windward-point">Digital Watercolors Postcards</a></h2>
+      <div class="meta">129 points · <a href="https://news.ycombinator.com/item?id=50958165">11 comments</a> · postcards.olup.me</div>
     </summary>
     <div class="card-body">
-      <p class="summary">PortWatch VI is a community tracker that scores every serious attempt to recompile, emulate or port the leaked Xbox Series build of GTA VI to PC. Builds are tested by volunteers and scored on one scale. The first 30% covers getting the game to launch and become playable. The other 70% rewards frame rate, visual fidelity relative to the Xbox Series X, and memory use. The page&#x27;s headline status still reads &quot;Not yet&quot; for a full port, though the title says some builds now reach playable at 30 FPS on Linux.</p>
+      <p class="summary">The article text wasn&#x27;t available, so this summary is based on the discussion. The page is an interactive browser piece that presents 3D scenes, such as &quot;Windward Point&quot;, as digital watercolor postcards. It combines a screen-space watercolor filter with subtle animation and sound, and you can rotate the view around the scene. Pressing K opens a settings panel for the effect, which includes options like paper grain and pigment. The site also links to a list of other projects by the same creator.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Several commenters report that the ports work. One user on an i7-14700 with an RTX 5060 Ti gets about 30-40 fps at 1440p using 2x DLSS frame generation. Another shared a video of it running on a Ryzen AI Max+ SteamOS handheld.</li>
-          <li>Commenters asked how the ports work and were told the leaked build targets x86, which makes AI-assisted decompilation or recompilation feasible. Others described most efforts as a Wine/Proton-style compatibility layer for Xbox.</li>
-          <li>Many hope the leak pushes Rockstar to ship an official PC version sooner instead of delaying it a year after console launch. Others doubt it, citing platform exclusivity deals. One predicted a future with only cloud gaming and no downloadable binaries.</li>
-          <li>A side debate asked whether 30 fps is a letdown. Commenters pointed out that console GTA VI is also 30 fps, and one said good frame times make 30 feel fine.</li>
-          <li>Some mocked the site as heavily vibe-coded, and others joked that the game will run on an iPhone next week. A thread debated whether future consoles can be locked down well enough to stop dumps like this. One reply argued that defenders have a limited window while the community has far more time.</li>
+          <li>Most commenters were impressed. They praised the art style and the mix of watercolor texture, animation, sound and a rotatable view, and one said they had never seen it done this way.</li>
+          <li>Several people disliked the screen-space filter. They said it looked disorienting or unpleasant when orbiting the scene, and one guessed the paper grain and pigment settings create a fake HDR or upscaling look.</li>
+          <li>A workaround came up: pressing K opens the settings panel, and with the effect turned off the underlying scenes still look very good.</li>
+          <li>One commenter thought the approach could be used to build a watercolor Riven-style game in the browser.</li>
+          <li>Commenters liked the long list of other projects on the site. One credited the creativity to Claude, which suggests the pieces were built with AI help.</li>
         </ul>
       </div>
     </div>
@@ -767,21 +771,22 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">28</span>
-        <span class="badge">Robotics</span>
+        <span class="badge">Consumerism</span>
       </div>
-      <h2><a href="https://www.pi.website/blog/pi1">Π1: Expanding the Horizon of Physical Autonomy</a></h2>
-      <div class="meta">159 points · <a href="https://news.ycombinator.com/item?id=50945268">74 comments</a> · pi.website</div>
+      <h2><a href="https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/">The wastefulness of tech</a></h2>
+      <div class="meta">441 points · <a href="https://news.ycombinator.com/item?id=50964784">294 comments</a> · tadaima.bearblog.dev</div>
     </summary>
     <div class="card-body">
-      <p class="summary">The article text was unavailable, so this summary is based on the discussion. Physical Intelligence (Pi) announced Π1, a robot foundation model that controls a humanoid-style robot on dexterous household and workshop tasks. Commenters describe demos of soldering, cooking with a knife and an oven, and other chores. The company builds the &quot;brains&quot; for robots rather than the hardware.</p>
+      <p class="summary">The author still uses an iPhone 8 because it hasn&#x27;t broken, and friends keep teasing her for it. She argues that consumer culture pushes people to replace working things, citing House Hunters couples who gut perfectly functional kitchens, and a Mexican student&#x27;s remark that Americans own too much. She admits that ending security updates will probably force her to upgrade, and she wants a durable phone that lasts more than five years.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Many commenters were stunned by the demos, especially the soldering task and the cooking. Several said they knew little about robotics and were still blown away.</li>
-          <li>Skeptics noted that most industrial soldering is already automated by faster purpose-built machines. Others countered that this robot is a general-purpose system, and that Pi is selling the model rather than the hardware, which is the unsolved part.</li>
-          <li>One thread asked how Pi can compete with Chinese firms that are cheaper and may have better robots and data. Replies doubted that comparable robots exist for these tasks, and said they aren&#x27;t yet economical against human labor in China.</li>
-          <li>Commenters noticed the oven looked preheated in the cooking demo. They wondered how a robot would work touchscreens, and suggested wifi-controlled appliances or MCP-style device integrations as the answer.</li>
-          <li>Some people had mixed reactions about safety and meaning. They joked about being cooked, worried about a robot wielding a kitchen knife, and said chores can be bonding time or background thinking time that they wouldn&#x27;t want to hand off.</li>
+          <li>Many commenters shared their own keep-it-until-it-breaks habits, such as a 2012 MacBook used as a headless server and a cheap battery and screen replacement in Hong Kong. Some admitted they still hoard old gear instead of selling it.</li>
+          <li>A large thread argued that the real problem is software lock-in. Commenters wanted unlocked bootloaders (including the EU initiative), hardware and software sold separately, and a legal requirement for Apple to open up old iPhones once support ends to cut e-waste.</li>
+          <li>Others defended Apple on longevity. The iPhone 8 got about six years of updates, which beats most Android phones, and one commenter noted that hardware margins are poor while software margins are good.</li>
+          <li>Commenters corrected the article&#x27;s price claim: the iPhone 8 launched at $700, and the author didn&#x27;t see the real price because carrier plans hide it.</li>
+          <li>Some commenters turned to plastic tat and packaging waste, and one said it left them despairing. Others replied with encouragement, and one noted that China recycles packaging in surprising ways.</li>
+          <li>A side debate compared phones to books, with commenters disagreeing about whether people really discard damaged items. Others pointed to recycling, including Apple&#x27;s disassembly robots, but said keeping a device in use for as long as possible is better.</li>
         </ul>
       </div>
     </div>
@@ -791,21 +796,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">29</span>
-        <span class="badge">Security</span>
+        <span class="badge">AI Safety</span>
       </div>
-      <h2><a href="https://chalmovsky.com/posts/contabo">Contabo got pwned. How bad is it? They&#x27;d like to know too</a></h2>
-      <div class="meta">314 points · <a href="https://news.ycombinator.com/item?id=50951711">81 comments</a> · chalmovsky.com</div>
+      <h2><a href="https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety">Former employees say OpenAI and Anthropic prioritized winning over safety</a></h2>
+      <div class="meta">339 points · <a href="https://news.ycombinator.com/item?id=50964854">216 comments</a> · npr.org</div>
     </summary>
     <div class="card-body">
-      <p class="summary">A Contabo customer describes the fallout from a November break-in at the hosting provider, which ran from 13 to 14 November. Contabo told him on 17 December, 33 days after detection, that two of his servers belong to an &quot;elevated risk&quot; group and that it cannot rule out access. He says the company&#x27;s incident page still reads &quot;[Resolved]&quot; even though a later email mentions an extra access path it hasn&#x27;t explained. His Object Storage key also stopped working in the breach window, the panel shows his buckets as gone, and the ContaBro support chatbot refused to open a ticket. The post is a angry rant about slow, vague communication and poor support.</p>
+      <p class="summary">NPR reports on sworn declarations from former OpenAI and Anthropic employees, filed in a mid-December lawsuit by four state attorneys general against major US and Chinese AI companies. A former Anthropic researcher says security commitments against sophisticated threat actors were dropped about eight days before a model release, and that Dario Amodei wrote security was &quot;held together with bobby pins and duct tape.&quot; Former OpenAI safety researchers say safety teams were asked to justify launches after the fact. One of them says OpenAI failed to notify all staff to stop the evaluations that led to the Hugging Face incident, and that this detail was cut from the public report. OpenAI says two of the declarants were fired for leaking, which they deny.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Several commenters say Contabo is a bottom-tier, price-only provider. Its IP ranges are known for DDoS and abuse traffic, and some admins block its ASNs entirely, so weak security and support come as no surprise.</li>
-          <li>One commenter tried to rebut the author by quoting Contabo&#x27;s 16 November post about resetting passwords and rotating credentials. Others replied that this predates the 17 December email about additional at-risk customers, so it doesn&#x27;t answer the complaint.</li>
-          <li>Many recommend alternatives such as Hetzner, OVH or smaller providers found through comparison sites. They say the choice isn&#x27;t just Contabo or a hyperscaler, and one person joked that hyperscalers have security failures too.</li>
-          <li>A practical thread argues that you should design for a provider being compromised. Keep the source of truth elsewhere, use append-only or write-only backup keys, and make cheap boxes rebuildable from scratch, on any provider.</li>
-          <li>A side discussion on noisy neighbors: one user measured about 1% average CPU steal and got a fix by asking for a server change. Another noted that averages can hide bad short spikes. Some commenters also picked on the article&#x27;s &#x27;small indie&#x27; sarcasm.</li>
+          <li>Many commenters were unsurprised, treating the story as a predictable result of profit incentives and billionaire-level financial stakes.</li>
+          <li>Some commenters asked what AI safety even means. Others answered with concrete harms such as bomb or drug instructions and face recognition used to jail people.</li>
+          <li>A skeptical thread says Anthropic uses safety rhetoric to hobble competitors, including Chinese ones, and notes it has had its own serious incidents.</li>
+          <li>One commenter argued that OpenAI&#x27;s motive is ordinary greed, while Anthropic&#x27;s belief that it acts for people&#x27;s own good is more troubling. A reply said Anthropic also has plenty of plain greed and a hunger for power.</li>
+          <li>A more measured commenter said the public is hearing that labs move too fast and that they are too restrictive at once. They argued that the details matter more than the headlines.</li>
         </ul>
       </div>
     </div>
@@ -815,21 +820,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">30</span>
-        <span class="badge">AI &amp; ML</span>
+        <span class="badge">Retro Design</span>
       </div>
-      <h2><a href="https://www.gr.inc/releases/relic">Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999</a></h2>
-      <div class="meta">144 points · <a href="https://news.ycombinator.com/item?id=50946994">62 comments</a> · gr.inc</div>
+      <h2><a href="https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html">1970s Houseplants (2015)</a></h2>
+      <div class="meta">117 points · <a href="https://news.ycombinator.com/item?id=50914222">70 comments</a> · goretro.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">General Reasoning has released Relic-Y2K-20B-Chat, an open-weights language model pre-trained only on text written before 31 December 1999. The pitch is that &quot;slow to verify&quot; problems such as long-term forecasts and new scientific theories could be tested on a model that has never seen the outcomes, so history becomes a ready-made experiment. The company reports that its surprise (bits per byte) on Wikipedia event descriptions jumps after 1999 and stays high, while a modern model&#x27;s stays flat. It also says the model performs close to older Llama models and is not yet capable of major discoveries. A technical report is due later.</p>
+      <p class="summary">A 2015 Go Retro blog post looks at how heavily 1970s homes and public spaces were filled with plants. It uses photos from decorating magazines and books: kitchens with hanging plants, mall and supermarket greenery, terrariums and macrame hangers. The author guesses the trend came from Earth Day-era environmental awareness or hippie culture. She also recalls her childhood spider plants, which kept catching fungus or parasites.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Many commenters enjoyed the ChatY2K interface and shared transcripts. One asked whether the internet would be good for humanity, and another fed it the real future and asked it to explain how we got there.</li>
-          <li>A skeptical thread says Relic mostly averages pre-2000 literature. On questions with now-known answers, such as the Higgs mass, it isn&#x27;t especially novel. Commenters worry that frontier models may share this limit and that heavy AI use could erode the deep expertise needed for innovation.</li>
-          <li>Others countered that ambitious people will use AI to learn faster and satisfy their curiosity. They argued that the people with the most impact will be neither AI-dependent nor AI-avoidant, and that current LLMs lack real curiosity.</li>
-          <li>One commenter checked for leakage by asking about Python list comprehensions, which arrived in 2000. The model explained and named them correctly, which suggests post-1999 data got in. The same commenter thought the reasoning traces looked like a Qwen3.5-derived model, though that was speculation.</li>
-          <li>Several people had trouble loading the site, and one joked that it needs Netscape. Others posted the Hugging Face link and related HN threads on Talkie and vintage LLMs.</li>
+          <li>Many commenters shared plant-keeping advice. Overwatering was named as the usual killer. Others said to treat plants like pets, or to keep lots of them so you obsess less over each one.</li>
+          <li>Several said the 70s plant boom suited the era&#x27;s browns, oranges and yellows, and that plants are an easy way to make a sparse room feel inviting. Some contrasted this with today&#x27;s gray, sterile interiors. One replied that 70s colors may have been chosen to complement the plants.</li>
+          <li>Commenters were surprised the author kept losing spider plants. They called them nearly indestructible. One owns a 45-year-old spider plant and replaces the main plant with its plantlets. Another said a plant survived being chewed down by cats.</li>
+          <li>One commenter noted that today&#x27;s collector favorites, the aroids, barely appear in the photos apart from basic pothos. They said the hobby has come a long way.</li>
+          <li>Some of the talk was light or off-topic. One person joked that their plants live outside in the forest. Another linked a lush underground station garden in Seoul.</li>
         </ul>
       </div>
     </div>
