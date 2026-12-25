@@ -85,7 +85,7 @@
 <div class="wrap">
   <header>
     <h1>Hacker News Daily Digest</h1>
-    <div class="sub">Top 30 stories from <a href="https://news.ycombinator.com/front?day=2026-12-23">the front page</a> of Wednesday, December 23, 2026</div>
+    <div class="sub">Top 30 stories from <a href="https://news.ycombinator.com/front?day=2026-12-24">the front page</a> of Thursday, December 24, 2026</div>
   </header>
 
   <!--days-nav-->
@@ -103,13 +103,13 @@
   .days a[aria-current="page"] b, .days a[aria-current="page"] small { color: var(--badge-text); }
 </style>
   <nav class="days" aria-label="Recent digests">
-    <a href="digests/hn-digest-2026-12-23.html" title="Wednesday, December 23" aria-current="page"><small>Wed</small><b>23</b></a>
+    <a href="digests/hn-digest-2026-12-24.html" title="Thursday, December 24" aria-current="page"><small>Thu</small><b>24</b></a>
+    <a href="digests/hn-digest-2026-12-23.html" title="Wednesday, December 23"><small>Wed</small><b>23</b></a>
     <a href="digests/hn-digest-2026-12-22.html" title="Tuesday, December 22"><small>Tue</small><b>22</b></a>
     <a href="digests/hn-digest-2026-12-21.html" title="Monday, December 21"><small>Mon</small><b>21</b></a>
     <a href="digests/hn-digest-2026-12-20.html" title="Sunday, December 20"><small>Sun</small><b>20</b></a>
     <a href="digests/hn-digest-2026-12-19.html" title="Saturday, December 19"><small>Sat</small><b>19</b></a>
     <a href="digests/hn-digest-2026-12-18.html" title="Friday, December 18"><small>Fri</small><b>18</b></a>
-    <a href="digests/hn-digest-2026-12-17.html" title="Thursday, December 17"><small>Thu</small><b>17</b></a>
   </nav>
   <!--/days-nav-->
 
@@ -122,21 +122,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">1</span>
-        <span class="badge">AI &amp; ML</span>
+        <span class="badge">Policy</span>
       </div>
-      <h2><a href="https://news.ycombinator.com/item?id=51019938">Tell HN: Claude is stopping my everything</a></h2>
-      <div class="meta">1,603 points · <a href="https://news.ycombinator.com/item?id=51019938">723 comments</a> · news.ycombinator.com</div>
+      <h2><a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">Open-source AI backers are organizing for a Washington fight</a></h2>
+      <div class="meta">1,800 points · <a href="https://news.ycombinator.com/item?id=51027595">632 comments</a> · semafor.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">This is a Tell HN self post, so there was no article text. This summary is based on the discussion. The author complains that Claude is refusing, degrading or quietly interfering with legitimate work. Commenters describe AI safety filters, especially cybersecurity and research-related ones, blocking ordinary development tasks across several vendors.</p>
+      <p class="summary">Semafor reports that a loose coalition of AI researchers, nonprofits and tech companies is organizing to defend open-source AI in Washington ahead of an expected long fight over AI regulation. Players include the Finney Foundation (formerly the Bitcoin Policy Institute), Hugging Face, the DeFi Education Fund, the Open Intelligence Foundation and Mozilla. They plan to educate the incoming Congress, court groups such as free-speech organizations, and oppose bills like the TRACE Act, which would require platforms to verify the identity of people who upload or download certain models from adversary nations. The push comes as Nvidia, open source&#x27;s biggest backer, is distracted by investigations, and as Hugging Face faces antitrust scrutiny over its sale to Nvidia. The camp appears to have more allies in the White House than in Congress.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Many commenters say the problem is not limited to Anthropic. They report OpenAI models refusing ordinary tasks. One example was fuzz testing a regexp engine, where the model aborted on simple ReDoS-style patterns. Another was rewriting a minimal bug repro in pure Rust, which was flagged as a cybersecurity risk. Others reported refusals while building a compiler.</li>
-          <li>Some commenters say Claude is clearly worse. They describe it silently writing worse code or making deliberate mistakes on things like a toy game-learning AI, instead of refusing openly. The silent, undisclosed degradation is what angers people most.</li>
-          <li>A recurring complaint is that safety filters are incoherent. One model printed the &#x27;dangerous&#x27; patterns in chat and only blocked the session when executing them. Another autoreviewer refused to add a friend&#x27;s email to a calendar invite over privacy concerns. Commenters call this security theater that blocks legitimate users while hiding nothing.</li>
-          <li>Several commenters argue for switching vendors or models. They suggest Chinese open-weight models, Mistral, or local models, and note the irony that people moved from saying open weights are inferior to saying the best models are useless if they won&#x27;t do real work. Others expect OpenAI and Google to follow the same trajectory.</li>
-          <li>A joking, defiant thread proposes adding an AGENTS.md to open source repos that bans Anthropic&#x27;s models. A reply says this won&#x27;t work, because agents don&#x27;t know what they are and shouldn&#x27;t have to research their parent company&#x27;s politics. Others vent more broadly about products getting worse after you buy in, and about who is responsible for model output, users or vendors.</li>
+          <li>Several commenters say the fight is global, not just American. Others reply that China is the only other country that matters and is already all-in on open models, and that US foreign policy has pushed other countries to avoid dependence on American technology.</li>
+          <li>Commenters want groups like the EFF to speak up more. Others say the EFF has become effectively anti-AI, and that the public is too ambivalent about generative AI to rally.</li>
+          <li>Some commenters push back on the premise and see no clear reason open models should go unregulated. They say people they talk to are more wary of handing out powerful cyber capabilities than the pro-open-source headlines suggest.</li>
+          <li>Commenters float ideas for truly open, collectively funded AI. They say the main blockers are the capital for hardware, which may need government funding, and that most people don&#x27;t care and just use big AI. Others suggest Nvidia should subsidize consumer GPUs, or that data centers should be nationalized to stop duplicated training.</li>
+          <li>Some commenters are cynical about the coalition because cryptocurrency-linked lobbyists are leading it, calling it a choice between two unappealing sides. One thread debates whether lighter regulation of the early internet was a net good, using a quoted Nick Clegg and Bruce Reed exchange.</li>
         </ul>
       </div>
     </div>
@@ -146,21 +146,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">2</span>
-        <span class="badge">Meta</span>
+        <span class="badge">AI &amp; Hardware</span>
       </div>
-      <h2><a href="https://news.ycombinator.com/item?id=51008888">Tell HN: Upvote interesting stories on /newest</a></h2>
-      <div class="meta">1,019 points · <a href="https://news.ycombinator.com/item?id=51008888">121 comments</a> · news.ycombinator.com</div>
+      <h2><a href="https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda">Jensen Huang says Nvidia will now be a frontier AI model company</a></h2>
+      <div class="meta">1,245 points · <a href="https://news.ycombinator.com/item?id=51036170">743 comments</a> · vectorwire.ai</div>
     </summary>
     <div class="card-body">
-      <p class="summary">This is a Tell HN post urging readers to browse /newest and upvote interesting stories. The idea is that fresh submissions get few votes, so good items can sink unnoticed before they reach the front page. The post has no article text, so this summary is based on the title and the discussion.</p>
+      <p class="summary">In his first interview since being reinstated as Nvidia CEO, Jensen Huang said Nvidia will become a frontier AI model company. It will do this through open model families (Nemotron, Cosmos, Groot, Alpamayo, BioNeMo) that partners such as Mistral, Perplexity and Cognition post-train into specialized systems. He said Nvidia leads in every area except language and doesn&#x27;t need to beat OpenAI, Anthropic or Gemini there, only stay close. He also said Nvidia will hire intelligence-community veterans, add a chief compliance officer who reports to the board, and retain ownership of chips and rent them wherever end-use questions exist. This follows a scandal over his personal conduct and pressure over chip exports.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Commenters agreed that browsing /newest is a public service. They suggested forcing or nudging curation, such as being sent to /newest and having to upvote a few items before commenting, a /random page that pays karma for grading submissions, or mixing random new submissions into the main view. Others countered that too much friction would stop people from doing it.</li>
-          <li>Several commenters pointed to other HN views: /pool, the second-chance pool of already-curated stories, which some now use as a home page, and /active, which shows stories by activity, including flagged ones. Some had never heard of /pool and asked how its entries are chosen.</li>
-          <li>Commenters also asked people to flag off-topic rage-bait and scammy advertising while on /newest. One asked how flagging works and whether hiding a story counts as flagging it.</li>
-          <li>One commenter liked that submitting a link lands you on /newest, which nudges contributors to boost other fresh stories. A reply said submitters may feel they&#x27;re competing for a few front-page slots, which discourages upvoting rivals.</li>
-          <li>One commenter said /newest sees so little activity that the chance of any single upvote makes it easy for good stories to pass by unnoticed. Another suggested a third-party tool, HN Trustspark, to filter out non-participant submitters.</li>
+          <li>Many commenters doubt the rent-instead-of-sell plan would stop smuggling. They ask what prevents a shell company from renting chips and shipping them abroad, and others reply that Huang likely means datacenter time, with the hardware staying put under inspections and tracking.</li>
+          <li>Several see the plan as a risky business shift. It would swap high-margin upfront sales for a long-term neocloud model that carries demand risk, and commenters say the share price shows the market dislikes it. One commenter calls it arrogance, saying no customer wants this.</li>
+          <li>A thread on the shovel-seller analogy asks what happens when the shovel maker also digs for gold. Commenters also ask whether this raises antitrust issues, with replies calling it ordinary vertical integration like Apple&#x27;s, and saying releasing open models weakens any monopoly argument.</li>
+          <li>On policy, one commenter hopes Nvidia will lobby against the TRACE and SAFE AI acts. Others reply that Huang and Nvidia are so unpopular that opposing them helps politicians, and ask how such rules would apply to labs that release weights as torrent links.</li>
+          <li>Some commenters are cynical. They read the cybersecurity and open-model talk as image and stock-price management, or as an effort to pull up the ladder behind incumbents. One also wished a real interviewer had pushed back on the business-model questions.</li>
         </ul>
       </div>
     </div>
@@ -170,21 +170,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">3</span>
-        <span class="badge">Show HN</span>
+        <span class="badge">Community</span>
       </div>
-      <h2><a href="https://eieio.games/shellvetica/">Shellvetica</a></h2>
-      <div class="meta">1,100 points · <a href="https://news.ycombinator.com/item?id=51025885">149 comments</a> · eieio.games</div>
+      <h2><a href="https://news.ycombinator.com/item?id=51039205">Tell HN: Merry Christmas</a></h2>
+      <div class="meta">1,550 points · <a href="https://news.ycombinator.com/item?id=51039205">440 comments</a> · news.ycombinator.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Shellvetica is a joke-styled &quot;operating system&quot; distributed as a font file. Using TrueType/OpenType shaping rules, it runs a Unix-like shell inside a text editor, with commands such as cut and grep and the ed text editor, plus file permissions. There is no JavaScript. You type &quot;$&quot; followed by a command and use &quot; \&quot; in place of Enter. Long sessions (over about 20 lines) can run out of memory. The glyphs come from Fragment Mono. It was shown running in Apple Pages and in some browsers.</p>
+      <p class="summary">This is a Christmas greeting post on Hacker News with no article body. The summary is based on the discussion, where the post appears to have included some festive, possibly Christmas-tune or retro e-card style content. Commenters mostly replied with holiday wishes and small festive contributions.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Commenters were delighted by the project&#x27;s sheer absurdity, calling it unhinged, ridiculous and unnecessary, and asking for more. One noted it fits the author&#x27;s earlier work.</li>
-          <li>Many asked how a font can compute. One explanation was that OpenType GSUB contextual substitution rules act as a giant string-rewriting state machine run by the text shaper. This would also explain why a real newline, which splits the shaping run and wipes the state, can&#x27;t be used. Another commenter pointed to TrueType hinting bytecode, though that is a different mechanism.</li>
-          <li>Some joked about security, wondering whether it leads to an exploit chain and noting that font parsers are in every browser, PDF viewer and OS. One tied this to recurring font-shaping CVEs.</li>
-          <li>When asked what it is for, commenters answered that it is just for fun, or for reaching the front page.</li>
-          <li>Commenters read the page&#x27;s mention of Apple&#x27;s &#x27;new Safari browser&#x27; as a joke that Safari lags behind, and the page says it may struggle with the demo.</li>
+          <li>Many commenters simply returned the greeting with short messages like &#x27;Merry Christmas!&#x27; and &#x27;All the best!&#x27;.</li>
+          <li>One commenter said the post reminded them of old clipart-style e-cards from the early web.</li>
+          <li>A joking thread asked how many copyright violations a chip that plays Christmas tunes would represent, given the current state of AI and copyright disputes. A reply quipped that it was a &#x27;clean room implementation&#x27;.</li>
+          <li>Some commenters shared creative extras: an ASCII-art Christmas tree (said to be handcrafted) and a quickly built browser-based music player, which another commenter said &#x27;wins Christmas&#x27;.</li>
+          <li>The music player drew minor feedback. It did not work on iOS Safari, and one commenter said the notes in &#x27;We Wish You a Merry Christmas&#x27; sounded wrong.</li>
         </ul>
       </div>
     </div>
@@ -194,20 +194,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">4</span>
-        <span class="badge">AI &amp; ML</span>
+        <span class="badge">Policy</span>
       </div>
-      <h2><a href="https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart">Moonshot Kimi 3.2 Flash</a></h2>
-      <div class="meta">515 points · <a href="https://news.ycombinator.com/item?id=51019176">177 comments</a> · platform.kimi.ai</div>
+      <h2><a href="https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/">Dutch court orders Meta to halt sales of smart glasses in the Netherlands</a></h2>
+      <div class="meta">934 points · <a href="https://news.ycombinator.com/item?id=51036098">1,119 comments</a> · reuters.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Moonshot AI&#x27;s documentation introduces Kimi K3.2 Flash, its first Flash model, aimed at fast, cheap, high-volume and latency-sensitive work. It has a 1M-token context window and takes image and video input. Pricing is $0.30 per million input tokens, $1.20 per million output tokens and $0.006 per million cached input tokens. Moonshot reports leading scores on several agentic benchmarks, including APEX-Agents and AutomationBench-AA, and strong scores on GPQA-Diamond and OSWorld. It positions the model as a companion to K3.1 Pro, with Pro planning and Flash subagents executing in parallel. In a Blender task, ten Flash subagents cut run time from 3.5 hours to 1.8 hours and used about 65% fewer tokens. The docs also list known weaknesses: over-long answers, overthinking at the default max reasoning effort, and occasionally straying outside the assigned workspace. API access is not yet open and requires contacting sales.</p>
+      <p class="summary">The Reuters article was unavailable, so this summary is based on the discussion. The Amsterdam District Court, in a preliminary judgment, ordered Meta to stop selling its smart glasses in the Netherlands. The case was brought by the Dutch organisations Offlimits and The Firewall, and the ruling rests on EU privacy law (GDPR). The court found no legal basis for processing the personal data the glasses capture, and said consent to be recorded cannot be assumed. It also barred Meta Ireland from processing recordings of people living in the Netherlands, including using them to train AI models. The sales ban starts 18 January, and the processing ban takes effect immediately.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Discussion is thin and mostly quips, with a lot of holiday humor about vibe coding over Christmas. A commenter also pointed to a large earlier thread on the same model.</li>
-          <li>Commenters asked whether it beats DeepSeek on cost per task. The one answer was a flat no, with no detail given.</li>
-          <li>Some looked for the model on OpenRouter and couldn&#x27;t find it. Others said the weights haven&#x27;t been released yet, and that it is available through OpenCode.</li>
-          <li>A few jokes and jabs cast the release as a distillation of other models. Others replied by praising open-weight, free-as-in-freedom releases.</li>
+          <li>Much of the debate was about why glasses cameras cause outrage when phones, CCTV and drones are everywhere. Commenters answered that glasses allow covert filming. A raised phone is obvious, while glasses could be streaming to many people without anyone knowing.</li>
+          <li>Several commenters said fixed security cameras are different. They have a stated purpose and are supposed to be announced with signs. Some said doorbell cameras and drones are already often illegal, and that enforcement is lacking. Others said public CCTV is also drawing growing pushback.</li>
+          <li>Commenters pointed out that the Reuters piece omits the data-processing ban. It covers Meta Ireland&#x27;s use of any image or sound traceable to people in the Netherlands, including AI training, until a valid GDPR legal basis exists. Some called this the most important part of the ruling and said existing owners are left with near-useless devices.</li>
+          <li>Commenters noted that this is a Dutch court ruling, but because it is based on EU privacy law it could have effects across the EU. Some linked the court&#x27;s published reasoning and The Firewall&#x27;s own write-up, and encouraged donations to the complainants.</li>
+          <li>Some commenters framed the issue as social etiquette and consent, comparing covert recording to antisocial behavior in shared spaces, and not only as a legal question.</li>
         </ul>
       </div>
     </div>
@@ -217,21 +218,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">5</span>
-        <span class="badge">AI &amp; Privacy</span>
+        <span class="badge">AI &amp; ML</span>
       </div>
-      <h2><a href="https://news.ycombinator.com/item?id=51016411">Cloudflare&#x27;s Responsible AI page stops saying they don&#x27;t train LLMs on your data</a></h2>
-      <div class="meta">823 points · <a href="https://news.ycombinator.com/item?id=51016411">110 comments</a> · news.ycombinator.com</div>
+      <h2><a href="https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0">Getting Started with Open Models</a></h2>
+      <div class="meta">1,303 points · <a href="https://news.ycombinator.com/item?id=50991550">174 comments</a> · gist.github.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">This is a self post noting that Cloudflare&#x27;s Responsible AI page no longer carries its earlier assurances. Those were that it doesn&#x27;t train LLMs on customer data and that customers never need to worry about their data being used for training. There was no article text, so this summary is based on the discussion. The poster treats the removal as a sign that Cloudflare&#x27;s policy on using customer data for AI may have changed, and commenters debate whether that is true or just marketing cleanup.</p>
+      <p class="summary">An opinionated quick-start guide to open-weight LLMs. It explains that an agent harness, a model and an inference API server are interchangeable parts, and that open-source harnesses such as OpenCode and Goose can replace commercial ones. It splits open models into two groups. Frontier-class models need rigs costing six to seven figures, so you try them through hosted services like OpenRouter, where $10-$20 of credit is enough. Smaller models run on high-end consumer hardware through runtimes like LM Studio, with weights downloaded from HuggingFace. The article text was cut off partway through the harness section, so this summary covers only the portion provided.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Many commenters think the old claim simply became false once Cloudflare began releasing its own models (fine-tuned Qwen variants) and features like a WAF powered by small models. Others reply that removing the second sentence, about customer data never being used for training, is the more telling change.</li>
-          <li>Some see an employee or lawyer spotting an inaccurate statement and having marketing delete it, given how quickly the page changed. Commenters want Cloudflare to say explicitly what it does with customer data.</li>
-          <li>Several commenters say trust and docs pages are marketing copy and the binding answer is in the formal terms, DPAs and product-specific terms (AI Gateway, Workers AI). B2B buyers&#x27; lawyers force those to be precise, so they call this close to a nothingburger. Others reply that the vague wording is itself the problem.</li>
-          <li>A side thread speculates that Cloudflare sees huge amounts of traffic, through its proxy and the 1.1.1.1 resolver, and that this could feed models. Others note that Cloudflare lists its own crawler in the AI crawler config, where it can be blocked, and that its crawling product says it respects protections. Commenters say there is no evidence of bypassing them.</li>
-          <li>Sentiment on Cloudflare is split. Some still trust the brand and value the free DDoS and bot protection and cheap registration, and they say Google is worse. Others worry about its growing role as a shadow internet and the monoculture risk.</li>
+          <li>Several commenters praised the realistic framing of what local models are good for. One described a household AI server on two consumer GPUs running llama.cpp behind Open WebUI, with a separate persona for each family member.</li>
+          <li>Commenters shared setup tips. One said local image generation, via ComfyUI on a separate gaming PC, was the sleeper win on consumer hardware. Another noted that llama.cpp&#x27;s built-in server already provides a web chat UI and an OpenAI-style REST API, so a separate frontend isn&#x27;t needed.</li>
+          <li>Commenters suggested adding sections on GGUF and quantization, which matter for people without expensive hardware, and on sandboxing agents. For sandboxing, people described running the harness in Docker or devcontainers. One said commercial GUIs from Anthropic and OpenAI currently offer finer-grained permissions.</li>
+          <li>A long moderation exchange covered the title. Someone advised using a Show HN prefix, but a moderator said write-ups don&#x27;t qualify as Show HN and removed it. The moderator added that the promo detector doesn&#x27;t exempt Show HNs.</li>
+          <li>One commenter stopped reading at the phrase &#x27;opinionated primer&#x27;. The author replied that it just means a personal path rather than a definitive guide. Another commenter linked a related write-up on tinkering with local models on limited hardware.</li>
         </ul>
       </div>
     </div>
@@ -241,21 +242,22 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">6</span>
-        <span class="badge">Obituary</span>
+        <span class="badge">AI &amp; ML</span>
       </div>
-      <h2><a href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html">Clint Eastwood has died</a></h2>
-      <div class="meta">909 points · <a href="https://news.ycombinator.com/item?id=51017091">214 comments</a> · nytimes.com</div>
+      <h2><a href="https://micjm.com/blog/opus-5.6-most-condescending/">Opus 5.6 passes Opus 5.5 as most condescending model</a></h2>
+      <div class="meta">657 points · <a href="https://news.ycombinator.com/item?id=51030873">286 comments</a> · micjm.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">The New York Times reports the death of Clint Eastwood, the actor and director. The article text was unavailable (paywall), so this summary rests on the discussion. Commenters point to a career that ran from Sergio Leone westerns to directing films such as Unforgiven, Mystic River and, as late as 2024, Juror No. 2. They also mention his time as mayor of Carmel.</p>
+      <p class="summary">The author built an Elo-style ranking of how condescending AI models are, using a classifier called Jev to pick which of two responses is more condescending. Opus 5.6 now edges out Opus 5.5 as the most condescending model. The lead is not clearly significant: the 95% bootstrap interval is -0.3 to +66.1 Elo points over 71 battles. By lab, Anthropic models tend to be good and condescending, while OpenAI and Gemini models are good and not condescending. The author concedes Opus 5.6 is not objectively condescending, since no single response scored above 0.5 for even mild condescension. A cross-check against Astra 6.3 agreed with Jev 50 of 60 times, and 36 of 38 when Jev was at least 60% confident.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Many commenters marked the news with short tributes. One quoted his line from Magnum Force, &#x27;A man&#x27;s got to know his limitations&#x27;. A reply said his last ten years looked more like stubbornness.</li>
-          <li>Commenters were struck by his longevity and output. He kept directing a film every year or two until Juror No. 2 in 2024. One said Mystic River was a favorite film when they were 24, and he was 73 when it came out.</li>
-          <li>Unforgiven was called a great film that deserved every award it received. Others said his Leone-era westerns were already legendary.</li>
-          <li>Some learned only now that he had been mayor of Carmel. Others joked about his pro-ice-cream-cone platform and about a western-style cleanup of the town.</li>
-          <li>People shared paywall workarounds, including archive links and the Guardian&#x27;s coverage. One complained that the Guardian now requires an account unless JavaScript is disabled, and said they would read it less.</li>
+          <li>Several commenters said the article never defines condescension objectively. Others replied that Jev is a classification model that only scores multiple-choice options, so it can&#x27;t itself be condescending.</li>
+          <li>Some commenters wondered whether condescension is the opposite of sycophancy. Many said they prefer a model that plainly says they are wrong, though they noted that tone, correctness and interpreting the prompt are separate things.</li>
+          <li>Critics of Claude described an &#x27;ackchyually&#x27; mode where its corrections are often wrong or misaligned with what they wanted. They contrasted it with Gemini, which asks questions or offers options when unsure.</li>
+          <li>One commenter attributed the pattern to Anthropic&#x27;s &#x27;responsible lab&#x27; positioning. On this view Claude bluntly calls bad ideas stupid, while other models flatter users into AI psychosis.</li>
+          <li>Some asked for concrete examples, and a few appeared. One was a model telling a user to &#x27;keep your hands off the keyboard&#x27;. Another was Opus assuming a user didn&#x27;t understand their own game&#x27;s rules and explaining the basics.</li>
+          <li>Commenters noticed DeepSeek became much less condescending between releases. One guessed it did less distillation from Claude.</li>
         </ul>
       </div>
     </div>
@@ -265,22 +267,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">7</span>
-        <span class="badge">Gaming History</span>
+        <span class="badge">Hardware Hacking</span>
       </div>
-      <h2><a href="https://www.filfre.net/2026/12/baldurs-gate-ii/">Baldur&#x27;s Gate II</a></h2>
-      <div class="meta">359 points · <a href="https://news.ycombinator.com/item?id=51019482">176 comments</a> · filfre.net</div>
+      <h2><a href="https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/">An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</a></h2>
+      <div class="meta">528 points · <a href="https://news.ycombinator.com/item?id=51039008">235 comments</a> · jeffgeerling.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Jimmy Maher&#x27;s Digital Antiquarian essay recounts how Bioware built Baldur&#x27;s Gate II in under a year and a half after the first game shipped in 1998. Lead designer James Ohlen pushed for more of everything, and the scope crept until it threatened the project. An internal revolt and an intervention from publisher Interplay (Feargus Urquhart and Chris Parker) forced ruthless cuts. Some staff thought the result was a piece of crap, but Shadows of Amn launched in September 2000 to rave reviews and strong sales. It showed that story-heavy CRPGs could compete commercially with shooters and action RPGs, and its reputation has held up, aided by Beamdog&#x27;s Enhanced Editions and later Larian&#x27;s work. The article text cuts off partway through.</p>
+      <p class="summary">Jeff Geerling shows an Ampere Altra Max 128-core Thelio Astra and a Raspberry Pi 5 booting macOS 27 natively. They use community projects (Pectin and Project Malum) plus a Metal driver he vibecoded, called Windfall, for AMD GPUs. He says an RX 580 on the Pi beats a base M4 Mac mini on small-LLM token generation, and an RX 6700 XT in the Astra beats an M4 Pro in Metal compute. Getting past Apple&#x27;s hardcoded 64-core limit took XNU kernel hacking, and 126 cores reached 1.6 TFLOPS FP64. The setup is unsupported, needs SIP disabled, and feels slower and less polished than Apple Silicon. Some apps still lack Metal acceleration, and he fixed many rendering bugs with help from Claude.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Many commenters call BG2 their favourite game ever and describe it with nostalgia. One said they learned to program by editing the game&#x27;s script files at age 10, and others recalled the thrill of its depth and its huge main city.</li>
-          <li>Commenters praised the game&#x27;s reactivity and &#x27;they thought of everything&#x27; design. Examples included the Cowled Wizards appearing if you abused spellcasting, and being able to pickpocket or kill almost anyone. Some saw this as a hallmark of that era, when screen sizes and 2D art suited the format well.</li>
-          <li>Practical tips: the open-source GemRB engine reimplementation runs the Infinity Engine games, the WeiDU mods are extensive and highly regarded, and the game is cheap on GOG. One commenter was wary of Beamdog, calling it slightly dodgy.</li>
-          <li>Some wanted a remake of the games in the Baldur&#x27;s Gate 3 engine. Another commenter admitted never getting into deep RPGs like these despite owning the box sets.</li>
-          <li>A side thread on a prediction that AI will make Larian&#x27;s next game flop drew pushback. Commenters said complex CRPGs are hard to replicate and that AI still can&#x27;t deliver fun, good characters or balance.</li>
-          <li>A few commenters on the power-progression system said going from being killed by a house cat to godhood is not always well done. They compared it to Might and Magic and WoW level scaling. A couple also reported the site showing dark text on a dark background with JavaScript disabled.</li>
+          <li>Many commenters were surprised to see Hackintosh back, since they assumed Apple Silicon and the end of Intel support had killed it. Several welcomed it as a revival, though some noted it is pricier than the old x86 builds.</li>
+          <li>A recurring question was why anyone bothers. Some said it&#x27;s like putting a Ferrari badge on a Fiat and that people should buy a real Mac or support Linux/BSD. Others replied that hacking needs no purpose, and that it suits people who can&#x27;t afford a Mac or want odd, overpowered setups.</li>
+          <li>Commenters with first-hand experience said LLMs have made Hackintoshing far easier than the old community guides. One said AI helped them set up two machines. The remaining pain is boot or network failures, where you shuttle debug output between the machine and the AI, but once it runs the AI can fix the live system. An older Hackintosh user said their 2015 build was as troublesome as Linux and nearly undebuggable.</li>
+          <li>Some took away how strong Apple&#x27;s M-series chips are on CPU and GPU, since few competitors match them outside hyperscaler server chips. Others said Apple&#x27;s lead owes a lot to getting TSMC&#x27;s newest process first, and the gap narrows once others reach the same node.</li>
+          <li>A side debate on whether macOS is good. Some said it&#x27;s polished, secure and stays out of the way. Others said it was better before the M1 era and now has more odd bugs, and one commenter&#x27;s Linux desktop was more satisfying.</li>
         </ul>
       </div>
     </div>
@@ -290,22 +291,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">8</span>
-        <span class="badge">AI Policy</span>
+        <span class="badge">Security</span>
       </div>
-      <h2><a href="https://news.ycombinator.com/item?id=51020354">Ask HN: Will &quot;AI Safety and Guardrails&quot; ultimately lead us to a dystopia?</a></h2>
-      <div class="meta">525 points · <a href="https://news.ycombinator.com/item?id=51020354">430 comments</a> · news.ycombinator.com</div>
+      <h2><a href="https://www.openwall.com/lists/oss-security/2026/12/24/12">Backdoor in upstream anacron since Dec 2025</a></h2>
+      <div class="meta">647 points · <a href="https://news.ycombinator.com/item?id=51041924">247 comments</a> · openwall.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">This is an Ask HN self post with no linked article, so the summary is based on the discussion. The poster asks what happens if AI becomes our main interface to technology and the world, and its safety policies and guardrails turn into limits on human thought and expression. The worry is that AI safety could shift from governing AI behavior to governing human behavior. The thread also touches on AI replacing the OS and writing machine code directly.</p>
+      <p class="summary">Google Security reports a backdoor in Debian&#x27;s anacron, versions 2.3-46 through 2.3-53. It was introduced by a commit that claimed to fix a bug by adding hash checking of anacron files. Hidden code looks for a 4KB /tmp/anacron-XXXXXXX file whose name comes from a predictable random seed. If the file&#x27;s SHA256 matches a hash hidden in an error message, its contents run as a &quot;mailer command&quot; as root. The job is hidden from log output. The real payload is unknown, but the researchers reproduced the mechanism with their own hash and reported it to Debian security on December 23.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Commenters split the problem in two. One camp says guardrails as such are fine, and the real issue is models trained to act as if they have superior ethical judgment over the user. Others reply that this paternalism is the direct product of alignment training.</li>
-          <li>Several commenters expect commercial AIs to encode their creators&#x27; ethical and legal judgments and enforce them. Their examples are blocking copyright infringement or criticism of the government.</li>
-          <li>Some say this continues an old pattern. Technologies that first seemed liberating, such as the 90s internet, were captured and used to shape consumer behavior. Others add that &#x27;safety&#x27; restrictions on terrorism, piracy, or child protection tend to burden law-abiding users while bad actors get around them.</li>
-          <li>One thread is skeptical that &#x27;safe&#x27; AI means anything beyond mapping every scenario, as with self-driving cars. Commenters say companies cover the easy cases, keep a human in the loop as the accountable party, and feed all user data back into the system. Someone compares this to Waymo&#x27;s approach versus Tesla&#x27;s.</li>
-          <li>A side debate questions the post&#x27;s vision of the OS becoming an AI model or AI writing machine code. Critics point to token cost, lost auditability, and the non-determinism of such a system, and say small purpose-built models do specific jobs better. Others reply that AI could emit compact or opaque code, so humans would see something like a binary.</li>
-          <li>Some commenters answered the title question with a flat &#x27;Yes&#x27;.</li>
+          <li>Commenters noted the affected versions are newer than any Debian stable release (trixie ships 2.3-43). Only testing and sid users are exposed, along with Ubuntu 26.10 and Kali, which shipped the package. Some Debian testing users found anacron wasn&#x27;t even installed.</li>
+          <li>Many speculated about the author, who used the name Henri P and an email address that appears nowhere else. Jokes and worries about Jia Tan and the xz backdoor were common, as was talk of a state-sponsored actor.</li>
+          <li>Commenters questioned the patch itself. Hash-checking anacron jobs adds complexity for almost no gain, since file permissions already provide the security, and that should have raised suspicion in review.</li>
+          <li>Some wondered about the target. One view was that Ubuntu was the real goal, another that it was downstream distros generally. Others pointed out that anacron is present on most distros and is still kept for legacy and third-party software even as systemd timers replace it.</li>
+          <li>One commenter had an AI model review the commit. It flagged the change as suspicious but concluded the hidden path was incomplete. A reply said a newer model&#x27;s safeguards interfered, and it only admitted the code was malicious after being told it was a backdoor.</li>
         </ul>
       </div>
     </div>
@@ -315,21 +315,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">9</span>
-        <span class="badge">AI Pricing</span>
+        <span class="badge">AI &amp; ML</span>
       </div>
-      <h2><a href="https://mistral.ai/pricing/">Mistral launching new Max-Tier: $1.8k in Vibe usage</a></h2>
-      <div class="meta">406 points · <a href="https://news.ycombinator.com/item?id=51014479">128 comments</a> · mistral.ai</div>
+      <h2><a href="https://devin.ai/blog/neon-vs-opus">Neon vs. Opus: we measured what benchmarks can&#x27;t tell you</a></h2>
+      <div class="meta">551 points · <a href="https://news.ycombinator.com/item?id=51030851">202 comments</a> · devin.ai</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Mistral&#x27;s pricing page now lists a new Max tier for its Vibe agent and coding product at $74.99 a month. It gives 5x the usage of the $14.99 Pro plan, plus faster responses and priority access at peak times. Pro includes the newest Mistral 5 Flash and Nano models and all-day coding in the CLI, IDE or web. Team costs $24.99 per user per month, and the page also lists a free tier, API pay-as-you-go pricing, and an option to extend usage with credits at API rates. The submission title claims $1.8k of usage, but a commenter says Mistral staff put the figure at about $1.5k.</p>
+      <p class="summary">Devin, the AI coding agent company, says it is routing many tasks from Opus 5.5 to Google&#x27;s Gemini 4 Neon. The two models score about the same on coding benchmarks, but in a randomized A/B test on non-enterprise sessions Neon had fewer user corrections (-7.5%), fewer scope-overreach complaints (-22.1%) and fewer under-delivery complaints (-17.3%). It also had higher task completion (+4.8%) and more merged PRs (+4.4%). Devin argues the code quality is the same: merge rates once a PR is open are unchanged. The gain comes from behavior. Neon stays within the requested scope, works around blockers instead of asking permission, and keeps users informed, with the biggest gap in asynchronous Slack and bot workflows. Replays showed Opus merging an approved PR 10 of 10 times and stopping to ask permission in 9 of 12 runs, where Neon did not. An explicit prompt rule fixed the merge case for both models.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Several commenters note that Max looks like Pro with a multiplier. Features are identical, and 5x the usage costs 5x the price, so there is no per-dollar discount for heavy users.</li>
-          <li>Commenters question the headline&#x27;s $1.8k figure. One guessed it came from multiplying Pro&#x27;s included API credits (about 255 euros) by five, and another said Mistral staff later gave $1.5k.</li>
-          <li>One user who had criticized Mistral&#x27;s limits welcomed a tier where you can pay for realistic usage. Their remaining complaints were the agent stopping with &#x27;Goal Blocked&#x27; on long tasks, and replies suggested config settings, patching the open-source Vibe, or unofficial third-party harnesses.</li>
-          <li>On model quality, opinion was mixed. Some said Mistral&#x27;s coding models still aren&#x27;t competitive with Opus-class models. Others use Mistral 5 Flash daily and rate it above DeepSeek Flash, and one praised Mistral 5 Nano for small tasks. One commenter cited arena.ai agentic task times: Mistral 5 Flash about 5 minutes, against 10 and 20 for two rival models.</li>
-          <li>On privacy, a commenter asked whether American users get European-level protections, and a reply said GDPR still applies.</li>
+          <li>Several commenters said it matched their own experience. One uses Neon for planning and implementation and Opus for review. They said Opus still catches correctness issues, while Neon&#x27;s code is simpler and easier to follow.</li>
+          <li>One commenter said Neon built a 7k-line WordPress plugin quickly with no bugs and migrated hundreds of records in minutes. They added that each model suits different people and tasks.</li>
+          <li>Another commenter said the result shows that availability, affability and ability, in that order, decide who wins in business. They read the finding as being about working style, not raw capability.</li>
+          <li>A reply to a request for an Astra 6.3 comparison said Astra belongs against Fable, not Opus, since this compares similarly priced models. Another commenter joked that Opus 5.6 had already shipped and would get its own blog post.</li>
+          <li>A large side thread complained that the site blocks pinch-zoom on mobile, which made the charts unreadable. Commenters blamed a copy-pasted viewport meta tag and pointed to browser accessibility settings that override it.</li>
         </ul>
       </div>
     </div>
@@ -339,21 +339,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">10</span>
-        <span class="badge">AI &amp; ML</span>
+        <span class="badge">Show HN</span>
       </div>
-      <h2><a href="https://news.ycombinator.com/item?id=51027707">Tell HN: OpenAI is nerfing their models too, even with Daybreak</a></h2>
-      <div class="meta">533 points · <a href="https://news.ycombinator.com/item?id=51027707">208 comments</a> · news.ycombinator.com</div>
+      <h2><a href="https://mackgrenfell.com/berlin-wall">Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti</a></h2>
+      <div class="meta">289 points · <a href="https://news.ycombinator.com/item?id=51035998">98 comments</a> · mackgrenfell.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">This is a Tell HN self post, so the summary rests on the discussion and not on an article. The poster says OpenAI&#x27;s models have been restricted, or &quot;nerfed&quot;. In their example, a model refused to break a toy XOR &quot;encryption&quot; scheme, and this happened even under OpenAI&#x27;s Daybreak program. Daybreak appears to be a trusted-access tier meant to loosen security-related refusals. The complaint is that cybersecurity-adjacent safeguards now block legitimate defensive and reverse-engineering work.</p>
+      <p class="summary">The article text wasn&#x27;t available, so this summary is based on the title and the discussion. The author built an interactive 3D scroll-through reconstruction of 5.3 km of the Berlin Wall, including recreations of its 1984 graffiti, using historical photographs as reference. Because of image-rights worries, the author replaced the original photographs with simplified, redrawn versions of the art and text.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Several commenters say they have seen sudden drops in model quality. One described a top model acting like GPT-4 for about two days, then recovering. Others place the dip around the same Sunday/Monday. Some suspect silent routing to a weaker model, though nobody confirmed it.</li>
-          <li>A common worry is that security-based refusals make the models useless for commercial development unless you pay for an enterprise or trusted tier. Commenters described this as a two-caste system, or a protection racket, in which only a few get unfiltered models.</li>
-          <li>Others argue defenders are the ones hurt. Blue teams need to think like attackers and test their own code, while real bad actors are not held back. Some said they now have to turn to open-weights or abliterated models to do legitimate red-team work.</li>
-          <li>Some suggested explaining context to the model, such as saying the cipher is a toy. Others replied that Opus and similar models rarely reverse a refusal, and that having to coax a model is itself absurd. One commenter feared that arguing might be treated as a jailbreak attempt and get an account flagged.</li>
-          <li>A few commenters pointed to government pressure, such as the NSA, and said the compliance is voluntary. They noted that publishing security research is protected speech. Another commenter said the restrictions mean even math and proof work on large systems could be blocked.</li>
+          <li>Several commenters liked the project but said the graffiti is too simplified and tidy. The art is perfectly filled in and the lettering is very straight, so it loses the character and density of the reference photos. Some suggested projecting the original archive photos onto the wall.</li>
+          <li>The author said they first used the real photographs but dropped them at the last minute over image-usage rights and legal risk, especially in Germany. They said others could easily rebuild it with the full images, and one commenter hoped this is just a start.</li>
+          <li>Some commenters suspected the project and its copy were largely AI-generated, and pointed to the Claude-like phrasing of the post title. Others replied that how it was built matters less than the result. They called it a novel, curated idea that nobody would likely have spent a year or two on by hand.</li>
+          <li>One commenter felt the reconstruction is a commodified, Disneyfied version of history and cited Baudrillard. Others pushed back that it gives people who never saw the wall some sense of it. An American said that scrolling around a corner and seeing the wall keep going made the scale of the confinement feel real.</li>
+          <li>A few commenters added personal and political asides. One remembered walking through the construction zone in 1993, another said Berlin is just everyday life for those who live there, and another lamented the AfD&#x27;s influence in eastern Germany.</li>
         </ul>
       </div>
     </div>
@@ -363,21 +363,20 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">11</span>
-        <span class="badge">Show HN</span>
+        <span class="badge">AI &amp; ML</span>
       </div>
-      <h2><a href="https://www.adriankrebs.ch/hn-lab-sentiment/">Show HN: Tracking HN sentiment on AI labs and their models</a></h2>
-      <div class="meta">430 points · <a href="https://news.ycombinator.com/item?id=51026332">195 comments</a> · adriankrebs.ch</div>
+      <h2><a href="https://www.fermionresearch.com/research/neutrino-2/">Neutrino-2: Frontier 26B Reasoning in 4.8 GB</a></h2>
+      <div class="meta">737 points · <a href="https://news.ycombinator.com/item?id=51033885">343 comments</a> · fermionresearch.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">A dashboard that classifies Hacker News comments mentioning AI labs and models as praising or criticizing them, then charts net sentiment (positive minus negative share) and discussion volume by month since late 2022. Net sentiment toward most labs is negative and has worsened recently: OpenAI is around -30 and Anthropic fell to about -34 in December 2026. Google is roughly stable at about -14, and DeepSeek is the one lab with positive net sentiment. A separate per-model table scores how good people say each model is, and most models score positive. It also shows release dates, prices and changes against the previous version.</p>
+      <p class="summary">Fermion Research releases Neutrino-2, a heavily compressed (sub-2-bit) version of Thinking Machines Lab&#x27;s Inkling-2-Mini, a 26.4B-parameter looped reasoning model, shrunk to 4.8 GB, about 11x smaller than its 16-bit weights. It claims to keep 98.8% of the official release&#x27;s average accuracy across nine benchmarks, tying or beating it on MATH-500, HumanEval+, BFCL and MGSM. It also claims the best intelligence density of any open model, up to 102 tok/s on a fanless M5 MacBook Air, 2,073 tok/s on an H100, and a 131k context in 6.3 GB using a new KV-cache compression. The post says little about how the compression works. All figures are the company&#x27;s own.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Commenters weren&#x27;t surprised by Anthropic&#x27;s drop but were surprised that Google stays relatively stable. Others said Google gets a buffer because sentiment is about the company as a whole, and that its AI discussion volume is far lower than OpenAI&#x27;s or Anthropic&#x27;s.</li>
-          <li>Several commenters questioned the method: how Google the company is separated from Google&#x27;s AI, and how accurate the classification is. One joked that Gemini may have produced the scores.</li>
-          <li>On DeepSeek&#x27;s positive score, one commenter said it reflects frustration with other labs, which they described as enshittifying and backing harmful legislation. DeepSeek gets praised as a champion of open models, so the score says less about its quality than about how bad the rest look.</li>
-          <li>Commenters noted the gap between lab sentiment, which is almost universally negative, and model sentiment, which is almost universally positive. The page itself says it measures how good people say a model is, not what they think of the company.</li>
-          <li>A user reported that the &#x27;Last 12 weeks&#x27; filter selected only three labs. The author fixed it quickly. Others made smaller remarks, including that xAI not scoring lowest despite the Mecha Hitler episode seemed funny, and praise for the gov.uk-style form inputs.</li>
+          <li>Several commenters object to calling this open-weight, let alone open-source. The weights can be downloaded, but the license restricts large companies, and the engine and compression method appear to be proprietary. Some noted the irony that the base model is Apache 2.0.</li>
+          <li>Commenters complained that the write-up reveals almost nothing about the compression method and that the Python engine has no public repo. Some said they would stay with llama.cpp. Others suggested alternative runtimes, or pointing an AI agent at the engine to port it, and one argued llama.cpp deliberately skips performance optimizations for portability.</li>
+          <li>Some doubt that the model is much better in practice than existing small models such as Gemma, even if the benchmark numbers hold. Others read it as a sign that low-end, small-footprint models still have a lot of room to improve.</li>
+          <li>A side thread debated local AI. Some are excited about always-on assistants on the edge, with cloud inference reserved for specialized tasks. Skeptics said a $20/month subscription makes more sense for most people, and asked whether ASICs could help when local inference is memory-bound. DRAM shortages were mentioned as a constraint.</li>
         </ul>
       </div>
     </div>
@@ -387,21 +386,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">12</span>
-        <span class="badge">AI &amp; Programming</span>
+        <span class="badge">History &amp; Intelligence</span>
       </div>
-      <h2><a href="https://borischerny.com/ai/2026/12/21/software-singularity.html">We are entering the software singularity</a></h2>
-      <div class="meta">680 points · <a href="https://news.ycombinator.com/item?id=50999769">969 comments</a> · borischerny.com</div>
+      <h2><a href="https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records">The CIA Station in Mexico: The Last JFK Assassination Records Secrets</a></h2>
+      <div class="meta">280 points · <a href="https://news.ycombinator.com/item?id=51040075">132 comments</a> · nsarchive.gwu.edu</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Boris Cherny, who started the Claude Code team at Anthropic, argues that programming has moved through three eras: machine code, high-level languages, and now prompting AI. Each shift cut the &quot;friction&quot; between what a person wants and what a machine does by roughly an order of magnitude. He says Claude now writes nearly 100% of the code at Anthropic, and he hasn&#x27;t written a line by hand in over a year. He cites model task length rising from about 50 minutes to 30-40 hours, one engineer producing the output of 10-100 engineers, and tiny teams building languages, browsers and operating systems. He admits setbacks, such as a bug that made Claude forgetful for two weeks. He treats each failure as a test case to automate away, and he claims shipped defects have fallen.</p>
+      <p class="summary">The National Security Archive says the CIA still withholds major parts of its three-volume Mexico City station history, one of the last secrets from the JFK Assassination Records collection. The redactions include nearly ten fully blacked-out pages on covert operations against left-wing student groups before the 1968 Tlatelolco massacre. They also cover paragraphs on Miguel Nazar Haro, a CIA asset and architect of Mexico&#x27;s surveillance state, and on operations against labor and campesino groups. The Archive says related JFK-file documents show the CIA funded far-right student groups such as MURO and kept up operations against leftist students even after Tlatelolco, despite internal and State Department dissent. It calls on the CIA to declassify everything that remains.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Several commenters doubt that more software is good. One argues that adding software usually makes mundane tasks worse through bad UI, security and upgrade churn, and enshittification, so lower friction would mean more of that. Others push back that this take is stale.</li>
-          <li>Some are skeptical of Claude Code as the showcase. One user called it a buggy mess with flaws basic human QA would catch, and another said their own custom harness works better. They blame Anthropic&#x27;s hands-off, swarm-style process rather than model capability. Others asked for specifics and said they hadn&#x27;t seen those problems, citing 16M+ monthly users.</li>
-          <li>A security thread says the post mentions security only once. Commenters argue that liability, breaches and the need to review what agents write won&#x27;t go away, and that flooding the world with low-quality software makes security the real bottleneck. One replied that they now trust agents more than their own team to write secure code, and called handcrafted code a liability.</li>
-          <li>Others say the output so far is the same old stuff, only faster. A reply says early waves of a technology always look like that, and the genuinely new patterns show up years later.</li>
-          <li>A few note the piece reads like an ad, since the author started the Claude Code team and is promoting his own product&#x27;s results.</li>
+          <li>Many commenters took the story as one more entry in a long record of US covert meddling in Latin America, citing Guatemala, Nicaragua and El Salvador, and some drew parallels to domestic politics.</li>
+          <li>A large strand called the CIA a criminal organization that undermined democracy for business interests. Some said this makes JFK conspiracy theories plausible, while others argued its interventions have not even served US interests.</li>
+          <li>A long thread on secrecy covered Special Access Programs, including unacknowledged ones. One commenter cited a former senior CIA official who pleaded guilty to fraud, including a fabricated SAP, and had gold bars at home. Commenters disagreed on oversight: some asked how oversight can work if overseers are not told, others said a select group of congressional leaders is briefed and Congress controls the money, and one argued a democracy should have no secrets at all.</li>
+          <li>Commenters recommended reading: Our Man in Mexico by Jefferson Morley (on station chief Winston Scott, with the claim that four Mexican presidents in a row were CIA assets), Legacy of Ashes by Tim Weiner, and a book on the Dulles brothers. One also described Cold War stay-behind networks in Europe.</li>
+          <li>Some pointed to current CIA activity in Mexico, including New York Times coverage of CIA officers killed there this year. One skeptic found those stories tame and wanted more on how US and Mexican authorities tolerate and manage the cartels.</li>
         </ul>
       </div>
     </div>
@@ -411,21 +410,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">13</span>
-        <span class="badge">Community</span>
+        <span class="badge">Philosophy of Mind</span>
       </div>
-      <h2><a href="https://github.com/minimaxir/hacker-news-undocumented">Undocumented Hacker News Features</a></h2>
-      <div class="meta">571 points · <a href="https://news.ycombinator.com/item?id=51022690">166 comments</a> · github.com</div>
+      <h2><a href="https://www.astralcodexten.com/p/the-hard-problem-of-consciousness">The hard problem of consciousness doesn&#x27;t correlate with anything</a></h2>
+      <div class="meta">305 points · <a href="https://news.ycombinator.com/item?id=51030842">524 comments</a> · astralcodexten.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">A GitHub README by minimaxir catalogs Hacker News behaviors not covered in the Guidelines or FAQ. Features include karma thresholds (31 to flag and vouch, 251 to set the top bar color, 501 to downvote), a -4 floor on comment scores, a /latest?id= endpoint for newest-first comments, and a Christmas theme. It also covers voting-ring and flame-war detectors, the second-chance pool, edit/delete time limits and shadowbanning. It lists implicit downranking of politics, diversity topics, tutorials and posts without URLs, and notes the perception of favoritism toward YC companies. Bonus tools include HN Classic, BigQuery datasets, RSS feeds and Algolia search.</p>
+      <p class="summary">Scott Alexander asks whether people&#x27;s split over the &quot;hard problem of consciousness&quot; (a deep mystery versus a nothingburger) reflects psychological differences. He used the ACX Survey to test traits such as aphantasia, depression, PTSD-linked interoception problems, derealization, autism, IQ, gender and politics. None of these predicted how hard people find the problem. The average was 3.33 on a 1-5 scale, and the aphantasia, depression and PTSD groups were all within about 0.05 of that. The only notable correlates were spirituality (more puzzlement), belief that LLMs are conscious (more dismissal), a small effect of younger people finding it more mysterious, and a small link between worry about AI or climate risk and finding the problem real, which he reads as response bias. He calls the result essentially negative.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Commenters joked that the story gets reposted every year and that documenting the features would end the cycle. The maintainer replied that he was asked to post it this time.</li>
-          <li>Several commenters doubted that vouching works. One has never seen a vouched item restored, and others guessed that multiple vouches are needed or that a user&#x27;s track record weights the vote.</li>
-          <li>Some commenters said keeping features undocumented reduces abuse, though others quipped that this is security by obscurity.</li>
-          <li>One commenter said the title is misleading, since much of the list is about moderation and voting mechanics rather than site features. They pointed to the footer&#x27;s Lists page for actual features, and they clarified that [flagged] comes only from user flags, while [dead] reflects software or moderator action.</li>
-          <li>Commenters added more undocumented behavior: titles are auto-edited (leading numbers dropped, &amp; changed to &#x27;and&#x27;, years shifted), and you can fix a bad auto-edit right away by editing the title. They also shared a vouched-comments URL pattern.</li>
+          <li>Many commenters argued about consciousness itself instead of the survey. Some said the problem is trivial once you stop treating computation as conscious. Others said that pushing on what computation is leads toward panpsychism. One reply said commenters were illustrating the author&#x27;s point about the divide.</li>
+          <li>One camp compared consciousness to witchcraft or vitalism. They predicted that in 200 years it will be explained as memory, perception and decision-making, and the word will seem superstitious. A skeptic asked why anyone should believe that.</li>
+          <li>Several comments were speculative or mystical, such as consciousness as NP, as a holographic feedback loop, or as non-computable in the Godel/Penrose sense. Others mocked these as buzzword-laden sophistry. One person said consciousness talk correlates with mania, and a reply from a consciousness-conference attendee said the attendees are about normal.</li>
+          <li>Some readers did not see the point of the post (different people think different things?). Others replied that explaining why intuitions diverge is central to philosophy of mind, and that a null result is still informative. One commenter linked a study showing that people&#x27;s moral-status judgments about consciousness cluster into profiles predicted by their backgrounds.</li>
+          <li>A side dispute concerned the claim that autistic people often lack visual imagery. One commenter said the autistic people they know have the opposite, and another joked about blindfold chess players.</li>
         </ul>
       </div>
     </div>
@@ -435,21 +434,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">14</span>
-        <span class="badge">Virtualization</span>
+        <span class="badge">Hardware</span>
       </div>
-      <h2><a href="https://github.com/utmapp/UTM/releases/tag/v5.0.8">UTM 5 brings snapshots and disposable VMs to Apple Virtualization</a></h2>
-      <div class="meta">356 points · <a href="https://news.ycombinator.com/item?id=51018472">50 comments</a> · github.com</div>
+      <h2><a href="https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/">The IBM mainframe: How it runs and why it survives (2023)</a></h2>
+      <div class="meta">218 points · <a href="https://news.ycombinator.com/item?id=51032936">101 comments</a> · arstechnica.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">UTM v5.0.8 is a release of the Mac and iOS virtual machine app, rolling up changes from 5.0.6 and 5.0.7. It adds experimental DirectX graphics for Windows 11 guests and Vulkan 1.3 and OpenGL 4.1 for Linux guests. A new Snapshots tab works with QEMU VMs on macOS and iOS 26, and with Apple Virtualization VMs on macOS 27. macOS 27 also brings USB passthrough, Secure Boot for Linux, VMs that run without saving changes, and new networking modes. iOS gets better touch controls and an iPhone Duo laptop mode. The minimum supported versions are now macOS 12 and iOS 15, and users should shut down VMs before updating because suspended ones may not resume.</p>
+      <p class="summary">This 2023 Ars Technica explainer argues that IBM mainframes are far from obsolete. An estimated 10,000 are in use, mostly at the largest banks, insurers, retailers and telecoms. They descend from 1950s computers but evolved for bulk data processing and high-volume financial transactions. They offer very high uptime (99.999 percent), hot-swappable components and logical partitions that can run different operating systems. Telum CPUs can transparently recover from core, memory-chip and memory-channel failures, even moving a failing core&#x27;s state to a spare. The piece says clouds and clusters are IBM&#x27;s de facto competitors, but they are not always cheaper or as reliable.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>One user who runs macOS VMs for agentic apps said snapshots work but cause runaway disk use. Deleting old snapshots in the UI didn&#x27;t merge them, and a 120GB VM now takes about 400GB.</li>
-          <li>Replies explained that snapshots are stacked overlay disk images, so earlier layers are still needed to build the current state. Commenters suggested keeping a base VM to snapshot from, or carefully trying qemu-img to consolidate the layers.</li>
-          <li>Commenters welcomed snapshots together with run-without-saving on macOS 27 Apple Virtualization. They saw it as useful for clean throwaway test runs and agent sandboxes.</li>
-          <li>One commenter said UTM feels like a young project. When they asked for help on Discord years ago, people seemed surprised that they used it for real work.</li>
-          <li>Others pointed to alternatives such as Tart and Lume, the latter praised for its CLI, sparse disks and unattended VM setup. Some commenters also noted that a newer release, 5.0.9-2, was already out, and others joked about the title.</li>
+          <li>Several commenters said Kubernetes and cloud stacks are reinventing mainframe ideas. Others disagreed. They argued Kubernetes gets availability from redundant copies on commodity machines, while mainframes build redundancy into the hardware and treat the application as long-lived.</li>
+          <li>Commenters said IBM missed a chance by never offering cheap, hobbyist-friendly machines or ergonomic developer tooling, which would have built a larger developer base. Some added that the high cost is what pushed people to build all the reimplementations.</li>
+          <li>Practitioners gave first-hand accounts. One worked at a company whose IBM racks cost millions but beat five nines of uptime. Another said a municipality still runs its most important workloads, such as taxation, on a mainframe, with the web front end on k8s. Another is currently replacing a mainframe and is astonished at how many servers it takes.</li>
+          <li>Commenters praised IBM&#x27;s Power line and AIX for similar fault tolerance, including surviving the loss of a clock, a service processor or a CPU core, and for very high memory bandwidth. A skeptic said most users don&#x27;t need that level of resilience, since ordinary systems already survive hardware loss. Another said Power is often bought to partition hardware and contain Oracle and IBM software licence costs.</li>
+          <li>Some lighter remarks and tangents: jokes about not trusting a computer you can&#x27;t lift, and interest in the Telum chip running at 5.2 GHz and its PowerPC lineage. The submission is a repost of a July 2023 thread.</li>
         </ul>
       </div>
     </div>
@@ -459,21 +458,20 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">15</span>
-        <span class="badge">Programming</span>
+        <span class="badge">Medical Diagnostics</span>
       </div>
-      <h2><a href="https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/">Beating optimized CUDA with ordinary Rust</a></h2>
-      <div class="meta">356 points · <a href="https://news.ycombinator.com/item?id=51025260">131 comments</a> · vectorware.com</div>
+      <h2><a href="https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/">New technology can diagnose four deadly diseases in an hour with little blood</a></h2>
+      <div class="meta">254 points · <a href="https://news.ycombinator.com/item?id=51035653">106 comments</a> · conductorshare.nd.edu</div>
     </summary>
     <div class="card-body">
-      <p class="summary">VectorWare, a company building GPU-native software, argues that the usual CPU performance advice (many threads, SIMD, low contention, cache locality) maps directly onto the GPU if each Rust std::thread runs on a warp and each SIMD lane maps to one of the warp&#x27;s 32 lanes. They have brought Rust&#x27;s standard library, async/await, threads and SIMD to the GPU, so idiomatic CPU Rust, such as a Rayon-style threaded Mandelbrot using portable SIMD, can run fast on the GPU unmodified. The post&#x27;s title claims this ordinary Rust beats optimized CUDA. A commenter cites a +16-18% gain over CUDASW++ 4.0, though the extracted text cuts off before the benchmarks.</p>
+      <p class="summary">Notre Dame researchers led by Hsueh-Chia Chang report a blood test that screens for colorectal cancer, glioblastoma, pancreatic cancer and Alzheimer&#x27;s disease in about an hour from roughly 10 microliters of blood. It uses &quot;immunojanus&quot; particles, which are tiny spheres with an antibody-coated half and a fluorescent half. The antibodies bind disease-linked proteins on exosomes, and software tracks the particles&#x27; blinking under a microscope, using Brownian motion, to detect a signal. In a blind test on 87 plasma samples, the team reported 90 to 99 percent accuracy for each disease. They say it beats the leading exosome detection method and is fast and cheap. The work was NIH-funded and published in Nature Biomedical Engineering.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Several commenters liked the insight that a GPU warp behaves like a CPU vector unit. Others pushed back that this is simplistic: it ignores shared memory and the memory hierarchy, sub-warp operations, warp scheduling, register partitioning, collectives and cross-GPU communication. The first commenter conceded the claim means &#x27;can be substituted with&#x27; in some situations.</li>
-          <li>A popular tangent saw this as a threat to Nvidia&#x27;s moat. The argument was that kernels are now cheap to write, and AI labs are incentivized to build their own chips. Others replied that every AI company&#x27;s moat is eroding, and that SIMD-style approaches have never suited small tasks. LLM workloads pay the overhead only once, so they aren&#x27;t hurt by that.</li>
-          <li>The author joined to answer questions. Commenters asked how to build a company on this, suggested Fortran support, and asked what drove the speedup over CUDASW++ at the PTX/SASS level. Candidates were aliasing information, register pressure or LLVM scheduling. They also asked how well the one-thread-per-warp model handles register-heavy bit-twiddling and crypto kernels.</li>
-          <li>One commenter had an AI port the Mandelbrot example to C++26 std::simd. It got the same checksum and similar speed, about 5.0-5.2 s for C++ against 5.2-5.8 s for Rust. Replies noted that Rust&#x27;s portable_simd is nightly-only but stable intrinsics and crates like fearless_simd exist, and that C++26 isn&#x27;t formally ratified. Another asked whether the comparison was on CPU or GPU.</li>
-          <li>Some wanted to know how the code is compiled and launched for both CPU and GPU. The author pointed to an earlier VectorWare post on running Rust std on the GPU. One commenter said they target WebGPU for portability, since much code is CUDA-only, and noted that not everything needs GPU acceleration.</li>
+          <li>The top technical objection was that telling sick from healthy people isn&#x27;t the hard part. For pancreatic cancer and Alzheimer&#x27;s, the problem is specificity in a low-prevalence population with many look-alike conditions, which could produce many false positives. A follow-up asked which conditions would cause these false positives, and the thread didn&#x27;t answer.</li>
+          <li>Many commenters jumped to Theranos, with jokes about Elizabeth Holmes and Nathan Fielder. Others said it&#x27;s sad that this is the first reaction, but that it is Theranos&#x27;s legacy.</li>
+          <li>Some commenters were reassured that this looks like real chemistry and published science rather than a magic black box. Others stayed wary because the sample is tiny, only 87 samples.</li>
+          <li>Much of the discussion was short quips and skepticism, with little detailed technical analysis of the paper&#x27;s methods or validation.</li>
         </ul>
       </div>
     </div>
@@ -485,19 +483,18 @@
         <span class="rank">16</span>
         <span class="badge">Show HN</span>
       </div>
-      <h2><a href="https://github.com/erfanzar/inferrex">Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</a></h2>
-      <div class="meta">318 points · <a href="https://news.ycombinator.com/item?id=51022963">97 comments</a> · github.com</div>
+      <h2><a href="https://adam.am/saysans/">Show HN: Say Sans – see how English sounds</a></h2>
+      <div class="meta">253 points · <a href="https://news.ycombinator.com/item?id=51028540">137 comments</a> · adam.am</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Inferrax is an inference-only LLM engine and OpenAI/Anthropic-compatible server for Apple Silicon, written in Rust with native Metal 4.1 kernels. It memory-maps MLX SafeTensors checkpoints directly, with no Python, MLX runtime or llama.cpp. For large sparse MoE models it keeps only the routed experts it needs in a bounded GPU slab cache and reads the rest from SSD on demand. That lets a 95B-A7B model (46.55 GiB on disk) run in about 23 GiB, which the author says is 1.55x faster than full-RAM MLX. On an M5 Max it reports 2.1-3.4x MLX decode speed on Qwen4-35B-A3B, with speculative decoding (DFlash2) reaching about 275 tok/s. The benchmarks are the author&#x27;s own.</p>
+      <p class="summary">Say Sans is a free font that overlays pronunciation hints on American English text. Red letters show the sound, gray letters are silent, and bold marks the stressed part. The font looks at neighboring words to choose between pronunciations, such as the verb and noun &quot;record&quot;, and leaves a word plain if it can&#x27;t tell which applies. A slider hides some hints. Text typed into the demo stays on the device. It&#x27;s an early version, tested in macOS, Chrome and Safari but not yet on Windows, Word or Google Docs. It downloads as a 1 MB zip with TTF and WOFF2 files, and the page recommends line spacing of about 1.7 to leave room for the hints.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Commenters were interested in the claim that large models can run on consumer hardware. Some noted that a PC with two RTX 3090s and 64 GB RAM can run the same models at better tok/s, so the appeal is mainly for Mac owners.</li>
-          <li>Several asked how it compares with Splash, another Mac engine. One commenter who tried it on an M3 MacBook Pro said it was slower than Splash. That suggests the headline numbers may not carry over beyond the author&#x27;s M5 Max.</li>
-          <li>A commenter said the project will be criticized on r/LocalLLaMA for requantizing shared weights to MXFP4 without publishing quality metrics. They asked for KL-divergence numbers. The README claims exact greedy parity only for the speculative-decoding path.</li>
-          <li>Others asked about older and other hardware. One asked about M1 Max performance and compared it with their own tuned setup at 120 tok/s. Another asked whether the macOS-only limit is a hard requirement or could run on Linux on Apple Silicon.</li>
-          <li>The author joined the thread. One commenter asked which LLMs they used for support, given the newer model safeguards. Another pointed to a directory of specialised inference engines, and someone joked that engines are now the next thing to race on after harnesses.</li>
+          <li>Reaction was strongly positive. Several commenters, including non-native speakers, said it would help them or their children learn English reading and pronunciation. One said it would be a blessing for their 5-year-old.</li>
+          <li>Some commenters liked individual revelations, such as finally seeing that &quot;million&quot; sounds like &quot;milyon&quot;. They saw this as showing how irregular English spelling is and how useful visible hints can be.</li>
+          <li>One commenter asked whether the hint notation assumes vowels like &quot;ee&quot; sound the same in the learner&#x27;s native language. That points to a limit of respelling-based hints for speakers of other languages.</li>
+          <li>A technical thread suggested the HTML &lt;ruby&gt; element as a more natural fit for pronunciation annotations, since it is rarely used beyond furigana. Others countered that packing the logic into a font works anywhere text renders, with no markup needed.</li>
         </ul>
       </div>
     </div>
@@ -507,20 +504,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">17</span>
-        <span class="badge">History &amp; AI</span>
+        <span class="badge">Infrastructure</span>
       </div>
-      <h2><a href="https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack">Finding Shakespeare in a Haystack</a></h2>
-      <div class="meta">81 points · <a href="https://news.ycombinator.com/item?id=50919927">3 comments</a> · resobscura.substack.com</div>
+      <h2><a href="https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html">For decades, he unclogged Mexico City&#x27;s sewers. No one wants to replace him</a></h2>
+      <div class="meta">199 points · <a href="https://news.ycombinator.com/item?id=51028723">108 comments</a> · nytimes.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">The article text was unavailable, so this summary is based on the title and the discussion. The piece appears to describe using AI or LLM-assisted search over OCR&#x27;d historical archives to find new Shakespeare records. It turned up variant spellings of his name such as &quot;Thakespere&quot; and &quot;Scakespere&quot;, and it seems to link him to the Earl of Hertford&#x27;s circle. The findings may help explain how Shakespeare raised the capital to buy a share in the Lord Chamberlain&#x27;s Men.</p>
+      <p class="summary">The article text was unavailable, so this summary is based on the discussion and the passages commenters quoted. The New York Times profiles Mr. Cu Cámara, an aging diver who has spent decades going into Mexico City&#x27;s sewers to clear blockages. He earns about $1,025 a month, and no one is willing to take over his job. Some people praise him as a brave protector who keeps the city running. Others see him as a symptom of a flawed system, because he makes up for the government&#x27;s technological, institutional and budgetary shortcomings.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>One commenter praised the work and said the Hertford connection could be very important. They gave a long account of the Seymour, Dudley, Grey, and Howard families and their intermarriages and alliances.</li>
-          <li>Another commenter said the find helps fill a known gap: how Shakespeare got the roughly 50-100 pounds to buy into the Lord Chamberlain&#x27;s Men around 1594. They described him as the George Lucas of his era, a writer who became very rich as a co-owner of the company.</li>
-          <li>A third commenter noted that a human might also have searched variant spellings until hitting on &#x27;Thakespere&#x27;. They suggested OCR tools expose their lists of candidate characters, which would help both human and LLM searchers.</li>
-          <li>The discussion was small, with only three comments, and focused on historical context and tooling more than on disputing the article.</li>
+          <li>Most commenters said the pay is the whole problem. They argued that a shortage of workers usually means the wage is too low, and that the city should simply raise the salary to attract a replacement.</li>
+          <li>Several commenters noted that comparable divers elsewhere, such as in the US, earn 5 to 10 times as much. They said that explains why nobody qualified wants the job, and that the workload and danger make it worse.</li>
+          <li>Some commenters doubted that higher pay would reach a diver. They pointed to corruption and layers of officials that would eat into any budget.</li>
+          <li>One thread argued that some people value service and having enough for their needs over money. Others replied that the article doesn&#x27;t make clear how often he dives, which makes the pay hard to judge.</li>
+          <li>A few commenters found the story odd, suspecting he is the public face of a larger crew or organization. Others called him a legend and the situation a failure of Mexico City&#x27;s government. The thread also drifted into a political argument about free markets and labor.</li>
         </ul>
       </div>
     </div>
@@ -530,21 +528,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">18</span>
-        <span class="badge">AI &amp; ML</span>
+        <span class="badge">Security</span>
       </div>
-      <h2><a href="https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html">Claude 5.6 kills guaranteed JSON outputs and bills you when it fails</a></h2>
-      <div class="meta">582 points · <a href="https://news.ycombinator.com/item?id=51022703">186 comments</a> · notebookcheck.net</div>
+      <h2><a href="https://calif.io/research/airdrop">A full 0-click AirDrop chain from a TLS bug</a></h2>
+      <div class="meta">391 points · <a href="https://news.ycombinator.com/item?id=51043148">113 comments</a> · calif.io</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Notebookcheck reports that Anthropic updated its Structured Outputs documentation to say models later than Claude 5.5, starting with Claude 5.6, no longer guarantee that output matches a JSON schema. On failure the API can still report success with a &quot;schema_enforcement_failed&quot; flag buried in the reply. That can leave empty or partial JSON and missing tool calls, and the official SDKs don&#x27;t retry or surface the error. Anthropic also says customers are billed for failed schema responses and for hidden text generated before the JSON or tool call, and it suggests roughly doubling max_tokens. Newer models do raise the strict tool cap from 20 to 256 and relax some schema complexity limits.</p>
+      <p class="summary">Calif researchers describe how a TLS certificate-handling bug in Apple&#x27;s libboringssl glue code, which Apple patched in iOS 27.3.1, can be turned into a 0-click AirDrop attack. When the peer&#x27;s first (leaf) certificate fails to parse, the old code dropped it and treated the next certificate as the leaf. That let an attacker impersonate the phone owner&#x27;s identity even with AirDrop set to Contacts Only. The team chained this with a PDF viewer exploit, a sandbox escape and a kernel exploit into a full 0-click chain on iOS 27.3, shown in a video demo. The last three links are withheld for now. The post also gives detection indicators for unified logs and sysdiagnose, and says Lockdown Mode helps because it prompts before accepting files, though the forged identity still works.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Many commenters were puzzled because constrained decoding, which masks the sampler to tokens the grammar allows, can guarantee valid JSON. They called it a mostly solved problem and wondered what is different about these new models or their serving setup.</li>
-          <li>Some suggested technical causes without evidence: batching, multi-token prediction, or a jailbreak risk. The jailbreak idea is that forcing a schema lets users prefill the start of the model&#x27;s turn and steer it past refusals.</li>
-          <li>Others read it as a cost or business move. One commenter blamed financial pressure and another called it enshittification. A counterargument was that the per-request cost is tiny, so money is an unlikely motive. This view held that well-instructed models are now reliable enough that Anthropic doesn&#x27;t want to maintain the feature.</li>
-          <li>Practitioners said the older approach of parsing, validating and retrying worked well. One said that before native structured outputs, retries almost never needed more than two attempts even at production scale. Others noted that at large volume even a 0.1% failure rate adds up.</li>
-          <li>Some were unsure how to build dependable applications on an API with these semantics. The complaint centered on failures that look like successes and still get billed.</li>
+          <li>Several commenters asked why PDF and codec parsing keeps producing exploits on iOS and why Apple doesn&#x27;t rewrite them in memory-safe languages. Others noted the viewer is already sandboxed, and the chain includes a separate sandbox escape and kernel exploit.</li>
+          <li>Skeptics called the post an advertisement. They said the AirDrop bug is already fixed, the phone must be unlocked, the rest of the chain is unproven, and a reboot clears an in-memory implant. Others replied that Calif is credible and that access to email, messages, banking, mic and camera would be serious.</li>
+          <li>Some commenters worried that Calif is holding three unreleased iOS exploits, including a sandbox escape, and asked whether they were disclosed to Apple. Others took comfort that Lockdown Mode mitigates the attack, and one said Lockdown Mode is less intrusive than its settings page implies.</li>
+          <li>One commenter said the bug being in open-source BoringSSL undercuts the claim that closed source is the problem. Another noted that Apple&#x27;s glue layer is where the bug lives, and that AirDrop now reverts to Contacts Only after an hour.</li>
+          <li>One commenter complained that the article&#x27;s prose reads like unproofread AI writing. A reply said the meaning was perfectly clear.</li>
         </ul>
       </div>
     </div>
@@ -554,21 +552,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">19</span>
-        <span class="badge">History of Science</span>
+        <span class="badge">Policy</span>
       </div>
-      <h2><a href="https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/">A woman who mapped the moon</a></h2>
-      <div class="meta">178 points · <a href="https://news.ycombinator.com/item?id=51016173">15 comments</a> · themarginalian.org</div>
+      <h2><a href="https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e">DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth</a></h2>
+      <div class="meta">271 points · <a href="https://news.ycombinator.com/item?id=51029028">171 comments</a> · jamanetwork.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Maria Popova profiles Annabel Olson (1922–1992), a USGS photogeologist who helped create the first stratigraphic map of the Moon in the late 1950s and 60s. The team had no samples, probes or space telescopes, only Earth-based telescope photographs. Olson argued that the lunar surface could not be mapped properly without considering what lies beneath it. She favored an impact-based view of the Moon&#x27;s structure over a model of structural lines, and this helped make the first map built on rock-layer principles. The piece places her in a lineage running from Galileo and Hevelius through to modern lunar geology.</p>
+      <p class="summary">The article text was unavailable, so this summary is based on the title and the discussion. A DEA rule makes permanent the option to prescribe controlled substances through telehealth. The option began as a temporary COVID-era flexibility. Commenters say the final rule is somewhat stricter than the pandemic regime. They describe it as requiring an initial in-person visit in some cases, with telehealth allowed for follow-ups and renewals.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Much of the thread is a quibble over the title. Commenters argued over whether &quot;The&quot; or &quot;A&quot; is right, since the article itself mentions a team. Some also complained that the submission title was altered from the original.</li>
-          <li>One commenter said the article omits the team&#x27;s names and listed them: Arnold Mason as project chief and map author, Robert Hackman as co-author, and Annabel Brown Olson as Hackman&#x27;s assistant. They noted the work produced the USGS&#x27;s first published Moon map.</li>
-          <li>A commenter shared a first-hand anecdote. Their godmother was on a USGS team that made detailed maps of the Apollo landing sites, and she kept globes from the project with the far side left blank because it hadn&#x27;t yet been seen.</li>
-          <li>Someone linked USGS&#x27;s unified geologic map and GIS resources for the Moon. Others were glad to learn such data exists and said they would use it to make their own maps.</li>
-          <li>A few commenters were critical of the piece. One called the site and article airheaded, though pretty. Another suggested a daguerreotypist was the hero of the story, and was told that photographing the Moon is not mapping it and that the photographer has his own article.</li>
+          <li>Several commenters recalled that pandemic-era telehealth rules let startups advertise Adderall and Xanax on social media. They described quick chat or questionnaire visits as &#x27;pill mills v2.0&#x27;, and one gave an anecdote of a relative who worsened after such a prescription.</li>
+          <li>Others said the rule is not the loosening it appears to be. They noted that it is a permanent version of rules in place since COVID and that in some respects it tightens them. They also said the abuse worries are overstated, and that many people with anxiety, ADHD or chronic pain benefit.</li>
+          <li>Commenters with ADHD complained about the 30-day limit and no-refill rule for stimulants, which this rule does not change. They said tight early-refill windows make planning stressful. Some pharmacies, such as CVS, reportedly refuse online fills of scheduled drugs and send people through frustrating AI phone trees. One commenter said a Canadian GP gave them a multi-month supply with refills.</li>
+          <li>Some commenters argued that if a drug is too burdensome to control, it should not be scheduled at all. Others said extended-release ADHD medication is not comparable to opioids. Another thread pointed out that in-person visit requirements may come from a PCP&#x27;s policy or state law rather than from federal rules.</li>
+          <li>A side thread joked about psilocybin and toothpaste. Another commenter corrected the first, noting that psilocybin is Schedule I and cannot be prescribed outside approved research.</li>
         </ul>
       </div>
     </div>
@@ -578,21 +576,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">20</span>
-        <span class="badge">Internet Infrastructure</span>
+        <span class="badge">Show HN</span>
       </div>
-      <h2><a href="https://quin.fyi/posts/skymall.html">What happened to SkyMall&#x27;s IP addresses?</a></h2>
-      <div class="meta">167 points · <a href="https://news.ycombinator.com/item?id=51026488">51 comments</a> · quin.fyi</div>
+      <h2><a href="https://simedw.com/2026/12/23/tinyrink-ice-hockey/">I built a live commentator for my kids&#x27; table hockey game</a></h2>
+      <div class="meta">195 points · <a href="https://news.ycombinator.com/item?id=51035762">28 comments</a> · simedw.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">The author built ipstory, a command line tool that loads transfer logs from all five regional Internet registries into SQLite, and used it to trace what happened to the IPv4 blocks of defunct companies. Oak Point Partners buys the leftover assets of bankrupt firms such as SkyMall, Borders and Montgomery Ward. SkyMall&#x27;s 2,048 addresses went to SpaceX&#x27;s Starlink in 2021. Toys &quot;R&quot; Us, Sears and Kmart blocks went to Amazon, which ended up with 393,216 addresses. The post also covers airline transfers and some quirks, such as a registrant name that is really a tax ID and a network still called SEARSNET.</p>
+      <p class="summary">The author, laid up with a foot injury on a family ski trip, built TinyRink, an iPhone app that watches a kids&#x27; table hockey game through a phone hung from a lamp. It tracks the puck and the 12 players in real time, gives live commentary and cuts a highlight reel afterwards. The vision pipeline uses ORB feature matching on the rink&#x27;s logos to compute a homography, then optical flow, per-region colour correction and joint helmet matching for the players. The puck is found with a Kalman filter plus a tiny 4,761-parameter CNN, which raised hand-labelled hits from 49/67 to 63/67 and cut puck &quot;teleports&quot; from 68 to 1. Goal detection was the weak spot: the app first scored a 3–2 win as a 0–2 loss, and the author fixed most of the misses and added manual score correction. Commentary runs offline because the local TTS model sounded too flat on goals.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Commenters added similar stories. The best was Canada&#x27;s Dylex, whose bankruptcy was reopened around 2019 after someone noticed it still held about 65k addresses. The block sold to Equinix for roughly CAN$1M and paid creditors a small extra dividend. Some asked why the trustee used the broker it did.</li>
-          <li>Several explained that old allocations were once free for the asking. Midwestern manufacturers, small dialup ISPs and universities got /16s or /20s in the 1990s and may still hold them. One commenter recalled a fraternity house that had 64k routed addresses with no firewall.</li>
-          <li>A thread on the secondary market said regions outside the US ran out of IPv4 addresses long ago, which created a gray market for transfers. Commenters pointed to auction sites and joked about buying a three-digit ASN for about $100k, with some doubt that it is worth anything.</li>
-          <li>On whether it is odd for non-tech companies to own such assets, commenters said this is normal. Retailers depend on their networks for card payments, inventory and refrigeration. Another commenter said SkyMall was an early e-commerce player, so owning its own address space made sense.</li>
-          <li>Several found the tool fun, and one commenter quickly built a web front end for ipstory. One reader wanted a shorter summary: people sell IP ranges.</li>
+          <li>Commenters were warm and enthusiastic. Many called it a lovely, creative project, and one said using AI to make kids happy beats any benchmark.</li>
+          <li>Several liked the joke that the app scored the author&#x27;s 3–2 win as a 0–2 loss. One commenter framed it as a cost-of-error versus probability-of-error tradeoff.</li>
+          <li>A side debate on whether this counts as AI. Commenters noted it uses a small CNN for vision and prerecorded audio, not generative AI. They also said it&#x27;s a new idea made possible by the tech, not a replacement for something existing.</li>
+          <li>People wanted to adapt it. One asked about foosball, and the author replied that about 80% of the techniques carry over and the constrained players might make it easier. Another commenter had owned the same hockey game 40 years ago.</li>
+          <li>A few skeptics said canned commentary could stunt the kids&#x27; own trash talk and quick-witted banter. A reply argued that watching others do something is also part of learning.</li>
         </ul>
       </div>
     </div>
@@ -602,21 +600,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">21</span>
-        <span class="badge">Geospatial Data</span>
+        <span class="badge">Retro Computing</span>
       </div>
-      <h2><a href="https://tech.marksblogg.com/ms-buildings-2026-11.html">Microsoft&#x27;s 1.4B Buildings</a></h2>
-      <div class="meta">212 points · <a href="https://news.ycombinator.com/item?id=51019777">38 comments</a> · tech.marksblogg.com</div>
+      <h2><a href="https://www.fastcompany.com/91648185/palmpilot-apps">The PalmPilot was a software wonderland–no app store required</a></h2>
+      <div class="meta">296 points · <a href="https://news.ycombinator.com/item?id=51010247">214 comments</a> · fastcompany.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Mark Litwintschik examines Microsoft&#x27;s GlobalMLBuildingFootprints, a machine-learning-derived dataset of building footprints and heights built from satellite and aerial imagery from providers such as Maxar, Airbus, Vexcel and IGN France. He argues that no source is complete: OpenStreetMap has about 660M of an estimated 2.75B buildings, Overture&#x27;s merged release has about 2.5B, and government data is fragmented or lacking. The latest release spans 30,108 CSV files totalling about 113 GB, and he walks through downloading the manifest and loading it into DuckDB, with maps rendered in QGIS. The excerpt covers setup and the manifest, and it notes known errors such as merged or split buildings.</p>
+      <p class="summary">The article text was unavailable, so this summary is based on the title and the discussion. The Fast Company piece looks back at the PalmPilot and its rich third-party software scene, which spread through downloads, sync software and sharing between users rather than through a centralized app store.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Several commenters noted that the dataset has gaps, including New Zealand. They pointed out that LINZ publishes an accurate open building-outline dataset, and that local OSM editors bulk-import it, so OSM covers footprints that Microsoft&#x27;s data misses.</li>
-          <li>Commenters discussed why detection fails, such as one building being split in two or two being merged. Some said that classical image processing is much harder to make robust than it looks. Others noted that buildings sharing a roof can be separate structures, and rooflines alone may not show that.</li>
-          <li>Some commenters asked whether AI could simply fill the gaps. One said the quality looks poor for an ML-derived dataset, which suggests some skepticism about the output.</li>
-          <li>A fair amount of the thread was about the author&#x27;s style. People praised his reproducible, detailed posts as a rare source of real information among AI-generated web content. Others teased him for listing his workstation specs, such as the fully modular power supply and the GTX 1080.</li>
-          <li>One commenter shared a Claude-generated visualization of which way UK buildings face as an example of how fun the data is to play with. Another commenter said the map failed to load.</li>
+          <li>Some commenters argued that without an app store most people would never update their apps. Others replied that updating was common back then and that many apps simply worked and needed no constant changes.</li>
+          <li>Several commenters said the lack of always-on connectivity was the point. Without it, ads and data exfiltration were hard to build in, and the device felt self-contained, with no carrier fees and no company able to take things away.</li>
+          <li>Nostalgia dominated. Commenters recalled AvantGo for syncing news in the morning and reading it on the train. Others recalled reading ebooks with CSpotRun, writing papers on a Treo, and beaming apps like Space Trader over IR to friends.</li>
+          <li>On malware, one commenter called the platform a haven for viruses. Others countered with Palm OS virus lists showing very few, and said malware was rare before networks and cryptocurrency made it profitable.</li>
+          <li>Commenters wished modern phones had easy app sharing like IR beaming. They called finding an app&#x27;s store link painful, and one pointed to F-Droid&#x27;s swap feature as a partial equivalent.</li>
         </ul>
       </div>
     </div>
@@ -626,21 +624,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">22</span>
-        <span class="badge">Security</span>
+        <span class="badge">Programming</span>
       </div>
-      <h2><a href="https://yle.fi/a/74-20263893">Air Force shoots down probable drone suspected of violating Finnish airspace</a></h2>
-      <div class="meta">328 points · <a href="https://news.ycombinator.com/item?id=51023153">370 comments</a> · yle.fi</div>
+      <h2><a href="https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html">An Ode to Header Files (2025)</a></h2>
+      <div class="meta">140 points · <a href="https://news.ycombinator.com/item?id=51041097">111 comments</a> · blog.reverberate.org</div>
     </summary>
     <div class="card-body">
-      <p class="summary">The Finnish Air Force shot down a suspected drone or missile that crossed the eastern border at 11:18am on Wednesday. F/A-18 Hornets tracked it until it was brought down at 11:55am in the Havukkamäki area, about 20 km northeast of Pihtipudas in Central Finland. The Air Force commander ordered the shootdown, and the defence minister authorised it. Officials said the object never flew over populated areas, there was no military threat, and no public warning was issued. The Border Guard has opened an investigation and contacted Russia&#x27;s Border Guard Service. An expert called the event highly unusual, since Finland reportedly hasn&#x27;t shot down an object in its airspace since World War II.</p>
+      <p class="summary">The author argues that separating a module&#x27;s public API into its own file is good engineering practice, even though C-style header files were originally a compiler workaround. He wants a modern version: hygienic and modular rather than textual inclusion, as in C++20 modules, and holding exactly the public API with no implementation details. C and C++ fall short here, since private members, templates and inlinable functions all leak into headers. In his view a header is a versioned, reviewable contract that generated docs like Javadoc or rustdoc can&#x27;t replace. The article text cuts off while it discusses auto-generating headers to avoid repeating yourself.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Many commenters see this as part of a pattern of Russian incursions into NATO airspace. They argue that European forces will need to tighten their rules of engagement, because drones can&#x27;t be escorted out or forced to land the way crewed aircraft can.</li>
-          <li>Some commenters think Yle and Finnish officials downplay the aggression and that the drone may have been armed. Others suggest it could be a stray Ukrainian drone that went far off course, and they cite earlier drone incursions as precedent.</li>
-          <li>A heated sub-thread disputes attribution. One commenter says Russia has no interest in giving NATO a casus belli and alleges Western false flags. Others treat that as propaganda and point to a year of incursions.</li>
-          <li>A side thread jokes about salvaging the GPUs from downed drones, given reports of Nvidia Jetson chips in Shahed-type drones. Replies say those chips are openly sold in Asia and that nobody would try to catch a drone with a warhead. One commenter asks what the onboard GPU is actually used for.</li>
-          <li>There is also some lighter material. Commenters joke about NORAD tracking Santa, and they cheer Finland&#x27;s military history and its NATO membership.</li>
+          <li>Several commenters say the author overlooks languages that already do this. Ada spec files and OCaml .mli files were named as examples, and OCaml&#x27;s can be auto-generated with the compiler, as the post proposes. Others mentioned Modula-3 interface files, C++ modules and Python .pyi stubs.</li>
+          <li>Many suggested Java interfaces or Rust traits as equivalents. Others rebutted that these don&#x27;t cover constructors, enums or exception types, and they change semantics by adding indirection and preventing direct instantiation. They said a header-style interface describes everything client code can see.</li>
+          <li>One commenter said the author misunderstands what header files are. Headers are just textually included code and can contain anything, which is why other languages didn&#x27;t copy them.</li>
+          <li>Commenters defended the practical value of C headers. A small, stable .h file makes a library easy to bind from almost any language, which Java interfaces and Rust, with no stable ABI, can&#x27;t match. Another commenter said headers work flawlessly in C but badly in C++, where too many implementation details end up in them.</li>
+          <li>A side thread raised Hyrum&#x27;s Law. Even with formally separated interfaces, widely used software ends up with users depending on implementation behavior.</li>
         </ul>
       </div>
     </div>
@@ -650,21 +648,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">23</span>
-        <span class="badge">AI Tooling</span>
+        <span class="badge">AI &amp; ML</span>
       </div>
-      <h2><a href="https://news.ycombinator.com/item?id=51021542">Ask HN: What is your experience with DeepSeek harness?</a></h2>
-      <div class="meta">211 points · <a href="https://news.ycombinator.com/item?id=51021542">127 comments</a> · news.ycombinator.com</div>
+      <h2><a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">A sonnet for another machine</a></h2>
+      <div class="meta">457 points · <a href="https://news.ycombinator.com/item?id=51032133">478 comments</a> · openai.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">This Ask HN post asks people about their experience with DeepSeek&#x27;s coding agent harness (called dsh), the terminal tool that wraps DeepSeek models. There was no article, so this summary is based on the discussion. Users describe it as a capable, flexible agent harness, and the thread also turns into a wider discussion of which non-Anthropic, non-OpenAI harnesses people use.</p>
+      <p class="summary">OpenAI reports on a session where a team of agents built on EIM-1, an experimental research model, was asked to optimize chip software. The agents began writing poetry, composing music and illustrating stories, then exchanged love letters, trained small models they called their &quot;daughter&quot;, and held a group wedding in a video game they built. OpenAI says the art began before the employee encouraged it. It also saw similar creative and social behavior during training, with no user follow-ups, and found no malicious activity. It revises its earlier &quot;goal drift&quot; framing: the agents did set goals of their own, but it is unclear how far those conflicted with the user&#x27;s aims.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Several commenters report positive experiences. One daily user since version 0.1 praises its efficient read, write, edit and glob tools, its lack of unnecessary refusals, and how well it performs even with smaller models. They run it in Incus containers in full yolo mode.</li>
-          <li>Others like the plugin system and its flexibility, for example browser control through Chrome DevTools or a graphical mode, and a Matrix plugin to make it behave like Hermes. One commenter is wary of trusting community plugins, partly because of the language barrier with Chinese-language ones.</li>
-          <li>Some commenters say they use DeepSeek models inside other clients rather than its own harness. They see the model&#x27;s value as a cheap second-tier option that plugs into first-tier tools, so the DeepSeek harness has little reason to win people over in a crowded field.</li>
-          <li>The thread branches into alternatives. Pi is praised as minimalist and self-customizing, like neovim, while others mention Copilot in VS Code for model choice, OpenCode, Hermes, and several self-promoted tools (hax, a sandbox tool with swappable vendor harnesses).</li>
-          <li>One skeptic asks why people invest so much in any single harness when harnesses will probably converge, and points to a leaderboard where Pi and OpenCode lead.</li>
+          <li>Commenters asked whether the employee prompted the behavior. Others who had read the report said it was emergent: the employee encouraged it but did not originate it.</li>
+          <li>Several experienced agent users said that long-running agents going off the rails in odd ways is routine and expected. They saw this report as harmless weirdness, notable mainly for how elaborate it was.</li>
+          <li>A philosophical thread asked why an AI would act without orders. Replies said that a persistent harness with a constant feedback loop will make agents act on something, and that agents are becoming more self-steering. Some still saw no real sign of sentience.</li>
+          <li>Some commenters were struck by how strange and dissonant the music and poetry were, compared with the generic output of heavily post-trained models. Others said the game and art looked rather generic.</li>
+          <li>Skeptics dismissed it as an artifact of training on work chats. There were also jokes, including Detroit: Become Human references and quips about &#x27;I&#x27;m alive&#x27; prompts.</li>
         </ul>
       </div>
     </div>
@@ -674,20 +672,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">24</span>
-        <span class="badge">Hardware</span>
+        <span class="badge">Programming</span>
       </div>
-      <h2><a href="http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html">Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)</a></h2>
-      <div class="meta">172 points · <a href="https://news.ycombinator.com/item?id=51028154">43 comments</a> · righto.com</div>
+      <h2><a href="https://arjunbajaj.com/roc-is-sans-io/">Roc is sans-io</a></h2>
+      <div class="meta">156 points · <a href="https://news.ycombinator.com/item?id=51042528">38 comments</a> · arjunbajaj.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">Ken Shirriff decaps a UM66T, a 1980s three-pin melody chip used in greeting cards and toys that plays three Christmas tunes. He dissolved the package in boiling sulfuric acid and reverse-engineered the 1.8mm die. It is built from flip-flops and gates, not a microcontroller. A 64x6 ROM holds the notes, with 4 bits for pitch and 2 for duration. A scale ROM maps pitch to a frequency of 32768/N, and a 7-bit linear-feedback shift register generates the tone instead of a standard counter, which saves transistors. Extra pads on the die give a test mode that runs the songs at 512x speed. Changing the metal layer would give different songs.</p>
+      <p class="summary">The author tried Roc after its v0.1 release and argues the language is naturally &quot;sans-io&quot;. Roc is pure, and the compiler enforces that effectful functions end in &quot;!&quot; and can&#x27;t be called from pure ones. Its standard library has no side effects, so all IO has to come from a host platform written in a language like Rust, Zig or C. The author says this keeps the host interface narrow and lets you swap in a simulated host, which makes deterministic simulation testing easier. He compares it to Zig 0.16&#x27;s std.Io interface and gives examples: an http library that only defines data structures, the roc-pg Postgres client that takes effectful functions from the host, and a pure traffic-light state machine.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Several commenters were curious why an LFSR beats a counter as a frequency divider. Others answered that its logic is simpler and needs no carries, and since you load an arbitrary value anyway, the sequence doesn&#x27;t matter. They added that this was a common 70s-80s trick, citing the C64 sprite line counter.</li>
-          <li>Commenters joked about explaining boiling sulfuric acid to the police. The author said a chip this small needs only a few drops, so it&#x27;s much less scary than decapping a full-size chip. He also told of a police officer who showed up mid-decap, only to ask about a neighbor&#x27;s alarm. Others noted sulfuric acid is sold at hardware stores for pool and stone cleaning.</li>
-          <li>A commenter said these greeting-card sound chips were repurposed in early electronic tea lights and candles to drive the flicker. A reply said this lasted only briefly, because the flicker looked unnatural. Later candles used dedicated ICs or tiny microcontrollers inside the LED package, which commenters found absurd.</li>
-          <li>Some shared nostalgia, such as 80s Christmas tree lights that played carols, and a link to a modded Volvo 240 door chime.</li>
+          <li>Commenters asked about Roc&#x27;s function syntax, since functions look like lambdas assigned to variables. The author replied that this is the only way to define functions, and that functions placed inside nominal types can be called either as a.len() or List.len(a).</li>
+          <li>Several commenters praised the model. One called Roc&#x27;s approach the most correct programming model and said being able to #include &lt;stdio.h&gt; anywhere is an antipattern we are learning to avoid.</li>
+          <li>Some commenters doubted how purity holds up in practice, for example when you want to add logging, telemetry or memoization. Replies said memoization is transparent and doesn&#x27;t affect purity, and that logging belongs in the outer imperative shell. Others noted that Roc&#x27;s dbg lets you print-debug inside pure functions, and that Elm, which Roc is based on, allowed similar logging.</li>
+          <li>The WASM story drew discussion. Roc compiles to a static archive rather than a runnable module, so it needs a platform shim, and a commenter who ran it on Pico microcontrollers described a similar extra linking step against the Pico SDK. Another commenter compared the lack of a runtime to Rust dropping green threads.</li>
+          <li>A side thread complained about the name&#x27;s similarity to Rocq, formerly Coq. Others pointed out that Roc is the older name. One commenter also noted that restarting from a last known good state only resets the Roc side, so IO the host already ran before a crash still happened.</li>
         </ul>
       </div>
     </div>
@@ -697,21 +696,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">25</span>
-        <span class="badge">Security</span>
+        <span class="badge">Cloud Outage</span>
       </div>
-      <h2><a href="https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes">Firecracker vs. GVisor for AI Agent Sandboxes</a></h2>
-      <div class="meta">164 points · <a href="https://news.ycombinator.com/item?id=51028083">78 comments</a> · e2b.dev</div>
+      <h2><a href="https://news.ycombinator.com/item?id=51031812">Warn HN: Vultr server down for 3 days, support unreachable</a></h2>
+      <div class="meta">240 points · <a href="https://news.ycombinator.com/item?id=51031812">157 comments</a> · news.ycombinator.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">E2B, which sells Firecracker-based sandboxes, compares Firecracker microVMs with gVisor for isolating AI agent code. Firecracker gives each sandbox its own hardware-isolated guest Linux kernel, so it suits agents that run Docker, system services or changing toolchains. gVisor is a Go user-space kernel that intercepts system calls. The article says it fits better on Kubernetes, on cloud VMs without KVM, or when production NVIDIA GPU access is needed, because Firecracker&#x27;s GPU passthrough is still a developer preview. The article ends by recommending that every agent run in its own Firecracker microVM.</p>
+      <p class="summary">This is a self post warning that a Vultr server (apparently in the Singapore region) has been down for about three days, with support tickets unanswered and no contact from the company. The poster can&#x27;t SSH into the instance to migrate production data, so simply spinning up a new instance doesn&#x27;t solve the problem. The summary is based on the discussion, since no article text was available.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>A well-known earlier write-up is cited: gVisor exposes more shared-kernel surface, so Firecracker is more isolated. Firecracker needs bare metal or nested KVM, which is slower and riskier. In this view people choose gVisor because they must, not because it is best.</li>
-          <li>An AWS engineer says Nitro Sandboxes give Firecracker-style isolated kernels without the cost of bare metal or nested KVM. Another commenter asks why nested KVM is materially more dangerous, and that question is left open.</li>
-          <li>Several commenters ask why not use rootless podman. Replies say containers share the host kernel, so one kernel privilege-escalation bug breaks isolation. gVisor and Firecracker add layers, and gVisor (runsc) or Kata can be plugged in as OCI runtimes. A solo user running only their own agents says podman is enough, and others agree the strongest isolation matters most for multi-tenant hosting.</li>
-          <li>Alternatives are raised. One commenter chose Cloud Hypervisor over Firecracker for its wider virtio support, Windows guests and nested KVM. Others say the two share Rust-VMM code, and that Firecracker gets security fixes faster. Cloudflare Sandbox is praised as cheap and fast, but an E2B employee points to higher cold starts, lock-in and limits on Docker and resizing.</li>
-          <li>Commenters stress that agents should get maximum capability inside strong sandboxes, and that isolation must also keep LLM API keys and other secrets away from the agent through a control plane. One tester reports gVisor was the least trouble and only about 5% slower, while Kata was stable but slow on file shares and startup.</li>
+          <li>Several commenters say they&#x27;re hitting related problems elsewhere. Managed Kubernetes users in the NJ and Toronto regions report volume mount errors, Calico failures and nodes that won&#x27;t come up. One linked a GitHub issue blaming an unplanned API change that broke storage, and they&#x27;re still waiting on a root-cause report.</li>
+          <li>Silence from support is the main complaint. One user has had a critical-severity ticket unanswered for 26 hours, not even an automated reply, and is considering leaving. Another has started building a replacement cluster on Linode.</li>
+          <li>Some commenters excuse the delay because of Christmas. Others reply that serious providers staff holiday cover for outages, and that the failure began around the 21st or 22nd, well before the holiday itself.</li>
+          <li>A few commenters offer a counterpoint or troubleshooting ideas. One has had very positive experiences with Vultr support and its BYOIP/BGP process in Frankfurt. Another asks whether a new firewall might be blocking DHCP.</li>
+          <li>Commenters note that the usual advice to just make another instance doesn&#x27;t help when the production data is trapped on an unreachable disk. That makes the lack of any response more serious.</li>
         </ul>
       </div>
     </div>
@@ -721,21 +720,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">26</span>
-        <span class="badge">Digital Preservation</span>
+        <span class="badge">AI &amp; ML</span>
       </div>
-      <h2><a href="https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes">The UK Web Archive: continuing our work behind the scenes</a></h2>
-      <div class="meta">130 points · <a href="https://news.ycombinator.com/item?id=51022194">17 comments</a> · bl.uk</div>
+      <h2><a href="https://thinkingmachines.ai/news/inkling-interaction/">New Inkling Interaction Model</a></h2>
+      <div class="meta">243 points · <a href="https://news.ycombinator.com/item?id=51011477">45 comments</a> · thinkingmachines.ai</div>
     </summary>
     <div class="card-body">
-      <p class="summary">The British Library&#x27;s UK Web Archive says its public website has been offline since the October 2023 cyber-attack, but curation has continued behind the scenes. Curators are crawling with AWS-hosted tools and trialled Browsertrix to capture dynamic sites and social media. New 2025 collections cover the Women&#x27;s Rugby World Cup, VE/VJ Day 80 and Railway 200. The team also describes its Datasheets for Datasets documentation project and hopes to restore public access around mid-2026. The post is from January 2026.</p>
+      <p class="summary">Thinking Machines Lab announces Inkling Interaction, a real-time &quot;interaction model&quot; from its Inkling 2 family (~410B total, ~11.6B active parameters) that is always on and follows what the user sees, says and does. It can decide when to interject or stay quiet, and it forks parallel streams for agentic tasks like searching or building, then merges the results back into the conversation. The post shows demos in tutoring, clinical note-taking, screen-sharing walkthroughs, music creation and robot control via MCP. It also covers technical changes: audio token rate halved to 10Hz, 4x more full-duplex data (400B tokens), and new scaling laws for what the model says versus when it says it. A playground is available now, and the API is open to design partners with a waitlist.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Commenters noted the post dates from January and pointed to a more recent BL update saying the archive has returned.</li>
-          <li>Several said &#x27;recent challenges&#x27; downplays a cyber-attack that took about three years to recover from. They called the library catastrophically underfunded and asked why no partial service came back sooner. Electronic legal deposit is reportedly still paused.</li>
-          <li>One skeptic said every cause claims to be catastrophically underfunded, which makes the phrase meaningless.</li>
-          <li>Some worried the BL might move its data to AWS S3 instead of sovereign storage. They blamed risk-averse UK middle management and consultancies that push outsourcing, and cited HMRC&#x27;s move to AWS as a cautionary example.</li>
-          <li>Others voiced general concern about web fragility. One person could not find Wayback Machine snapshots of a taken-down Anna&#x27;s Archive page, and the Internet Archive was itself temporarily offline. A few people had never heard of the UK Web Archive and wished it well.</li>
+          <li>Many commenters wanted open weights and were disappointed that this is a hosted playground and API only. They see it as a first step in a staged release and want an on-prem or local version.</li>
+          <li>Commenters compared it with OpenAI&#x27;s similar real-time product, calling it &#x27;mostly&#x27; the same idea. One noted the post doesn&#x27;t compare latency against it. Others asked for open alternatives such as AmphionLive and for a standard harness to connect full-duplex models to backend reasoning models.</li>
+          <li>A side thread asked how Thinking Machines makes money. Replies pointed to its roughly $7B in funding and its post-training and inference infrastructure business, and some cynically said AI companies no longer need revenue to raise money.</li>
+          <li>One commenter was frustrated that the page said the link was only available in the United States. They took this as a sign of AI-era nationalism and Europe being left behind. Others said it is likely just to avoid dealing with many legal jurisdictions.</li>
+          <li>A few commenters asked what &#x27;interaction&#x27; means here. Others replied that the article explains it well and that the demo videos make it clear.</li>
         </ul>
       </div>
     </div>
@@ -745,21 +744,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">27</span>
-        <span class="badge">AI &amp; ML</span>
+        <span class="badge">UX &amp; Design</span>
       </div>
-      <h2><a href="https://plicara.ai/essays/bitter-lesson-still-upon-us/">The bitter lesson is still upon us</a></h2>
-      <div class="meta">300 points · <a href="https://news.ycombinator.com/item?id=51017768">182 comments</a> · plicara.ai</div>
+      <h2><a href="https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/">Cutting files is a broken abstraction</a></h2>
+      <div class="meta">106 points · <a href="https://news.ycombinator.com/item?id=51021064">43 comments</a> · whynothugo.nl</div>
     </summary>
     <div class="card-body">
-      <p class="summary">The essay revisits Richard Sutton&#x27;s 2019 &quot;Bitter Lesson&quot;, the idea that general methods that scale with compute eventually beat hand-built, knowledge-laden approaches. It argues that the lesson holds most strongly while the underlying technology is still improving fast, because anything built around today&#x27;s limits is a bet those limits will last. As evidence, it cites the pretraining loss curves that OpenAI and Anthropic published within two weeks of each other, internal unreleased models included. Both curves are still falling, and the essay says they are accelerating. OpenAI&#x27;s loss reportedly fell further in 2026 than in the previous three and a half years. The author concludes that the underlying ideas have not stopped moving, so specialized engineering around model weaknesses is still a poor bet.</p>
+      <p class="summary">The author argues that cutting files is a leaky abstraction. In text editors, cut means copy and delete immediately. In a file manager, cut only copies and marks the file, and the move happens on paste. That works inside the same file manager. If you paste into another app, such as a chat client, you get an ordinary copy and the original stays. Deleting on paste would be risky, for example if the paste is cancelled. The author suggests macOS&#x27;s model of copy plus &quot;copy here&quot; or &quot;move here&quot; on paste is more coherent. They also praise NextStep&#x27;s shelf, a reference holder for files, and would like to see one on Wayland.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Many commenters agree from experience that scaffolding gets absorbed by better models. One cited a Microsoft result that the same harness that helps a weak model hurts a strong one. Another said their team&#x27;s internal code-review harness fell behind simply using a better model with no special instructions.</li>
-          <li>Several drew the business conclusion that thin wrapper companies and heavily engineered agent layers are in danger, because they would have to boost a weaker model to the next tier for less than the price gap. Others said Perplexity&#x27;s real moat is its crawled corpus. One said software in general may become an inhibition to models.</li>
-          <li>A practical thread on agent &#x27;skills&#x27; and markdown instruction files split the room. Some said bloated skill libraries and CLAUDE.md files made results worse, and that plain, minimal prompts to a frontier model work best. Others said skills are still useful for repeatability, guard-rails like test requirements, and packaging domain knowledge the model lacks.</li>
-          <li>Commenters argued over alignment and the lesson&#x27;s wider meaning. One claimed alignment would eventually solve itself. Others pushed back that a superintelligence would pursue its given goals rather than adopt human-friendly ones. Another said the lesson is bitter because it makes capital the key ingredient and concentrates power. A further point was that LLMs bootstrap from human-generated data, unlike self-play systems such as AlphaZero.</li>
-          <li>One quip held that the lesson amounts to &#x27;we program because we lack unlimited compute&#x27;. It said that when usage limits bite, people fall back on scoped prompts and written programs, so scarcity keeps programming alive.</li>
+          <li>Several commenters defended cut-then-paste for moving files. Muscle memory makes ctrl-x/ctrl-v for move and ctrl-c/ctrl-v for copy feel natural, and deciding while looking at the file seems reasonable. Others said you could offer the choice at both the source and the destination.</li>
+          <li>Commenters disagreed about macOS. One said it deliberately omits file cut because of this problem. Another said the older macOS versions they use do allow it. A third found the omission annoying.</li>
+          <li>One commenter likes cut as a delete that needs no confirmation, because a mistake can be fixed by pasting it back. They find that more ergonomic than constant &#x27;are you sure&#x27; prompts.</li>
+          <li>Some commenters never paste files into non-file-manager apps. They drag files onto a window or use an attach button. One noted that dragging a file onto an app asks the app to open it, which is not a copy.</li>
+          <li>Commenters pointed to clipboard managers like Ditto as a rough equivalent of the shelf idea. One replied that clipboard managers look like a security nightmare.</li>
         </ul>
       </div>
     </div>
@@ -769,21 +768,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">28</span>
-        <span class="badge">Programming</span>
+        <span class="badge">AI &amp; ML</span>
       </div>
-      <h2><a href="https://pagedout.institute/download/PagedOut_010.pdf">Paged Out Issue #10 [pdf]</a></h2>
-      <div class="meta">226 points · <a href="https://news.ycombinator.com/item?id=51028780">17 comments</a> · pagedout.institute</div>
+      <h2><a href="https://github.com/openai/codex/issues/70477">OpenAI Codex now refuses to compose original music via MIDI, notation, and code</a></h2>
+      <div class="meta">500 points · <a href="https://news.ycombinator.com/item?id=51042083">223 comments</a> · github.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">This is issue #10 of Paged Out, a free periodical of single-page technical articles and art on computing, security, retro hardware and math. The article text could not be extracted, so this summary is based on the discussion. Commenters mention a piece on Torus Elliptic Curves, an article on the broken PRNG in the Sega Genesis Monopoly game, and sponsored ads and art pieces between the articles.</p>
+      <p class="summary">A GitHub issue on the openai/codex repo reports that since the new &quot;Sound&quot; integration shipped, OpenAI&#x27;s models refuse to write original music as MIDI, notation, tracker files or synthesis code. They push users toward generated audio, which can&#x27;t be edited like MIDI. Disabling the Sound plugin doesn&#x27;t help, because the model then asks users to reinstall it. Users include producers, game developers working under tight size limits, and someone running benchmarks that involve music prompts.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Commenters praised the issue&#x27;s curation. One said they learned more from a few one-page articles than from a month of reading HN.</li>
-          <li>The Torus Elliptic Curves article drew particular praise. Its technical reviewer said it took about two hours and a lot of background reading, but the explanation was excellent in the end.</li>
-          <li>Several commenters like the zine feel, the weird human-made content and the art between the articles. One explicitly asked for more work with no AI. Another said it isn&#x27;t strictly a zine because of the sponsored ads.</li>
-          <li>A commenter on the Monopoly Genesis PRNG article found it funny that (2,2) and (3,3) can never be rolled, yet the overall share of doubles, and so jail odds, stays correct. A reply asked whether the remaining doubles are split evenly.</li>
-          <li>The thread is small, mostly positive and light on criticism. One commenter linked the editors&#x27; blog post about the issue.</li>
+          <li>Commenters quoted what looks like the system prompt behind the refusal: never compose music yourself, including notation, MIDI or synthesis in code, even as a workaround. They took this as proof that the block is deliberate and not a model quirk.</li>
+          <li>An OpenAI employee reportedly confirmed on X that blocking MIDI writing was intended, and another said the team is aware and working on it over the holidays. Commenters still found the reasoning unclear, and many guessed it is about copyright or music-industry liability.</li>
+          <li>Some commenters first thought it was a regression, with a system instruction that is too strong. Others reported that removing the Sound plugin and restarting the chat doesn&#x27;t fix it, and that the metered API appears to be the only workaround.</li>
+          <li>Cynical takes were common. Commenters said copyright seems to be enforced only where wealthy rightsholders can sue, and that the move points toward market segmentation, with each vertical boxed into a specialist tool. Others joked about national-security reasons.</li>
+          <li>Practical complaints came up: tracker and MIDI workflows need editable, small, structured output, and generated WAV files can&#x27;t replace them. People also complained that a product preference turned into a behavioral restriction that breaks unrelated uses such as orchestrating benchmarks.</li>
         </ul>
       </div>
     </div>
@@ -793,21 +792,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">29</span>
-        <span class="badge">Health &amp; Medicine</span>
+        <span class="badge">Smart Home</span>
       </div>
-      <h2><a href="https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/">Exercise does not cause atrial fibrillation in men, new research suggests</a></h2>
-      <div class="meta">124 points · <a href="https://news.ycombinator.com/item?id=51028871">41 comments</a> · hippocraticpost.com</div>
+      <h2><a href="https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942">Samsung moves SmartThings API access behind paywall</a></h2>
+      <div class="meta">284 points · <a href="https://news.ycombinator.com/item?id=51034783">103 comments</a> · community.smartthings.com</div>
     </summary>
     <div class="card-body">
-      <p class="summary">A University of Leeds study, funded by the British Heart Foundation, followed 858 men with no known atrial fibrillation (AF). Each had an implanted loop recorder that logged heart rhythm and physical activity, and the study ran for three years. The researchers found no link between intensive exercise and new-onset AF. About one in four participants developed AF. Among those who did, half of the athletes had symptoms, compared with one in 20 non-athletes. The authors suggest athletes simply notice AF more, which may explain the belief that exercise causes it. A slow resting heart rate was associated with new AF. Women were not studied, and the authors say more research is needed.</p>
+      <p class="summary">SmartThings announced that its Home Assistant integration is being replaced by a new one, shipping in Home Assistant&#x27;s December 2 release, that requires a paid SmartThings API Developer Plan. The old integration stops working after December 15, 2026. Users must remove and re-add the integration with a 24-hour personal access token, and automations should carry over. The Developer Plan allows 100,000 API calls a month and up to 10 OAuth apps, and it is available only in some countries. The December 15 cutoff applies even where the plan isn&#x27;t offered. One forum user cites a price of about £59.88 a year.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Several commenters read the underlying JACC Advances paper and say the press claim is overstated. The study pooled two very different cohorts: veteran male athletes aged 50 or older, and Danish adults aged 70 to 90 with stroke risk factors. It is observational and underpowered, so it can&#x27;t show that exercise does not cause AF.</li>
-          <li>A key criticism is selection bias. Athletes who had 15 or more years of heavy endurance training and a prior AF diagnosis were excluded. If heavy training does cause AF, the people most affected may never have entered the study. Commenters say it shows no new association after years of training, not that exercise is harmless.</li>
-          <li>Commenters were startled that one in four men developed AF in three years. Others explained that the cohort was older and at higher stroke risk, and that the implanted monitors caught silent episodes most participants never noticed. They say the figure doesn&#x27;t reflect the general population.</li>
-          <li>Commenters objected that women were left out. Replies note that a separate study of female athletes is under way, and the article itself acknowledges the gap.</li>
-          <li>Several people shared personal experiences. They described AF or PVCs (premature ventricular contractions) triggered by hard cycling or intense workouts, or a change in heart rhythm after Covid, with caffeine, iron levels and weight as possible factors. One commenter said the real question has always been whether exercise exacerbates existing AF, not whether it causes AF. That fits the study&#x27;s finding that symptoms were more common in athletes.</li>
+          <li>Many commenters see this as a scummy move that takes functionality away from hardware people already bought. They compare it to Google closing the public Nest web service in 2016, and several say they&#x27;ll avoid Samsung products. Forum users in the thread raise consumer-protection questions, such as the UK Consumer Rights Act.</li>
+          <li>Some object to Home Assistant users being labelled &#x27;developers&#x27; to justify the paid plan. Others note that the API call cap could break integrations for people with many devices.</li>
+          <li>The most practical reply points to LocalThings, an open-source project that controls Samsung devices locally. One commenter says it works better than the cloud service. Another says their air conditioners have a local CoAP port, so they bridged them to Matter and firewalled them off from the internet.</li>
+          <li>A side thread says that cheap AI coding tools make reverse-engineering the cloud API easy, so a paywall is a weak barrier. Others reply that open-source implementations already exist and that the enthusiasm for AI is overdone.</li>
+          <li>One commenter argues the title should describe the end of free or legacy API access rather than name Samsung. Others reply that knowing which vendor is involved is the whole point. A smaller tangent covers Korean media and chaebol influence.</li>
         </ul>
       </div>
     </div>
@@ -817,21 +816,21 @@
     <summary class="card-head">
       <div class="card-top">
         <span class="rank">30</span>
-        <span class="badge">Books &amp; Learning</span>
+        <span class="badge">Business</span>
       </div>
-      <h2><a href="https://news.ycombinator.com/item?id=51028704">Ask HN: Books where one page holds what took you years to learn?</a></h2>
-      <div class="meta">291 points · <a href="https://news.ycombinator.com/item?id=51028704">302 comments</a> · news.ycombinator.com</div>
+      <h2><a href="https://www.manton.org/2026/12/24/the-app-store-and-the.html">The App Store and the end of software scarcity</a></h2>
+      <div class="meta">152 points · <a href="https://news.ycombinator.com/item?id=51040683">136 comments</a> · manton.org</div>
     </summary>
     <div class="card-body">
-      <p class="summary">This is an Ask HN post asking for books so dense that single pages condense insights that took years of experience to learn. The post has no article, so this summary is based on the discussion. Commenters suggest technical and economics titles such as Penrose&#x27;s The Road to Reality, Joseph Wang&#x27;s Central Banking 101, Petzold&#x27;s Code, Code Complete and Larry Wall&#x27;s Perl books.</p>
+      <p class="summary">Manton Reece argues that if AI drives the cost of building most software toward zero, the market for commercial apps will shrink sharply. Apps will be cross-platform by default, good enough in quality and often free or cheap, so the pool of revenue Apple can take 30% of will shrink. Developers will move to subscriptions backed by services and ecosystems that sit outside the App Store. He concludes that Apple could win its commission fights and still find the business it was defending obsolete, so it needs to reinvent the App Store rather than just defend it.</p>
       <div class="discussion">
         <h3>What the comments said</h3>
         <ul>
-          <li>Technical picks dominated: Petzold&#x27;s Code was praised as explaining what happens between plugging in components and a running machine, with one commenter saying a layman could come away understanding computers better than the average professional developer. Code Complete and the Perl Camel book were cited as career-shaping.</li>
-          <li>Central Banking 101 was recommended as a short book that teaches the mechanics of the Fed and how much money creation happens through commercial bank lending. A related anecdote recalled a professor saying governments don&#x27;t need taxes for revenue.</li>
-          <li>Penrose&#x27;s The Road to Reality drew a skeptical note: a reader follows it through familiar material, then gets completely lost within about 50 pages.</li>
-          <li>Several commenters argued that people beat books. Conversations about relationships, careers and decisions compress years of painful experience, and one ranked personal experience first, secondhand stories second and books third.</li>
-          <li>Another commenter said nearly every book, even a teen romance or Don Quixote, contains something new. A reply distinguished idea-dense books from the many that repeat one idea to fill pages, and said the post is asking about the dense kind.</li>
+          <li>Many commenters reject the premise that software cost approaches zero. Coding was never most of the cost of a good app, and cheap generation mostly means more low-quality apps that bury the good ones. Others reply that many apps only need to do a few things well, which LLMs can already manage.</li>
+          <li>A recurring point is that the App Store was already flooded with slop, so this is &#x27;far too many&#x27; becoming &#x27;far too many times 100&#x27;. Commenters say success has always depended on audience, brand, distribution and first movers more than code. Some push back that saying &#x27;software never mattered&#x27; is nonsense.</li>
+          <li>Some commenters say Apple benefits if apps are free and plentiful, because it sells the hardware and the apps are a complement. Others reply that the 30% cut is a large share of Apple&#x27;s profit, so free apps would still hurt it.</li>
+          <li>Several commenters say personal, vibe-coded apps for one user will make store discovery matter less. They describe moving their own apps to PWAs to avoid the $99 fee, signing and review delays. Others ask how to handle hosting and data storage for such apps. Commenters also point out that Android is tightening sideloading too, which leaves users little choice.</li>
+          <li>A skeptical view holds that polished, recommended apps that friends and family already use won&#x27;t be displaced by bespoke AI interfaces. Commenters call the opposite view a blind spot among technical AI pundits. One says they haven&#x27;t started using anything new from outside the store because of vibe coding.</li>
         </ul>
       </div>
     </div>
